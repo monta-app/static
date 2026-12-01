@@ -1,8748 +1,1445 @@
 # Licenses
 ## Summary
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/_fe_analyzer_shared) (v 80.0.0) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@aws-crypto/crc32](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/analyzer) (v 7.3.0) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@aws-crypto/crc32c](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/analyzer_plugin) (v 0.13.0) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@aws-crypto/sha1-browser](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [brendan-duncan/archive](https://github.com/brendan-duncan/archive) (v 3.6.1) - [mit](https://github.com/brendan-duncan/archive/blob/main/LICENSE)
+* [@aws-crypto/sha256-browser](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/main/pkgs/args) (v 2.6.0) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-crypto/sha256-js](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/async) (v 2.12.0) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-crypto/supports-web-crypto](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Milad-Akarie/auto_route_library](https://github.com/Milad-Akarie/auto_route_library) (v 9.3.0+1) - [mit](https://github.com/Milad-Akarie/auto_route_library/blob/master/LICENSE)
+* [@aws-crypto/util](https://github.com/aws/aws-sdk-js-crypto-helpers) (v 5.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Milad-Akarie/auto_route_library](https://github.com/Milad-Akarie/auto_route_library) (v 9.3.1) - [mit](https://github.com/Milad-Akarie/auto_route_library/blob/master/LICENSE)
+* [@aws-sdk/client-s3](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/clients/client-s3) (v 3.1020.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/boolean_selector) (v 2.1.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@aws-sdk/core](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/core) (v 3.973.26) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build) (v 2.4.2) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/crc64-nvme](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/crc64-nvme) (v 3.972.5) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build_config) (v 1.1.1) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-env](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-env) (v 3.972.24) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build_daemon) (v 4.0.2) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-http](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-http) (v 3.972.26) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build_resolvers) (v 2.4.4) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-ini](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-ini) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build_runner) (v 2.4.15) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-login](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-login) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/build](https://github.com/dart-lang/build/tree/master/build_runner_core) (v 8.0.0) - [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-node](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-node) (v 3.972.28) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* build_runner_dart_flags (v 0.0.1) - [other]()
+* [@aws-sdk/credential-provider-process](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-process) (v 3.972.24) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* build_runner_dart_flags_annotation (v 0.0.1) - [other]()
+* [@aws-sdk/credential-provider-sso](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-sso) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/built_collection.dart](https://github.com/google/built_collection.dart) (v 5.1.1) - [bsd-3-clause](https://github.com/google/built_collection.dart/blob/master/LICENSE)
+* [@aws-sdk/credential-provider-web-identity](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/credential-provider-web-identity) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/built_value.dart](https://github.com/google/built_value.dart/tree/master/built_value) (v 8.9.3) - [bsd-3-clause](https://github.com/google/built_value.dart/blob/master/LICENSE)
+* [@aws-sdk/lib-storage](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/lib/lib-storage) (v 3.1020.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/characters) (v 1.4.0) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-sdk/middleware-bucket-endpoint](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-bucket-endpoint) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/json_serializable.dart](https://github.com/google/json_serializable.dart/tree/master/checked_yaml) (v 2.0.3) - [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
+* [@aws-sdk/middleware-expect-continue](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-expect-continue) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [invertase/dart-cli-utilities](https://github.com/invertase/dart-cli-utilities/tree/main/packages/ci) (v 0.1.0) - [apache-2.0](https://github.com/invertase/dart-cli-utilities/blob/main/LICENSE)
+* [@aws-sdk/middleware-flexible-checksums](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-flexible-checksums) (v 3.974.6) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [VeryGoodOpenSource/cli_completion](https://github.com/VeryGoodOpenSource/cli_completion) (v 0.5.1) - [mit](https://github.com/VeryGoodOpenSource/cli_completion/blob/main/LICENSE)
+* [@aws-sdk/middleware-host-header](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-host-header) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* cli_dart_lokalise (v 0.1.0) - [other]()
+* [@aws-sdk/middleware-location-constraint](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-location-constraint) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/cli_util) (v 0.4.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@aws-sdk/middleware-logger](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-logger) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/clock) (v 1.1.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@aws-sdk/middleware-recursion-detection](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-recursion-detection) (v 3.972.9) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/code_builder) (v 4.10.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@aws-sdk/middleware-sdk-s3](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-sdk-s3) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/collection) (v 1.19.1) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-sdk/middleware-ssec](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-ssec) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [MichaelFenwick/Color](https://github.com/MichaelFenwick/Color) (v 3.0.0) - [mit](https://github.com/MichaelFenwick/Color/blob/master/LICENSE)
+* [@aws-sdk/middleware-user-agent](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/middleware-user-agent) (v 3.972.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/convert) (v 3.1.2) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-sdk/nested-clients](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/nested-clients) (v 3.996.17) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/cross_file) (v 0.3.4+2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@aws-sdk/region-config-resolver](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/region-config-resolver) (v 3.972.10) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/crypto) (v 3.0.6) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@aws-sdk/s3-request-presigner](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/s3-request-presigner) (v 3.1020.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/csslib) (v 1.0.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@aws-sdk/signature-v4-multi-region](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/signature-v4-multi-region) (v 3.996.15) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [invertase/dart_custom_lint](https://github.com/invertase/dart_custom_lint) (v 0.7.5) - [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
+* [@aws-sdk/token-providers](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/token-providers) (v 3.1020.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [invertase/dart_custom_lint](https://github.com/invertase/dart_custom_lint) (v 0.7.5) - [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
+* [@aws-sdk/types](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/types) (v 3.973.6) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [invertase/dart_custom_lint](https://github.com/invertase/dart_custom_lint) (v 0.7.5) - [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
+* [@aws-sdk/util-arn-parser](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/util-arn-parser) (v 3.972.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [invertase/dart_custom_lint](https://github.com/invertase/dart_custom_lint) (v 1.0.0+7.3.0) - [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
+* [@aws-sdk/util-endpoints](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages/util-endpoints) (v 3.996.5) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [espresso3389/flutter_oss_licenses](https://github.com/espresso3389/flutter_oss_licenses) (v 3.0.4) - [mit](https://github.com/espresso3389/flutter_oss_licenses/blob/master/LICENSE)
+* [@aws-sdk/util-format-url](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/util-format-url) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/dart_style](https://github.com/dart-lang/dart_style) (v 3.0.1) - [bsd-3-clause](https://github.com/dart-lang/dart_style/blob/main/LICENSE)
+* [@aws-sdk/util-locate-window](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/util-locate-window) (v 3.965.5) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [leisim/dartx](https://github.com/leisim/dartx) (v 1.2.0) - [apache-2.0](https://github.com/simc/dartx/blob/master/LICENSE)
+* [@aws-sdk/util-user-agent-browser](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/util-user-agent-browser) (v 3.972.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [cfug/dio](https://github.com/cfug/dio/blob/main/dio) (v 5.8.0+1) - [mit](https://github.com/cfug/dio/blob/main/LICENSE)
+* [@aws-sdk/util-user-agent-node](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/util-user-agent-node) (v 3.973.13) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [cfug/dio](https://github.com/cfug/dio/blob/main/plugins/web_adapter) (v 2.1.0) - [mit](https://github.com/cfug/dio/blob/main/LICENSE)
+* [@aws-sdk/xml-builder](https://github.com/aws/aws-sdk-js-v3/tree/HEAD/packages-internal/xml-builder) (v 3.972.16) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [ajilo297/Flutter-Dotted-Border](https://github.com/ajilo297/Flutter-Dotted-Border) (v 2.1.0) - [mit](https://github.com/ajilo297/Flutter-Dotted-Border/blob/master/LICENSE)
+* [@aws/lambda-invoke-store](https://github.com/awslabs/aws-lambda-invoke-store) (v 0.2.4) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [felangel/equatable](https://github.com/felangel/equatable) (v 2.0.7) - [mit](https://github.com/felangel/equatable/blob/master/LICENSE)
+* [@babel/code-frame](https://github.com/babel/babel/tree/HEAD/packages/babel-code-frame) (v 7.29.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/native](https://github.com/dart-lang/native/tree/main/pkgs/ffi) (v 2.1.3) - [bsd-3-clause](https://github.com/dart-lang/native/blob/main/LICENSE)
+* [@babel/code-frame](https://github.com/babel/babel/tree/HEAD/packages/babel-code-frame) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/file) (v 7.0.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@babel/compat-data](https://github.com/babel/babel/tree/HEAD/packages/babel-compat-data) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [miguelpruivo/flutter_file_picker](https://github.com/miguelpruivo/flutter_file_picker) (v 9.2.1) - [mit](https://github.com/miguelpruivo/flutter_file_picker/blob/master/LICENSE)
+* [@babel/core](https://github.com/babel/babel/tree/HEAD/packages/babel-core) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/fixnum) (v 1.1.1) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@babel/generator](https://github.com/babel/babel/tree/HEAD/packages/babel-generator) (v 7.29.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart) (v 0.69.2) - [mit](https://github.com/imaNNeo/fl_chart/blob/main/LICENSE)
+* [@babel/generator](https://github.com/babel/babel/tree/HEAD/packages/babel-generator) (v 7.29.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter](https://flutter.dev) (v 3.29.3) - [other]()
+* [@babel/helper-compilation-targets](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-compilation-targets) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [FlutterGen/flutter_gen](https://github.com/FlutterGen/flutter_gen) (v 5.9.0) - [mit](https://github.com/FlutterGen/flutter_gen/blob/main/LICENSE)
+* [@babel/helper-globals](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-globals) (v 7.28.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [FlutterGen/flutter_gen](https://github.com/FlutterGen/flutter_gen) (v 5.9.0) - [mit](https://github.com/FlutterGen/flutter_gen/blob/main/LICENSE)
+* [@babel/helper-globals](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-globals) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/flutter_markdown) (v 0.7.6+2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/helper-module-imports](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-module-imports) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [espresso3389/flutter_oss_licenses](https://github.com/espresso3389/flutter_oss_licenses) (v 3.0.4) - [mit](https://github.com/espresso3389/flutter_oss_licenses/blob/master/LICENSE)
+* [@babel/helper-module-transforms](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-module-transforms) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/flutter_plugin_android_lifecycle) (v 2.0.24) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/helper-string-parser](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-string-parser) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/third_party/packages/flutter_svg) (v 2.0.17) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/helper-validator-identifier](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-validator-identifier) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/third_party/packages/flutter_svg_test) (v 1.0.3) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/helper-validator-option](https://github.com/babel/babel/tree/HEAD/packages/babel-helper-validator-option) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [fluttercommunity/get_it](https://github.com/fluttercommunity/get_it) (v 8.0.3) - [mit](https://github.com/fluttercommunity/get_it/blob/master/LICENSE)
+* [@babel/helpers](https://github.com/babel/babel/tree/HEAD/packages/babel-helpers) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/glob) (v 2.1.3) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@babel/parser](https://github.com/babel/babel/tree/HEAD/packages/babel-parser) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [a14n/dart-google-maps](https://github.com/a14n/dart-google-maps) (v 8.1.1) - [apache-2.0](https://github.com/a14n/dart-google-maps/blob/master/LICENSE)
+* [@babel/parser](https://github.com/babel/babel/tree/HEAD/packages/babel-parser) (v 7.29.9) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter) (v 2.10.0) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/runtime](https://github.com/babel/babel/tree/HEAD/packages/babel-runtime) (v 7.29.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_android) (v 2.14.12) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/template](https://github.com/babel/babel/tree/HEAD/packages/babel-template) (v 7.28.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_ios) (v 2.13.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/template](https://github.com/babel/babel/tree/HEAD/packages/babel-template) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_platform_interface) (v 2.10.0) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/traverse](https://github.com/babel/babel/tree/HEAD/packages/babel-traverse) (v 7.29.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_web) (v 0.5.10) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@babel/traverse](https://github.com/babel/babel/tree/HEAD/packages/babel-traverse) (v 7.29.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/graphs) (v 2.3.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@babel/types](https://github.com/babel/babel/tree/HEAD/packages/babel-types) (v 7.29.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [CaiJingLong/dart_hashcodes](https://github.com/CaiJingLong/dart_hashcodes) (v 2.0.0) - [bsd-3-clause](https://github.com/CaiJingLong/dart_hashcodes/blob/master/LICENSE)
+* [@babel/types](https://github.com/babel/babel/tree/HEAD/packages/babel-types) (v 7.29.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/html) (v 0.15.5) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@clickhouse/client](https://github.com/ClickHouse/clickhouse-js) (v 1.18.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/http](https://github.com/dart-lang/http/tree/master/pkgs/http) (v 1.3.0) - [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
+* [@clickhouse/client-common](https://github.com/ClickHouse/clickhouse-js) (v 1.18.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [lomsa-dev/http-mock-adapter](https://github.com/lomsa-dev/http-mock-adapter) (v 0.6.1) - [mit](https://github.com/lomsa-com/http-mock-adapter/blob/main/LICENSE)
+* [@dagrejs/dagre](https://github.com/dagrejs/dagre) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/http](https://github.com/dart-lang/http/tree/master/pkgs/http_multi_server) (v 3.2.2) - [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
+* [@dagrejs/graphlib](https://github.com/dagrejs/graphlib) (v 4.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/http_parser](https://github.com/dart-lang/http_parser) (v 4.0.2) - [bsd-3-clause](https://github.com/dart-archive/http_parser/blob/master/LICENSE)
+* [@deck.gl/core](https://github.com/visgl/deck.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [CaiJingLong/dart_image_size_getter](https://github.com/CaiJingLong/dart_image_size_getter) (v 2.4.0) - [apache-2.0](https://github.com/fluttercandies/dart_image_size_getter/blob/main/LICENSE)
+* [@deck.gl/layers](https://github.com/visgl/deck.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/i18n](https://github.com/dart-lang/i18n/tree/main/pkgs/intl) (v 0.19.0) - [bsd-3-clause](https://github.com/dart-lang/i18n/blob/main/LICENSE)
+* [@deck.gl/react](https://github.com/visgl/deck.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/io) (v 1.0.5) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@deck.gl/widgets](https://github.com/visgl/deck.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/js) (v 0.7.1) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@dnd-kit/accessibility](https://github.com/clauderic/dnd-kit/tree/HEAD/packages/accessibility) (v 3.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [google/json_serializable.dart](https://github.com/google/json_serializable.dart/tree/master/json_annotation) (v 4.9.0) - [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
+* [@dnd-kit/core](https://github.com/clauderic/dnd-kit/tree/HEAD/packages/core) (v 6.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [ozaner/json_bigint](https://github.com/ozaner/json_bigint) (v 3.1.0) - [bsd-3-clause](https://github.com/ozaner/json_bigint/blob/main/LICENSE)
+* [@dnd-kit/sortable](https://github.com/clauderic/dnd-kit/tree/HEAD/packages/sortable) (v 10.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [google/json_serializable.dart](https://github.com/google/json_serializable.dart/tree/master/json_serializable) (v 6.9.4) - [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
+* [@dnd-kit/utilities](https://github.com/clauderic/dnd-kit/tree/HEAD/packages/utilities) (v 3.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/leak_tracker](https://github.com/dart-lang/leak_tracker/tree/main/pkgs/leak_tracker) (v 10.0.8) - [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
+* [@fastify/otel](https://github.com/fastify/otel) (v 0.17.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/leak_tracker](https://github.com/dart-lang/leak_tracker/tree/main/pkgs/leak_tracker_flutter_testing) (v 3.0.9) - [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
+* [@floating-ui/core](https://github.com/floating-ui/floating-ui/tree/HEAD/packages/core) (v 1.7.5) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/leak_tracker](https://github.com/dart-lang/leak_tracker/tree/main/pkgs/leak_tracker_testing) (v 3.0.1) - [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
+* [@floating-ui/dom](https://github.com/floating-ui/floating-ui/tree/HEAD/packages/dom) (v 1.7.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* library_flutter_architecture (v 1.0.0) - [other]()
+* [@floating-ui/utils](https://github.com/floating-ui/floating-ui/tree/HEAD/packages/utils) (v 0.2.11) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [library_flutter_electra](https://monta-app.github.io/library-flutter-electra) (v 1.0.0) - [other]()
+* [@formatjs/bigdecimal](https://github.com/formatjs/formatjs.git) (v 0.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* library_flutter_lints (v 0.0.1) - [other]()
+* [@formatjs/ecma402-abstract](https://github.com/formatjs/formatjs) (v 3.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* library_flutter_userflow (v 0.1.0+1) - [other]()
+* [@formatjs/fast-memoize](https://github.com/formatjs/formatjs.git) (v 3.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [SourceHorizon/logger](https://github.com/SourceHorizon/logger) (v 2.5.0) - [mit](https://github.com/SourceHorizon/logger/blob/main/LICENSE)
+* [@formatjs/icu-messageformat-parser](https://github.com/formatjs/formatjs/tree/HEAD/packages/icu-messageformat-parser) (v 3.5.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/logging) (v 1.3.0) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@formatjs/icu-skeleton-parser](https://github.com/formatjs/formatjs/tree/HEAD/packages/icu-skeleton-parser) (v 2.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/markdown) (v 7.3.0) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@formatjs/intl-localematcher](https://github.com/formatjs/formatjs.git) (v 0.8.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [material-foundation/material-color-utilities](https://github.com/material-foundation/material-color-utilities/tree/main/dart) (v 0.11.1) - [apache-2.0](https://github.com/material-foundation/material-color-utilities/blob/main/LICENSE)
+* [@googlemaps/js-api-loader](https://github.com/googlemaps/js-api-loader) (v 2.0.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/meta) (v 1.16.0) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@grafana/faro-core](https://github.com/grafana/faro-web-sdk/tree/HEAD/packages/core) (v 2.7.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/mime) (v 2.0.0) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@grafana/faro-react](https://github.com/grafana/faro-web-sdk/tree/HEAD/packages/react) (v 2.6.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [mixpanel/mixpanel-flutter](https://github.com/mixpanel/mixpanel-flutter) (v 2.3.3) - [apache-2.0](https://github.com/mixpanel/mixpanel-flutter/blob/main/LICENSE)
+* [@grafana/faro-web-sdk](https://github.com/grafana/faro-web-sdk/tree/HEAD/packages/web-sdk) (v 2.6.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [felangel/mocktail](https://github.com/felangel/mocktail) (v 1.0.4) - [mit](https://github.com/felangel/mocktail/blob/main/LICENSE)
+* [@grafana/faro-web-sdk](https://github.com/grafana/faro-web-sdk/tree/HEAD/packages/web-sdk) (v 2.7.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [felangel/mocktail](https://github.com/felangel/mocktail) (v 1.2.0) - [mit](https://github.com/felangel/mocktail/blob/main/LICENSE)
+* [@grafana/faro-web-tracing](https://github.com/grafana/faro-web-sdk/tree/HEAD/packages/web-tracing) (v 2.6.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [jonahwilliams/mustache](https://github.com/jonahwilliams/mustache) (v 2.0.0) - [bsd-2-clause](https://github.com/jonahwilliams/mustache/blob/master/LICENSE)
+* [@hookform/resolvers](https://github.com/react-hook-form/resolvers) (v 5.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/package_config) (v 2.1.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@ioredis/commands](https://github.com/ioredis/commands) (v 1.10.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [fluttercommunity/plus_plugins](https://github.com/fluttercommunity/plus_plugins/tree/main/packages/package_info_plus/package_info_plus) (v 8.2.1) - [bsd-3-clause](https://github.com/fluttercommunity/plus_plugins/blob/main/LICENSE)
+* [@jridgewell/gen-mapping](https://github.com/jridgewell/sourcemaps/tree/HEAD/packages/gen-mapping) (v 0.3.13) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [fluttercommunity/plus_plugins](https://github.com/fluttercommunity/plus_plugins/tree/main/packages/) (v 3.1.0) - [bsd-3-clause](https://github.com/fluttercommunity/plus_plugins/blob/main/LICENSE)
+* [@jridgewell/remapping](https://github.com/jridgewell/sourcemaps/tree/HEAD/packages/remapping) (v 2.3.5) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/path) (v 1.9.1) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@jridgewell/resolve-uri](https://github.com/jridgewell/resolve-uri) (v 3.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dnfield/flutter_path_drawing](https://github.com/dnfield/flutter_path_drawing) (v 1.0.1) - [mit](https://github.com/dnfield/flutter_path_drawing/blob/master/LICENSE)
+* [@jridgewell/sourcemap-codec](https://github.com/jridgewell/sourcemaps/tree/HEAD/packages/sourcemap-codec) (v 1.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/third_party/packages/path_parsing) (v 1.1.0) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@jridgewell/trace-mapping](https://github.com/jridgewell/sourcemaps/tree/HEAD/packages/trace-mapping) (v 0.3.31) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider_linux) (v 2.2.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@loaders.gl/core](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider_platform_interface) (v 2.1.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@loaders.gl/images](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider_windows) (v 2.3.0) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@loaders.gl/loader-utils](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [petitparser/dart-petitparser](https://github.com/petitparser/dart-petitparser) (v 6.0.2) - [mit](https://github.com/petitparser/dart-petitparser/blob/main/LICENSE)
+* [@loaders.gl/schema](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/platform) (v 3.1.6) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@loaders.gl/schema-utils](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/plugin_platform_interface) (v 2.1.8) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@loaders.gl/worker-utils](https://github.com/visgl/loaders.gl) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/pointer_interceptor/pointer_interceptor) (v 0.10.1+2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@luma.gl/core](https://github.com/visgl/luma.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/pointer_interceptor/pointer_interceptor_ios) (v 0.10.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@luma.gl/engine](https://github.com/visgl/luma.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/pointer_interceptor/pointer_interceptor_platform_interface) (v 0.10.0+1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@luma.gl/shadertools](https://github.com/visgl/luma.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/pointer_interceptor/pointer_interceptor_web) (v 0.10.2+1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@luma.gl/webgl](https://github.com/visgl/luma.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/pool](https://github.com/dart-lang/pool) (v 1.5.1) - [bsd-3-clause](https://github.com/dart-archive/pool/blob/master/LICENSE)
+* [@mapbox/tiny-sdf](https://github.com/mapbox/tiny-sdf) (v 2.2.0) - [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/process) (v 5.0.3) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@math.gl/core](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/pub_semver) (v 2.1.5) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@math.gl/polygon](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [VeryGoodOpenSource/pub_updater](https://github.com/VeryGoodOpenSource/pub_updater) (v 0.5.0) - [mit](https://github.com/VeryGoodOpenSource/pub_updater/blob/main/LICENSE)
+* [@math.gl/sun](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/pubspec_parse) (v 1.5.0) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@math.gl/types](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [ReactiveX/rxdart](https://github.com/ReactiveX/rxdart) (v 0.28.0) - [apache-2.0](https://github.com/ReactiveX/rxdart/blob/master/LICENSE)
+* [@math.gl/web-mercator](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [getsentry/sentry-dart](https://github.com/getsentry/sentry-dart) (v 8.14.1) - [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
+* [@nodable/entities](https://github.com/nodable/val-parsers) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [getsentry/sentry-dart](https://github.com/getsentry/sentry-dart) (v 8.14.1) - [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
+* [@oozcitak/dom](https://github.com/oozcitak/dom) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [getsentry/sentry-dart](https://github.com/getsentry/sentry-dart) (v 8.14.1) - [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
+* [@oozcitak/infra](https://github.com/oozcitak/infra) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [getsentry/sentry-dart](https://github.com/getsentry/sentry-dart) (v 8.14.1) - [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
+* [@oozcitak/url](https://github.com/oozcitak/url) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences) (v 2.5.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@oozcitak/util](https://github.com/oozcitak/util) (v 10.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_android) (v 2.4.5) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@openpanel/sdk](https://www.npmjs.com/package/@openpanel/sdk) (v 1.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_foundation) (v 2.5.4) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@openpanel/web](https://www.npmjs.com/package/@openpanel/web) (v 1.4.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_linux) (v 2.4.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/api](https://github.com/open-telemetry/opentelemetry-js) (v 1.9.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_platform_interface) (v 2.4.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/api-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.207.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_web) (v 2.4.3) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/api-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.212.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_windows) (v 2.4.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/api-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.213.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/shelf](https://github.com/dart-lang/shelf/tree/master/pkgs/shelf) (v 1.4.1) - [bsd-3-clause](https://github.com/dart-lang/shelf/blob/master/LICENSE)
+* [@opentelemetry/api-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/shelf](https://github.com/dart-lang/shelf/tree/master/pkgs/shelf_web_socket) (v 2.0.1) - [bsd-3-clause](https://github.com/dart-lang/shelf/blob/master/LICENSE)
+* [@opentelemetry/api-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.218.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Milad-Akarie/skeletonizer](https://github.com/Milad-Akarie/skeletonizer) (v 1.4.3) - [mit](https://github.com/Milad-Akarie/skeletonizer/blob/main/LICENSE)
+* [@opentelemetry/context-async-hooks](https://github.com/open-telemetry/opentelemetry-js) (v 2.7.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Kavantix/sliver_tools](https://github.com/Kavantix/sliver_tools) (v 0.2.12) - [mit](https://github.com/Kavantix/sliver_tools/blob/master/LICENSE)
+* [@opentelemetry/core](https://github.com/open-telemetry/opentelemetry-js) (v 2.8.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/source_gen](https://github.com/dart-lang/source_gen/tree/master/source_gen) (v 2.0.0) - [bsd-3-clause](https://github.com/dart-lang/source_gen/blob/master/LICENSE)
+* [@opentelemetry/core](https://github.com/open-telemetry/opentelemetry-js) (v 2.12.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/source_helper.dart](https://github.com/google/source_helper.dart) (v 1.3.5) - [apache-2.0](https://github.com/google/source_helper.dart/blob/main/LICENSE)
+* [@opentelemetry/exporter-trace-otlp-http](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/source_span) (v 1.10.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation](https://github.com/open-telemetry/opentelemetry-js) (v 0.207.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Naddiseo/dart-sprintf](https://github.com/Naddiseo/dart-sprintf) (v 7.0.0) - [bsd-2-clause](https://github.com/Naddiseo/dart-sprintf/blob/master/LICENSE)
+* [@opentelemetry/instrumentation](https://github.com/open-telemetry/opentelemetry-js) (v 0.212.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/stack_trace) (v 1.12.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation](https://github.com/open-telemetry/opentelemetry-js) (v 0.213.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/stream_channel) (v 2.1.4) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/stream_transform) (v 2.1.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-amqplib](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-amqplib) (v 0.60.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/string_scanner) (v 1.4.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-connect](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-connect) (v 0.56.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/term_glyph) (v 1.2.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-dataloader](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-dataloader) (v 0.30.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [jogboms/time.dart](https://github.com/jogboms/time.dart) (v 2.1.5) - [mit](https://github.com/jogboms/time.dart/blob/master/LICENSE)
+* [@opentelemetry/instrumentation-express](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-express) (v 0.61.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [srawlins/timezone](https://github.com/srawlins/timezone) (v 0.9.4) - [bsd-2-clause](https://github.com/srawlins/timezone/blob/master/LICENSE)
+* [@opentelemetry/instrumentation-fetch](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/timing) (v 1.0.2) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-fs](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-fs) (v 0.32.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [brianegan/transparent_image](https://github.com/brianegan/transparent_image) (v 2.0.1) - [mit](https://github.com/brianegan/transparent_image/blob/master/LICENSE)
+* [@opentelemetry/instrumentation-generic-pool](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-generic-pool) (v 0.56.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/core](https://github.com/dart-lang/core/tree/main/pkgs/typed_data) (v 1.4.0) - [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-graphql](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-graphql) (v 0.61.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher) (v 6.3.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-hapi](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-hapi) (v 0.59.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_android) (v 6.3.14) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-http](https://github.com/open-telemetry/opentelemetry-js) (v 0.213.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_ios) (v 6.3.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-ioredis](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-ioredis) (v 0.61.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_linux) (v 3.2.1) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-kafkajs](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-kafkajs) (v 0.22.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_macos) (v 3.2.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-knex](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-knex) (v 0.57.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_platform_interface) (v 2.3.2) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-koa](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-koa) (v 0.61.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_web) (v 2.3.3) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-lru-memoizer](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-lru-memoizer) (v 0.57.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_windows) (v 3.1.4) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-mongodb](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-mongodb) (v 0.66.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [Daegalus/dart-uuid](https://github.com/Daegalus/dart-uuid) (v 4.5.1) - [mit](https://github.com/daegalus/dart-uuid/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-mongoose](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-mongoose) (v 0.59.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/vector_graphics) (v 1.1.18) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-mysql](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-mysql) (v 0.59.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/vector_graphics_codec) (v 1.1.13) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-mysql2](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-mysql2) (v 0.59.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/vector_graphics_compiler) (v 1.1.16) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-pg](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-pg) (v 0.65.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/vector_math.dart](https://github.com/google/vector_math.dart) (v 2.1.4) - [other](https://github.com/google/vector_math.dart/blob/master/LICENSE)
+* [@opentelemetry/instrumentation-redis](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-redis) (v 0.61.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google/flutter.widgets](https://github.com/google/flutter.widgets/tree/master/packages/visibility_detector) (v 0.4.0+2) - [bsd-3-clause](https://github.com/google/flutter.widgets/blob/master/LICENSE)
+* [@opentelemetry/instrumentation-tedious](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-tedious) (v 0.32.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/sdk](https://github.com/dart-lang/sdk/tree/main/pkg/vm_service) (v 14.3.1) - [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-undici](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/instrumentation-undici) (v 0.23.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/watcher) (v 1.1.1) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/instrumentation-xml-http-request](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/web](https://github.com/dart-lang/web) (v 1.1.0) - [bsd-3-clause](https://github.com/dart-lang/web/blob/main/LICENSE)
+* [@opentelemetry/otlp-exporter-base](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/http](https://github.com/dart-lang/http/tree/master/pkgs/web_socket) (v 0.1.6) - [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
+* [@opentelemetry/otlp-transformer](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/http](https://github.com/dart-lang/http/tree/master/pkgs/web_socket_channel) (v 3.0.2) - [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
+* [@opentelemetry/otlp-transformer](https://github.com/open-telemetry/opentelemetry-js) (v 0.218.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* web_utils (v 1.0.0) - [other]()
+* [@opentelemetry/redis-common](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/redis-common) (v 0.38.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [halildurmus/win32](https://github.com/halildurmus/win32) (v 5.10.1) - [bsd-3-clause](https://github.com/halildurmus/win32/blob/main/LICENSE)
+* [@opentelemetry/resources](https://github.com/open-telemetry/opentelemetry-js) (v 2.7.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [flutter/packages](https://github.com/flutter/packages/tree/main/packages/xdg_directories) (v 1.1.0) - [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
+* [@opentelemetry/resources](https://github.com/open-telemetry/opentelemetry-js) (v 2.8.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [renggli/dart-xml](https://github.com/renggli/dart-xml) (v 6.5.0) - [mit](https://github.com/renggli/dart-xml/blob/main/LICENSE)
+* [@opentelemetry/sdk-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.217.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [dart-lang/tools](https://github.com/dart-lang/tools/tree/main/pkgs/yaml) (v 3.1.3) - [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@opentelemetry/sdk-logs](https://github.com/open-telemetry/opentelemetry-js) (v 0.218.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## Details
-## dart-lang/sdk
-Version: 80.0.0
+* [@opentelemetry/sdk-metrics](https://github.com/open-telemetry/opentelemetry-js) (v 2.7.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@opentelemetry/sdk-trace-base](https://github.com/open-telemetry/opentelemetry-js) (v 2.7.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: Logic that is shared between the front_end and analyzer packages.
+* [@opentelemetry/sdk-trace-base](https://github.com/open-telemetry/opentelemetry-js) (v 2.8.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2019, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@opentelemetry/sdk-trace-web](https://github.com/open-telemetry/opentelemetry-js) (v 2.7.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@opentelemetry/semantic-conventions](https://github.com/open-telemetry/opentelemetry-js) (v 1.40.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@opentelemetry/sql-common](https://github.com/open-telemetry/opentelemetry-js-contrib/tree/HEAD/packages/sql-common) (v 0.41.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/sdk
-Version: 7.3.0
+* [@oxc-project/types](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxc-types) (v 0.134.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@oxc-project/types](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxc-types) (v 0.139.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: This package provides a library that performs static analysis of Dart code.
+* [@prisma/instrumentation](https://github.com/prisma/prisma/tree/HEAD/packages/instrumentation) (v 7.4.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2013, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@probe.gl/env](https://github.com/visgl/probe.gl) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@probe.gl/log](https://github.com/visgl/probe.gl) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@probe.gl/stats](https://github.com/visgl/probe.gl) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## dart-lang/sdk
-Version: 0.13.0
+* [@reduxjs/toolkit](https://github.com/reduxjs/redux-toolkit) (v 2.11.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
+* [@rolldown/pluginutils](https://github.com/rolldown/plugins/tree/HEAD/packages/pluginutils) (v 1.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: A framework and support code for building plugins for the analysis server.
+* [@rrweb/types](https://github.com/rrweb-io/rrweb) (v 2.0.0-alpha.20) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2017, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@rrweb/utils](https://github.com/rrweb-io/rrweb/tree/HEAD/packages/utils) (v 2.1.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry-internal/browser-utils](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry-internal/feedback](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## brendan-duncan/archive
-Version: 3.6.1
+* [@sentry-internal/replay](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [mit](https://github.com/brendan-duncan/archive/blob/main/LICENSE)
+* [@sentry-internal/replay-canvas](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: Provides encoders and decoders for various archive and compression formats such as zip, tar, bzip2, gzip, and zlib.
+* [@sentry/babel-plugin-component-annotate](https://github.com/getsentry/sentry-javascript-bundler-plugins) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> The MIT License
-> 
-> Copyright (c) 2013-2021 Brendan Duncan.
-> All rights reserved.
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in
-> all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-> THE SOFTWARE.
----
+* [@sentry/browser](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry/bundler-plugin-core](https://github.com/getsentry/sentry-javascript-bundler-plugins) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry/cli](https://github.com/getsentry/sentry-cli) (v 2.58.5) - [FSL-1.1-MIT](https://spdx.org/licenses/FSL-1.1-MIT.html)
 
-## dart-lang/core
-Version: 2.6.0
+* [@sentry/core](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@sentry/node](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: Library for defining parsers for parsing raw command-line arguments into a set of options and values using GNU and POSIX style options.
+* [@sentry/node-core](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2013, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@sentry/opentelemetry](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry/react](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@sentry/rollup-plugin](https://github.com/getsentry/sentry-javascript-bundler-plugins) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## dart-lang/core
-Version: 2.12.0
+* [@sentry/tanstackstart-react](https://github.com/getsentry/sentry-javascript) (v 10.45.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@sentry/vite-plugin](https://github.com/getsentry/sentry-javascript-bundler-plugins) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: Utility functions and classes related to the 'dart:async' library.
+* [@smithy/chunked-blob-reader](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/chunked-blob-reader) (v 5.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/chunked-blob-reader-native](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/chunked-blob-reader-native) (v 4.2.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/config-resolver](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/config-resolver) (v 4.4.13) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/core](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/core) (v 3.37.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## Milad-Akarie/auto_route_library
-Version: 9.3.0+1
+* [@smithy/credential-provider-imds](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/credential-provider-imds) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [mit](https://github.com/Milad-Akarie/auto_route_library/blob/master/LICENSE)
+* [@smithy/eventstream-codec](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/eventstream-codec) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: AutoRoute is a declarative routing solution, where everything needed for navigation is automatically generated for you.
+* [@smithy/eventstream-serde-browser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/eventstream-serde-browser) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> MIT License
-> 
-> Copyright (c) 2019 Milad Akarie
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
+* [@smithy/eventstream-serde-config-resolver](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/eventstream-serde-config-resolver) (v 4.3.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/eventstream-serde-node](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/eventstream-serde-node) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/eventstream-serde-universal](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/eventstream-serde-universal) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## Milad-Akarie/auto_route_library
-Version: 9.3.1
+* [@smithy/fetch-http-handler](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/fetch-http-handler) (v 5.3.15) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [mit](https://github.com/Milad-Akarie/auto_route_library/blob/master/LICENSE)
+* [@smithy/hash-blob-browser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/hash-blob-browser) (v 4.2.13) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: AutoRoute is a declarative routing solution, where everything needed for navigation is automatically generated for you.
+* [@smithy/hash-node](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/hash-node) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> MIT License
-> 
-> Copyright (c) 2019 Milad Akarie
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
+* [@smithy/hash-stream-node](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/hash-stream-node) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/invalid-dependency](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/invalid-dependency) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/is-array-buffer](https://github.com/awslabs/smithy-typescript/tree/HEAD/packages/is-array-buffer) (v 2.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/tools
-Version: 2.1.2
+* [@smithy/is-array-buffer](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/is-array-buffer) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
+* [@smithy/md5-js](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/md5-js) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: A flexible syntax for boolean expressions, based on a simplified version of Dart's expression syntax.
+* [@smithy/middleware-content-length](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/middleware-content-length) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2016, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/middleware-endpoint](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/middleware-endpoint) (v 4.4.28) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/middleware-retry](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/middleware-retry) (v 4.4.45) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/middleware-serde](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/middleware-serde) (v 4.2.16) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 2.4.2
+* [@smithy/middleware-stack](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/middleware-stack) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/node-config-provider](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/node-config-provider) (v 4.3.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: A package for authoring build_runner compatible code generators.
+* [@smithy/node-http-handler](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/node-http-handler) (v 4.5.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2016, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/property-provider](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/property-provider) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/protocol-http](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/protocol-http) (v 5.3.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/querystring-builder](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/querystring-builder) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 1.1.1
+* [@smithy/querystring-parser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/querystring-parser) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/service-error-classification](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/service-error-classification) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: Format definition and support for parsing `build.yaml` configuration.
+* [@smithy/shared-ini-file-loader](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/shared-ini-file-loader) (v 4.4.7) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2017, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/signature-v4](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/signature-v4) (v 5.3.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/smithy-client](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/smithy-client) (v 4.12.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/types](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/types) (v 4.13.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 4.0.2
+* [@smithy/types](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/types) (v 4.19.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/url-parser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/url-parser) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: A daemon for running Dart builds.
+* [@smithy/util-base64](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-base64) (v 4.3.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2019, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/util-body-length-browser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-body-length-browser) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-body-length-node](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-body-length-node) (v 4.2.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-buffer-from](https://github.com/awslabs/smithy-typescript/tree/HEAD/packages/util-buffer-from) (v 2.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 2.4.4
+* [@smithy/util-buffer-from](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-buffer-from) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/util-config-provider](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-config-provider) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: Resolve Dart code in a Builder
+* [@smithy/util-defaults-mode-browser](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-defaults-mode-node) (v 4.3.44) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2018, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/util-defaults-mode-node](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-defaults-mode-node) (v 4.2.48) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-endpoints](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-endpoints) (v 3.3.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-hex-encoding](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-hex-encoding) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 2.4.15
+* [@smithy/util-middleware](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-middleware) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/util-retry](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-retry) (v 4.2.12) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: A build system for Dart code generation and modular compilation.
+* [@smithy/util-stream](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-stream) (v 4.5.21) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-> Copyright 2016, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@smithy/util-uri-escape](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-uri-escape) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-utf8](https://github.com/awslabs/smithy-typescript/tree/HEAD/packages/util-utf8) (v 2.3.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
+* [@smithy/util-utf8](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-utf8) (v 4.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-## dart-lang/build
-Version: 8.0.0
+* [@smithy/util-waiter](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/util-waiter) (v 4.2.14) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/build/blob/master/LICENSE)
+* [@smithy/uuid](https://github.com/smithy-lang/smithy-typescript/tree/HEAD/packages/uuid) (v 1.1.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: Core tools to organize the structure of a build and run Builders.
+* [@standard-schema/spec](https://github.com/standard-schema/standard-schema) (v 1.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2018, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@standard-schema/spec](https://github.com/standard-schema/standard-schema) (v 1.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@standard-schema/utils](https://github.com/standard-schema/standard-schema) (v 0.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@stripe/react-stripe-js](https://github.com/stripe/react-stripe-js) (v 3.10.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## build_runner_dart_flags
-Version: 0.0.1
+* [@stripe/stripe-js](https://github.com/stripe/stripe-js) (v 5.10.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [other]()
+* [@swc/helpers](https://github.com/swc-project/swc/tree/HEAD/packages/helpers) (v 0.5.23) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-Description: Generates type-safe class representations for hierarchical flags
+* [@tailwindcss/node](https://github.com/tailwindlabs/tailwindcss/tree/HEAD/packages/@tailwindcss-node) (v 4.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> 
----
+* [@tailwindcss/oxide](https://github.com/tailwindlabs/tailwindcss/tree/HEAD/crates/node) (v 4.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tailwindcss/vite](https://github.com/tailwindlabs/tailwindcss/tree/HEAD/packages/@tailwindcss-vite) (v 4.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/history](https://github.com/TanStack/router/tree/HEAD/packages/history) (v 1.162.4) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## build_runner_dart_flags_annotation
-Version: 0.0.1
+* [@tanstack/query-async-storage-persister](https://github.com/TanStack/query/tree/HEAD/packages/query-async-storage-persister) (v 5.102.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [other]()
+* [@tanstack/query-core](https://github.com/TanStack/query/tree/HEAD/packages/query-core) (v 5.102.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: The annotation package for flags generator
+* [@tanstack/query-persist-client-core](https://github.com/TanStack/query/tree/HEAD/packages/query-persist-client-core) (v 5.102.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> 
----
+* [@tanstack/react-query](https://github.com/TanStack/query/tree/HEAD/packages/react-query) (v 5.102.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-query-persist-client](https://github.com/TanStack/query/tree/HEAD/packages/react-query-persist-client) (v 5.102.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-router](https://github.com/TanStack/router/tree/HEAD/packages/react-router) (v 1.170.41) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## google/built_collection.dart
-Version: 5.1.1
+* [@tanstack/react-router-ssr-query](https://github.com/TanStack/router/tree/HEAD/packages/react-router-ssr-query) (v 1.167.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/google/built_collection.dart/blob/master/LICENSE)
+* [@tanstack/react-start](https://github.com/TanStack/router/tree/HEAD/packages/react-start) (v 1.168.60) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: Immutable collections based on the SDK collections. Each SDK collection class is split into a new immutable collection class and a corresponding mutable builder class.
+* [@tanstack/react-start-client](https://github.com/TanStack/router/tree/HEAD/packages/react-start-client) (v 1.168.39) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-start-rsc](https://github.com/TanStack/router/tree/HEAD/packages/react-start-rsc) (v 0.1.59) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2015, Google Inc. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->    * Redistributions of source code must retain the above copyright
-> notice, this list of conditions and the following disclaimer.
->    * Redistributions in binary form must reproduce the above
-> copyright notice, this list of conditions and the following disclaimer
-> in the documentation and/or other materials provided with the
-> distribution.
-> 
->    * Neither the name of Google Inc. nor the names of its
-> contributors may be used to endorse or promote products derived from
-> this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@tanstack/react-start-server](https://github.com/TanStack/router/tree/HEAD/packages/react-start-server) (v 1.167.46) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-store](https://github.com/TanStack/store/tree/HEAD/packages/react-store) (v 0.11.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-virtual](https://github.com/TanStack/virtual/tree/HEAD/packages/react-virtual) (v 3.13.26) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## google/built_value.dart
-Version: 8.9.3
+* [@tanstack/router-core](https://github.com/TanStack/router/tree/HEAD/packages/router-core) (v 1.171.34) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/google/built_value.dart/blob/master/LICENSE)
+* [@tanstack/router-generator](https://github.com/TanStack/router/tree/HEAD/packages/router-generator) (v 1.167.40) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: Value types with builders, Dart classes as enums, and serialization. This library is the runtime dependency.
+* [@tanstack/router-plugin](https://github.com/TanStack/router/tree/HEAD/packages/router-plugin) (v 1.168.42) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/router-ssr-query-core](https://github.com/TanStack/router/tree/HEAD/packages/router-ssr-query-core) (v 1.169.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2015, Google Inc. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->    * Redistributions of source code must retain the above copyright
-> notice, this list of conditions and the following disclaimer.
->    * Redistributions in binary form must reproduce the above
-> copyright notice, this list of conditions and the following disclaimer
-> in the documentation and/or other materials provided with the
-> distribution.
-> 
->    * Neither the name of Google Inc. nor the names of its
-> contributors may be used to endorse or promote products derived from
-> this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
+* [@tanstack/router-utils](https://github.com/TanStack/router/tree/HEAD/packages/router-utils) (v 1.162.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/start-client-core](https://github.com/TanStack/router/tree/HEAD/packages/start-client-core) (v 1.170.34) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/start-fn-stubs](https://github.com/TanStack/router/tree/HEAD/packages/start-fn-stubs) (v 1.162.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-## dart-lang/core
-Version: 1.4.0
+* [@tanstack/start-plugin-core](https://github.com/TanStack/router/tree/HEAD/packages/start-plugin-core) (v 1.171.49) - [MIT](https://spdx.org/licenses/MIT.html)
 
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
+* [@tanstack/start-server-core](https://github.com/TanStack/router/tree/HEAD/packages/start-server-core) (v 1.169.39) - [MIT](https://spdx.org/licenses/MIT.html)
 
-Description: String replacement with operations that are Unicode/grapheme cluster aware.
+* [@tanstack/start-storage-context](https://github.com/TanStack/router/tree/HEAD/packages/start-storage-context) (v 1.167.36) - [MIT](https://spdx.org/licenses/MIT.html)
 
-> Copyright 2019, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## google/json_serializable.dart
-Version: 2.0.3
-
-License: [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
-
-Description: Generate more helpful exceptions when decoding YAML documents using package:json_serializable and package:yaml.
-
-> Copyright 2019, the Dart project authors. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## invertase/dart-cli-utilities
-Version: 0.1.0
-
-License: [apache-2.0](https://github.com/invertase/dart-cli-utilities/blob/main/LICENSE)
-
-Description: Detect whether you're running in a CI environment and information about the CI vendor.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2021 Invertase Limited
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## VeryGoodOpenSource/cli_completion
-Version: 0.5.1
-
-License: [mit](https://github.com/VeryGoodOpenSource/cli_completion/blob/main/LICENSE)
-
-Description: Completion functionality for Dart Command-Line Interfaces built using CommandRunner. Built by Very Good Ventures.
-
-> MIT License
-> 
-> Copyright (c) 2022 Very Good Ventures
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## cli_dart_lokalise
-Version: 0.1.0
-
-License: [other]()
-
-Description: A tool for bundling latest translations from Lokalise into current working directory of a Flutter project.
-
-> 
----
-
-
-
-## dart-lang/tools
-Version: 0.4.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A library to help in building Dart command-line apps.
-
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.1.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A fakeable wrapper for dart:core clock APIs.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright [yyyy] [name of copyright owner]
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## dart-lang/tools
-Version: 4.10.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A fluent, builder-based library for generating valid Dart code.
-
-> Copyright 2016, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/core
-Version: 1.19.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Collections and utilities functions and classes related to collections.
-
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## MichaelFenwick/Color
-Version: 3.0.0
-
-License: [mit](https://github.com/MichaelFenwick/Color/blob/master/LICENSE)
-
-Description: A simple Dart package exposing a Color class which can be used to create, convert, alter, and compare colors in a variety of colorspaces.
-
-> The MIT License (MIT)
-> 
-> Copyright (c) 2014 Michael Fenwick
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of
-> this software and associated documentation files (the "Software"), to deal in
-> the Software without restriction, including without limitation the rights to
-> use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
-> the Software, and to permit persons to whom the Software is furnished to do so,
-> subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-> FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
-> COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-> IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-> CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## dart-lang/core
-Version: 3.1.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Utilities for converting between data representations. Provides a number of Sink, Codec, Decoder, and Encoder types.
-
-> Copyright 2015, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.3.4+2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: An abstraction to allow working with files across multiple platforms.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/core
-Version: 3.0.6
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Implementations of SHA, MD5, and HMAC cryptographic functions.
-
-> Copyright 2015, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.0.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A library for parsing and analyzing CSS (Cascading Style Sheets).
-
-> Copyright 2013, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## invertase/dart_custom_lint
-Version: 0.7.5
-
-License: [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
-
-Description: Lint rules are a powerful way to improve the maintainability of a project. Custom Lint allows package authors and developers to easily write custom lint rules.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2020 Invertase Limited
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## invertase/dart_custom_lint
-Version: 0.7.5
-
-License: [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
-
-Description: A package to help writing custom linters
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2020 Invertase Limited
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## invertase/dart_custom_lint
-Version: 0.7.5
-
-License: [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
-
-Description: A package to help writing custom linters
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2020 Invertase Limited
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## invertase/dart_custom_lint
-Version: 1.0.0+7.3.0
-
-License: [apache-2.0](https://github.com/invertase/dart_custom_lint/blob/main/LICENSE)
-
-Description: A package that exports visitors for CustomLint.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2020 Invertase Limited
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## espresso3389/flutter_oss_licenses
-Version: 3.0.4
-
-License: [mit](https://github.com/espresso3389/flutter_oss_licenses/blob/master/LICENSE)
-
-Description: A library to make it easy to extract OSS license information from Dart packages using pubspec.yaml
-
-> MIT License
-> 
-> Copyright (c) 2019 Takashi Kawasaki
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/dart_style
-Version: 3.0.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/dart_style/blob/main/LICENSE)
-
-Description: Opinionated, automatic Dart source code formatter. Provides an API and a CLI tool.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## leisim/dartx
-Version: 1.2.0
-
-License: [apache-2.0](https://github.com/simc/dartx/blob/master/LICENSE)
-
-Description: Superpowers for Dart. Collection of useful static extension methods.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2019 Simon Leier
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## cfug/dio
-Version: 5.8.0+1
-
-License: [mit](https://github.com/cfug/dio/blob/main/LICENSE)
-
-Description: A powerful HTTP networking package,
-supports Interceptors,
-Aborting and canceling a request,
-Custom adapters, Transformers, etc.
-
-
-> MIT License
-> 
-> Copyright (c) 2018 Wen Du (wendux)
-> Copyright (c) 2022 The CFUG Team
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## cfug/dio
-Version: 2.1.0
-
-License: [mit](https://github.com/cfug/dio/blob/main/LICENSE)
-
-Description: An adapter that supports Dio on Web.
-
-> MIT License
-> 
-> Copyright (c) 2018 Wen Du (wendux)
-> Copyright (c) 2022 The CFUG Team
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## ajilo297/Flutter-Dotted-Border
-Version: 2.1.0
-
-License: [mit](https://github.com/ajilo297/Flutter-Dotted-Border/blob/master/LICENSE)
-
-Description: A flutter package to let users easily add a dashed border around any widget.
-
-> MIT License
-> 
-> Copyright (c) 2019 Ajil Oommen
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## felangel/equatable
-Version: 2.0.7
-
-License: [mit](https://github.com/felangel/equatable/blob/master/LICENSE)
-
-Description: A Dart package that helps to implement value based equality without needing to explicitly override == and hashCode.
-
-> MIT License
-> 
-> Copyright (c) 2024 Felix Angelov
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/native
-Version: 2.1.3
-
-License: [bsd-3-clause](https://github.com/dart-lang/native/blob/main/LICENSE)
-
-Description: Utilities for working with Foreign Function Interface (FFI) code.
-
-> Copyright 2019, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 7.0.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A pluggable, mockable file system abstraction for Dart. Supports local file system access, as well as in-memory file systems, record-replay file systems, and chroot file systems.
-
-> Copyright 2017, the Dart project authors. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## miguelpruivo/flutter_file_picker
-Version: 9.2.1
-
-License: [mit](https://github.com/miguelpruivo/flutter_file_picker/blob/master/LICENSE)
-
-Description: A package that allows you to use a native file explorer to pick single or multiple absolute file paths, with extension filtering support.
-
-> MIT License
-> 
-> Copyright (c) 2018 Miguel Ruivo
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/core
-Version: 1.1.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Library for 32- and 64-bit signed fixed-width integers with consistent behavior between native and JS runtimes.
-
-> Copyright 2014, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## imaNNeo/fl_chart
-Version: 0.69.2
-
-License: [mit](https://github.com/imaNNeo/fl_chart/blob/main/LICENSE)
-
-Description: A highly customizable Flutter chart library that supports Line Chart, Bar Chart, Pie Chart, Scatter Chart, and Radar Chart.
-
-> MIT License
-> 
-> Copyright (c) 2022 Flutter 4 Fun
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter
-Version: 3.29.3
-
-License: [other]()
-
-Description: A framework for writing Flutter applications
-
-> Copyright 2014 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## FlutterGen/flutter_gen
-Version: 5.9.0
-
-License: [mit](https://github.com/FlutterGen/flutter_gen/blob/main/LICENSE)
-
-Description: The Flutter code generator for your assets, fonts, colors, … — Get rid of all String-based APIs.
-
-> MIT License
-> 
-> Copyright (c) 2020-2022 FlutterGen
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## FlutterGen/flutter_gen
-Version: 5.9.0
-
-License: [mit](https://github.com/FlutterGen/flutter_gen/blob/main/LICENSE)
-
-Description: The Flutter code generator for your assets, fonts, colors, … — Get rid of all String-based APIs.
-
-> MIT License
-> 
-> Copyright (c) 2020-2022 FlutterGen
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 0.7.6+2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A Markdown renderer for Flutter. Create rich text output, including text styles, tables, links, and more, from plain text data formatted with simple Markdown tags.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## espresso3389/flutter_oss_licenses
-Version: 3.0.4
-
-License: [mit](https://github.com/espresso3389/flutter_oss_licenses/blob/master/LICENSE)
-
-Description: A tool to generate detail and better OSS license list using pubspec.yaml/lock files.
-
-> MIT License
-> 
-> Copyright (c) 2019 Takashi Kawasaki
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 2.0.24
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Flutter plugin for accessing an Android Lifecycle within other plugins.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.0.17
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: An SVG rendering and widget library for Flutter, which allows painting and displaying Scalable Vector Graphics 1.1 files.
-
-> Copyright (c) 2018 Dan Field
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 1.0.3
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A testing library which makes it easy to test flutter_svg. Built to be used with the flutter_svg package.
-
-> Copyright (c) 2018 Dan Field
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## fluttercommunity/get_it
-Version: 8.0.3
-
-License: [mit](https://github.com/fluttercommunity/get_it/blob/master/LICENSE)
-
-Description: Simple direct Service Locator that allows to decouple the interface from a concrete implementation and  to access the concrete implementation from everywhere in your App"
-
-> MIT License
-> 
-> Copyright (c) 2018 Thomas Burkhart
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/tools
-Version: 2.1.3
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A library to perform Bash-style file and directory globbing.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## a14n/dart-google-maps
-Version: 8.1.1
-
-License: [apache-2.0](https://github.com/a14n/dart-google-maps/blob/master/LICENSE)
-
-Description: With that package you will be able to use Google Maps JavaScript API from Dart scripts.
-
-
-> Apache License
-> Version 2.0, January 2004
-> http://www.apache.org/licenses/
-> 
-> TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
-> 1. Definitions.
-> 
-> "License" shall mean the terms and conditions for use, reproduction,
-> and distribution as defined by Sections 1 through 9 of this document.
-> 
-> "Licensor" shall mean the copyright owner or entity authorized by
-> the copyright owner that is granting the License.
-> 
-> "Legal Entity" shall mean the union of the acting entity and all
-> other entities that control, are controlled by, or are under common
-> control with that entity. For the purposes of this definition,
-> "control" means (i) the power, direct or indirect, to cause the
-> direction or management of such entity, whether by contract or
-> otherwise, or (ii) ownership of fifty percent (50%) or more of the
-> outstanding shares, or (iii) beneficial ownership of such entity.
-> 
-> "You" (or "Your") shall mean an individual or Legal Entity
-> exercising permissions granted by this License.
-> 
-> "Source" form shall mean the preferred form for making modifications,
-> including but not limited to software source code, documentation
-> source, and configuration files.
-> 
-> "Object" form shall mean any form resulting from mechanical
-> transformation or translation of a Source form, including but
-> not limited to compiled object code, generated documentation,
-> and conversions to other media types.
-> 
-> "Work" shall mean the work of authorship, whether in Source or
-> Object form, made available under the License, as indicated by a
-> copyright notice that is included in or attached to the work
-> (an example is provided in the Appendix below).
-> 
-> "Derivative Works" shall mean any work, whether in Source or Object
-> form, that is based on (or derived from) the Work and for which the
-> editorial revisions, annotations, elaborations, or other modifications
-> represent, as a whole, an original work of authorship. For the purposes
-> of this License, Derivative Works shall not include works that remain
-> separable from, or merely link (or bind by name) to the interfaces of,
-> the Work and Derivative Works thereof.
-> 
-> "Contribution" shall mean any work of authorship, including
-> the original version of the Work and any modifications or additions
-> to that Work or Derivative Works thereof, that is intentionally
-> submitted to Licensor for inclusion in the Work by the copyright owner
-> or by an individual or Legal Entity authorized to submit on behalf of
-> the copyright owner. For the purposes of this definition, "submitted"
-> means any form of electronic, verbal, or written communication sent
-> to the Licensor or its representatives, including but not limited to
-> communication on electronic mailing lists, source code control systems,
-> and issue tracking systems that are managed by, or on behalf of, the
-> Licensor for the purpose of discussing and improving the Work, but
-> excluding communication that is conspicuously marked or otherwise
-> designated in writing by the copyright owner as "Not a Contribution."
-> 
-> "Contributor" shall mean Licensor and any individual or Legal Entity
-> on behalf of whom a Contribution has been received by Licensor and
-> subsequently incorporated within the Work.
-> 
-> 2. Grant of Copyright License. Subject to the terms and conditions of
-> this License, each Contributor hereby grants to You a perpetual,
-> worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-> copyright license to reproduce, prepare Derivative Works of,
-> publicly display, publicly perform, sublicense, and distribute the
-> Work and such Derivative Works in Source or Object form.
-> 
-> 3. Grant of Patent License. Subject to the terms and conditions of
-> this License, each Contributor hereby grants to You a perpetual,
-> worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-> (except as stated in this section) patent license to make, have made,
-> use, offer to sell, sell, import, and otherwise transfer the Work,
-> where such license applies only to those patent claims licensable
-> by such Contributor that are necessarily infringed by their
-> Contribution(s) alone or by combination of their Contribution(s)
-> with the Work to which such Contribution(s) was submitted. If You
-> institute patent litigation against any entity (including a
-> cross-claim or counterclaim in a lawsuit) alleging that the Work
-> or a Contribution incorporated within the Work constitutes direct
-> or contributory patent infringement, then any patent licenses
-> granted to You under this License for that Work shall terminate
-> as of the date such litigation is filed.
-> 
-> 4. Redistribution. You may reproduce and distribute copies of the
-> Work or Derivative Works thereof in any medium, with or without
-> modifications, and in Source or Object form, provided that You
-> meet the following conditions:
-> 
-> (a) You must give any other recipients of the Work or
-> Derivative Works a copy of this License; and
-> 
-> (b) You must cause any modified files to carry prominent notices
-> stating that You changed the files; and
-> 
-> (c) You must retain, in the Source form of any Derivative Works
-> that You distribute, all copyright, patent, trademark, and
-> attribution notices from the Source form of the Work,
-> excluding those notices that do not pertain to any part of
-> the Derivative Works; and
-> 
-> (d) If the Work includes a "NOTICE" text file as part of its
-> distribution, then any Derivative Works that You distribute must
-> include a readable copy of the attribution notices contained
-> within such NOTICE file, excluding those notices that do not
-> pertain to any part of the Derivative Works, in at least one
-> of the following places: within a NOTICE text file distributed
-> as part of the Derivative Works; within the Source form or
-> documentation, if provided along with the Derivative Works; or,
-> within a display generated by the Derivative Works, if and
-> wherever such third-party notices normally appear. The contents
-> of the NOTICE file are for informational purposes only and
-> do not modify the License. You may add Your own attribution
-> notices within Derivative Works that You distribute, alongside
-> or as an addendum to the NOTICE text from the Work, provided
-> that such additional attribution notices cannot be construed
-> as modifying the License.
-> 
-> You may add Your own copyright statement to Your modifications and
-> may provide additional or different license terms and conditions
-> for use, reproduction, or distribution of Your modifications, or
-> for any such Derivative Works as a whole, provided Your use,
-> reproduction, and distribution of the Work otherwise complies with
-> the conditions stated in this License.
-> 
-> 5. Submission of Contributions. Unless You explicitly state otherwise,
-> any Contribution intentionally submitted for inclusion in the Work
-> by You to the Licensor shall be under the terms and conditions of
-> this License, without any additional terms or conditions.
-> Notwithstanding the above, nothing herein shall supersede or modify
-> the terms of any separate license agreement you may have executed
-> with Licensor regarding such Contributions.
-> 
-> 6. Trademarks. This License does not grant permission to use the trade
-> names, trademarks, service marks, or product names of the Licensor,
-> except as required for reasonable and customary use in describing the
-> origin of the Work and reproducing the content of the NOTICE file.
-> 
-> 7. Disclaimer of Warranty. Unless required by applicable law or
-> agreed to in writing, Licensor provides the Work (and each
-> Contributor provides its Contributions) on an "AS IS" BASIS,
-> WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-> implied, including, without limitation, any warranties or conditions
-> of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-> PARTICULAR PURPOSE. You are solely responsible for determining the
-> appropriateness of using or redistributing the Work and assume any
-> risks associated with Your exercise of permissions under this License.
-> 
-> 8. Limitation of Liability. In no event and under no legal theory,
-> whether in tort (including negligence), contract, or otherwise,
-> unless required by applicable law (such as deliberate and grossly
-> negligent acts) or agreed to in writing, shall any Contributor be
-> liable to You for damages, including any direct, indirect, special,
-> incidental, or consequential damages of any character arising as a
-> result of this License or out of the use or inability to use the
-> Work (including but not limited to damages for loss of goodwill,
-> work stoppage, computer failure or malfunction, or any and all
-> other commercial damages or losses), even if such Contributor
-> has been advised of the possibility of such damages.
-> 
-> 9. Accepting Warranty or Additional Liability. While redistributing
-> the Work or Derivative Works thereof, You may choose to offer,
-> and charge a fee for, acceptance of support, warranty, indemnity,
-> or other liability obligations and/or rights consistent with this
-> License. However, in accepting such obligations, You may act only
-> on Your own behalf and on Your sole responsibility, not on behalf
-> of any other Contributor, and only if You agree to indemnify,
-> defend, and hold each Contributor harmless for any liability
-> incurred by, or claims asserted against, such Contributor by reason
-> of your accepting any such warranty or additional liability.
-> 
-> END OF TERMS AND CONDITIONS
----
-
-
-
-## flutter/packages
-Version: 2.10.0
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A Flutter plugin for integrating Google Maps in iOS and Android applications.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.14.12
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Android implementation of the google_maps_flutter plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.13.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: iOS implementation of the google_maps_flutter plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.10.0
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A common platform interface for the google_maps_flutter plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.5.10
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Web platform implementation of google_maps_flutter
-
-> google_maps_flutter_web
-> 
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-> --------------------------------------------------------------------------------
-> to_screen_location
-> 
-> The MIT License (MIT)
-> 
-> Copyright (c) 2008 Krasimir Tsonev
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/tools
-Version: 2.3.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Graph algorithms that operate on graphs in any representation.
-
-> Copyright 2017, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## CaiJingLong/dart_hashcodes
-Version: 2.0.0
-
-License: [bsd-3-clause](https://github.com/CaiJingLong/dart_hashcodes/blob/master/LICENSE)
-
-Description: A starting point for Dart libraries or applications.
-
-> BSD 3-Clause License
-> 
-> Copyright (c) 2020, Caijinglong
-> All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are met:
-> 
-> 1. Redistributions of source code must retain the above copyright notice, this
->    list of conditions and the following disclaimer.
-> 
-> 2. Redistributions in binary form must reproduce the above copyright notice,
->    this list of conditions and the following disclaimer in the documentation
->    and/or other materials provided with the distribution.
-> 
-> 3. Neither the name of the copyright holder nor the names of its
->    contributors may be used to endorse or promote products derived from
->    this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-> AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-> IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-> FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-> DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-> SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-> CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-> OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 0.15.5
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: APIs for parsing and manipulating HTML content outside the browser.
-
-> Copyright (c) 2006-2012 The Authors
-> 
-> Contributors:
-> James Graham - jg307@cam.ac.uk
-> Anne van Kesteren - annevankesteren@gmail.com
-> Lachlan Hunt - lachlan.hunt@lachy.id.au
-> Matt McDonald - kanashii@kanashii.ca
-> Sam Ruby - rubys@intertwingly.net
-> Ian Hickson (Google) - ian@hixie.ch
-> Thomas Broyer - t.broyer@ltgt.net
-> Jacques Distler - distler@golem.ph.utexas.edu
-> Henri Sivonen - hsivonen@iki.fi
-> Adam Barth - abarth@webkit.org
-> Eric Seidel - eric@webkit.org
-> The Mozilla Foundation (contributions from Henri Sivonen since 2008)
-> David Flanagan (Mozilla) - dflanagan@mozilla.com
-> Google LLC (contributed the Dart port) - misc@dartlang.org
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## dart-lang/http
-Version: 1.3.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
-
-Description: A composable, multi-platform, Future-based API for HTTP requests.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## lomsa-dev/http-mock-adapter
-Version: 0.6.1
-
-License: [mit](https://github.com/lomsa-com/http-mock-adapter/blob/main/LICENSE)
-
-Description: A simple to use mocking package for Dio intended to be used in tests. It provides various types and methods to declaratively mock request-response communication.
-
-> MIT License
-> 
-> Copyright (c) 2021 Lomsa
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/http
-Version: 3.2.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
-
-Description: A dart:io HttpServer wrapper that handles requests from multiple servers.
-
-> Copyright 2014, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/http_parser
-Version: 4.0.2
-
-License: [bsd-3-clause](https://github.com/dart-archive/http_parser/blob/master/LICENSE)
-
-Description: A platform-independent package for parsing and serializing HTTP formats.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## CaiJingLong/dart_image_size_getter
-Version: 2.4.0
-
-License: [apache-2.0](https://github.com/fluttercandies/dart_image_size_getter/blob/main/LICENSE)
-
-Description: Get image width and height, the library does not completely decode the image file, just read the metadata to get the image width and height.
-
-> Apache License
->                        Version 2.0, January 2004
->                     http://www.apache.org/licenses/
-> 
-> TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
-> 1. Definitions.
-> 
->   "License" shall mean the terms and conditions for use, reproduction,
->   and distribution as defined by Sections 1 through 9 of this document.
-> 
->   "Licensor" shall mean the copyright owner or entity authorized by
->   the copyright owner that is granting the License.
-> 
->   "Legal Entity" shall mean the union of the acting entity and all
->   other entities that control, are controlled by, or are under common
->   control with that entity. For the purposes of this definition,
->   "control" means (i) the power, direct or indirect, to cause the
->   direction or management of such entity, whether by contract or
->   otherwise, or (ii) ownership of fifty percent (50%) or more of the
->   outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->   "You" (or "Your") shall mean an individual or Legal Entity
->   exercising permissions granted by this License.
-> 
->   "Source" form shall mean the preferred form for making modifications,
->   including but not limited to software source code, documentation
->   source, and configuration files.
-> 
->   "Object" form shall mean any form resulting from mechanical
->   transformation or translation of a Source form, including but
->   not limited to compiled object code, generated documentation,
->   and conversions to other media types.
-> 
->   "Work" shall mean the work of authorship, whether in Source or
->   Object form, made available under the License, as indicated by a
->   copyright notice that is included in or attached to the work
->   (an example is provided in the Appendix below).
-> 
->   "Derivative Works" shall mean any work, whether in Source or Object
->   form, that is based on (or derived from) the Work and for which the
->   editorial revisions, annotations, elaborations, or other modifications
->   represent, as a whole, an original work of authorship. For the purposes
->   of this License, Derivative Works shall not include works that remain
->   separable from, or merely link (or bind by name) to the interfaces of,
->   the Work and Derivative Works thereof.
-> 
->   "Contribution" shall mean any work of authorship, including
->   the original version of the Work and any modifications or additions
->   to that Work or Derivative Works thereof, that is intentionally
->   submitted to Licensor for inclusion in the Work by the copyright owner
->   or by an individual or Legal Entity authorized to submit on behalf of
->   the copyright owner. For the purposes of this definition, "submitted"
->   means any form of electronic, verbal, or written communication sent
->   to the Licensor or its representatives, including but not limited to
->   communication on electronic mailing lists, source code control systems,
->   and issue tracking systems that are managed by, or on behalf of, the
->   Licensor for the purpose of discussing and improving the Work, but
->   excluding communication that is conspicuously marked or otherwise
->   designated in writing by the copyright owner as "Not a Contribution."
-> 
->   "Contributor" shall mean Licensor and any individual or Legal Entity
->   on behalf of whom a Contribution has been received by Licensor and
->   subsequently incorporated within the Work.
-> 
-> 2. Grant of Copyright License. Subject to the terms and conditions of
->   this License, each Contributor hereby grants to You a perpetual,
->   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->   copyright license to reproduce, prepare Derivative Works of,
->   publicly display, publicly perform, sublicense, and distribute the
->   Work and such Derivative Works in Source or Object form.
-> 
-> 3. Grant of Patent License. Subject to the terms and conditions of
->   this License, each Contributor hereby grants to You a perpetual,
->   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->   (except as stated in this section) patent license to make, have made,
->   use, offer to sell, sell, import, and otherwise transfer the Work,
->   where such license applies only to those patent claims licensable
->   by such Contributor that are necessarily infringed by their
->   Contribution(s) alone or by combination of their Contribution(s)
->   with the Work to which such Contribution(s) was submitted. If You
->   institute patent litigation against any entity (including a
->   cross-claim or counterclaim in a lawsuit) alleging that the Work
->   or a Contribution incorporated within the Work constitutes direct
->   or contributory patent infringement, then any patent licenses
->   granted to You under this License for that Work shall terminate
->   as of the date such litigation is filed.
-> 
-> 4. Redistribution. You may reproduce and distribute copies of the
->   Work or Derivative Works thereof in any medium, with or without
->   modifications, and in Source or Object form, provided that You
->   meet the following conditions:
-> 
->   (a) You must give any other recipients of the Work or
->       Derivative Works a copy of this License; and
-> 
->   (b) You must cause any modified files to carry prominent notices
->       stating that You changed the files; and
-> 
->   (c) You must retain, in the Source form of any Derivative Works
->       that You distribute, all copyright, patent, trademark, and
->       attribution notices from the Source form of the Work,
->       excluding those notices that do not pertain to any part of
->       the Derivative Works; and
-> 
->   (d) If the Work includes a "NOTICE" text file as part of its
->       distribution, then any Derivative Works that You distribute must
->       include a readable copy of the attribution notices contained
->       within such NOTICE file, excluding those notices that do not
->       pertain to any part of the Derivative Works, in at least one
->       of the following places: within a NOTICE text file distributed
->       as part of the Derivative Works; within the Source form or
->       documentation, if provided along with the Derivative Works; or,
->       within a display generated by the Derivative Works, if and
->       wherever such third-party notices normally appear. The contents
->       of the NOTICE file are for informational purposes only and
->       do not modify the License. You may add Your own attribution
->       notices within Derivative Works that You distribute, alongside
->       or as an addendum to the NOTICE text from the Work, provided
->       that such additional attribution notices cannot be construed
->       as modifying the License.
-> 
->   You may add Your own copyright statement to Your modifications and
->   may provide additional or different license terms and conditions
->   for use, reproduction, or distribution of Your modifications, or
->   for any such Derivative Works as a whole, provided Your use,
->   reproduction, and distribution of the Work otherwise complies with
->   the conditions stated in this License.
-> 
-> 5. Submission of Contributions. Unless You explicitly state otherwise,
->   any Contribution intentionally submitted for inclusion in the Work
->   by You to the Licensor shall be under the terms and conditions of
->   this License, without any additional terms or conditions.
->   Notwithstanding the above, nothing herein shall supersede or modify
->   the terms of any separate license agreement you may have executed
->   with Licensor regarding such Contributions.
-> 
-> 6. Trademarks. This License does not grant permission to use the trade
->   names, trademarks, service marks, or product names of the Licensor,
->   except as required for reasonable and customary use in describing the
->   origin of the Work and reproducing the content of the NOTICE file.
-> 
-> 7. Disclaimer of Warranty. Unless required by applicable law or
->   agreed to in writing, Licensor provides the Work (and each
->   Contributor provides its Contributions) on an "AS IS" BASIS,
->   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->   implied, including, without limitation, any warranties or conditions
->   of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->   PARTICULAR PURPOSE. You are solely responsible for determining the
->   appropriateness of using or redistributing the Work and assume any
->   risks associated with Your exercise of permissions under this License.
-> 
-> 8. Limitation of Liability. In no event and under no legal theory,
->   whether in tort (including negligence), contract, or otherwise,
->   unless required by applicable law (such as deliberate and grossly
->   negligent acts) or agreed to in writing, shall any Contributor be
->   liable to You for damages, including any direct, indirect, special,
->   incidental, or consequential damages of any character arising as a
->   result of this License or out of the use or inability to use the
->   Work (including but not limited to damages for loss of goodwill,
->   work stoppage, computer failure or malfunction, or any and all
->   other commercial damages or losses), even if such Contributor
->   has been advised of the possibility of such damages.
-> 
-> 9. Accepting Warranty or Additional Liability. While redistributing
->   the Work or Derivative Works thereof, You may choose to offer,
->   and charge a fee for, acceptance of support, warranty, indemnity,
->   or other liability obligations and/or rights consistent with this
->   License. However, in accepting such obligations, You may act only
->   on Your own behalf and on Your sole responsibility, not on behalf
->   of any other Contributor, and only if You agree to indemnify,
->   defend, and hold each Contributor harmless for any liability
->   incurred by, or claims asserted against, such Contributor by reason
->   of your accepting any such warranty or additional liability.
-> 
-> END OF TERMS AND CONDITIONS
-> 
-> APPENDIX: How to apply the Apache License to your work.
-> 
->   To apply the Apache License to your work, attach the following
->   boilerplate notice, with the fields enclosed by brackets "[]"
->   replaced with your own identifying information. (Don't include
->   the brackets!)  The text should be enclosed in the appropriate
->   comment syntax for the file format. We also recommend that a
->   file or class name and description of purpose be included on the
->   same "printed page" as the copyright notice for easier
->   identification within third-party archives.
-> 
-> Copyright [2019] [Caijinglong]
-> 
-> Licensed under the Apache License, Version 2.0 (the "License");
-> you may not use this file except in compliance with the License.
-> You may obtain a copy of the License at
-> 
->    http://www.apache.org/licenses/LICENSE-2.0
-> 
-> Unless required by applicable law or agreed to in writing, software
-> distributed under the License is distributed on an "AS IS" BASIS,
-> WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-> See the License for the specific language governing permissions and
-> limitations under the License.
----
-
-
-
-## dart-lang/i18n
-Version: 0.19.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/i18n/blob/main/LICENSE)
-
-Description: Contains code to deal with internationalized/localized messages, date and number formatting and parsing, bi-directional text, and other internationalization issues.
-
-> Copyright 2013, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.0.5
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Utilities for the Dart VM Runtime including support for ANSI colors, file copying, and standard exit code values.
-
-> Copyright 2017, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/sdk
-Version: 0.7.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
-
-Description: Annotations to create static Dart interfaces for JavaScript APIs.
-
-> Copyright 2012, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## google/json_serializable.dart
-Version: 4.9.0
-
-License: [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
-
-Description: Classes and helper functions that support JSON code generation via the `json_serializable` package.
-
-> Copyright 2017, the Dart project authors. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## ozaner/json_bigint
-Version: 3.1.0
-
-License: [bsd-3-clause](https://github.com/ozaner/json_bigint/blob/main/LICENSE)
-
-Description: A json serializer for dart that supports BigInt.
-
-> Copyright 2023 ozaner
-> 
-> Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-> 
-> 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-> 
-> 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
-> 
-> 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## google/json_serializable.dart
-Version: 6.9.4
-
-License: [bsd-3-clause](https://github.com/google/json_serializable.dart/blob/master/LICENSE)
-
-Description: Automatically generate code for converting to and from JSON by annotating Dart classes.
-
-> Copyright 2017, the Dart project authors. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/leak_tracker
-Version: 10.0.8
-
-License: [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
-
-Description: A framework for memory leak tracking for Dart and Flutter applications.
-
-> Copyright 2022, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/leak_tracker
-Version: 3.0.9
-
-License: [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
-
-Description: An internal package to test leak tracking with Flutter.
-
-> Copyright 2022, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/leak_tracker
-Version: 3.0.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/leak_tracker/blob/main/LICENSE)
-
-Description: Leak tracking code intended for usage in tests.
-
-> Copyright 2022, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## library_flutter_architecture
-Version: 1.0.0
-
-License: [other]()
-
-Description: Architectural solutions for efficient, scalable application development and state management.
-
-> TODO: Add your license here.
----
-
-
-
-## library_flutter_electra
-Version: 1.0.0
-
-License: [other]()
-
-Description: A collection of widgets and design resources for building user interfaces according to Monta's design system.
-
-> 
----
-
-
-
-## library_flutter_lints
-Version: 0.0.1
-
-License: [other]()
-
-Description: A set of lints for Flutter apps, packages, and plugins to encourage good coding practices.
-
-> TODO: Add your license here.
----
-
-
-
-## library_flutter_userflow
-Version: 0.1.0+1
-
-License: [other]()
-
-Description: A Very Good Project created by Very Good CLI.
-
-> 
----
-
-
-
-## SourceHorizon/logger
-Version: 2.5.0
-
-License: [mit](https://github.com/SourceHorizon/logger/blob/main/LICENSE)
-
-Description: Small, easy to use and extensible logger which prints beautiful logs.
-
-> MIT License
-> 
-> Copyright (c) 2019 Simon Leier
-> Copyright (c) 2019 Harm Aarts
-> Copyright (c) 2023 Severin Hamader
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/core
-Version: 1.3.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Provides APIs for debugging and error logging, similar to loggers in other languages, such as the Closure JS Logger and java.util.logging.Logger.
-
-> Copyright 2013, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 7.3.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A portable Markdown library written in Dart that can parse Markdown into HTML.
-
-> Copyright 2012, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## material-foundation/material-color-utilities
-Version: 0.11.1
-
-License: [apache-2.0](https://github.com/material-foundation/material-color-utilities/blob/main/LICENSE)
-
-Description: Algorithms and utilities that power the Material Design 3 color system, including choosing theme colors from images and creating tones of colors; all in a new color space.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->    To apply the Apache License to your work, attach the following
->    boilerplate notice, with the fields enclosed by brackets "[]"
->    replaced with your own identifying information. (Don't include
->    the brackets!)  The text should be enclosed in the appropriate
->    comment syntax for the file format. We also recommend that a
->    file or class name and description of purpose be included on the
->    same "printed page" as the copyright notice for easier
->    identification within third-party archives.
-> 
->    Copyright 2021 Google LLC
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## dart-lang/sdk
-Version: 1.16.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
-
-Description: Annotations used to express developer intentions that can't otherwise be deduced by statically analyzing source code.
-
-> Copyright 2016, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 2.0.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Utilities for handling media (MIME) types, including determining a type from a file extension and file contents.
-
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## mixpanel/mixpanel-flutter
-Version: 2.3.3
-
-License: [apache-2.0](https://github.com/mixpanel/mixpanel-flutter/blob/main/LICENSE)
-
-Description: Official Flutter Tracking SDK for Mixpanel Analytics developed and maintained by Mixpanel, Inc.
-
-> Copyright 2022 Mixpanel, Inc.
-> 
-> 
->                                  Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
----
-
-
-
-## felangel/mocktail
-Version: 1.0.4
-
-License: [mit](https://github.com/felangel/mocktail/blob/main/LICENSE)
-
-Description: A Dart mock library which simplifies mocking with null safety support and no manual mocks or code generation.
-
-> The MIT License (MIT)
-> Copyright (c) 2024 Felix Angelov
-> 
-> Permission is hereby granted, free of charge, to any person
-> obtaining a copy of this software and associated documentation
-> files (the "Software"), to deal in the Software without restriction,
-> including without limitation the rights to use, copy, modify, merge,
-> publish, distribute, sublicense, and/or sell copies of the Software,
-> and to permit persons to whom the Software is furnished to do so,
-> subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included
-> in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-> EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-> MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-> IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-> DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-> OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-> USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## felangel/mocktail
-Version: 1.2.0
-
-License: [mit](https://github.com/felangel/mocktail/blob/main/LICENSE)
-
-Description: A Dart package which allows you to mock Image.network in your widget tests with confidence using the mocktail package.
-
-> The MIT License (MIT)
-> Copyright (c) 2024 Felix Angelov
-> 
-> Permission is hereby granted, free of charge, to any person
-> obtaining a copy of this software and associated documentation
-> files (the "Software"), to deal in the Software without restriction,
-> including without limitation the rights to use, copy, modify, merge,
-> publish, distribute, sublicense, and/or sell copies of the Software,
-> and to permit persons to whom the Software is furnished to do so,
-> subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included
-> in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-> EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-> MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-> IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-> DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-> OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-> USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## jonahwilliams/mustache
-Version: 2.0.0
-
-License: [bsd-2-clause](https://github.com/jonahwilliams/mustache/blob/master/LICENSE)
-
-Description: A mustache template library that supports dart2js and dart2native
-
-> Copyright (c) 2013, Greg Lowe
-> All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-> 
-> Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-> Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 2.1.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Support for reading and writing Dart Package Configuration files.
-
-> Copyright 2019, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## fluttercommunity/plus_plugins
-Version: 8.2.1
-
-License: [bsd-3-clause](https://github.com/fluttercommunity/plus_plugins/blob/main/LICENSE)
-
-Description: Flutter plugin for querying information about the application package, such as CFBundleVersion on iOS or versionCode on Android.
-
-> Copyright 2017 The Chromium Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->    * Redistributions of source code must retain the above copyright
-> notice, this list of conditions and the following disclaimer.
->    * Redistributions in binary form must reproduce the above
-> copyright notice, this list of conditions and the following disclaimer
-> in the documentation and/or other materials provided with the
-> distribution.
->    * Neither the name of Google Inc. nor the names of its
-> contributors may be used to endorse or promote products derived from
-> this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## fluttercommunity/plus_plugins
-Version: 3.1.0
-
-License: [bsd-3-clause](https://github.com/fluttercommunity/plus_plugins/blob/main/LICENSE)
-
-Description: A common platform interface for the package_info_plus plugin.
-
-> Copyright 2017 The Chromium Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->    * Redistributions of source code must retain the above copyright
-> notice, this list of conditions and the following disclaimer.
->    * Redistributions in binary form must reproduce the above
-> copyright notice, this list of conditions and the following disclaimer
-> in the documentation and/or other materials provided with the
-> distribution.
->    * Neither the name of Google Inc. nor the names of its
-> contributors may be used to endorse or promote products derived from
-> this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/core
-Version: 1.9.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: A string-based path manipulation library. All of the path operations you know and love, with solid support for Windows, POSIX (Linux and Mac OS X), and the web.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dnfield/flutter_path_drawing
-Version: 1.0.1
-
-License: [mit](https://github.com/dnfield/flutter_path_drawing/blob/master/LICENSE)
-
-Description: A flutter library to help with (Canvas) Path creation and manipulation
-
-
-> Copyright (c) 2018 Dan Field
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 1.1.0
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A Dart library to help with SVG Path parsing and code generation.  Used by Flutter SVG.
-
-
-> Copyright (c) 2018 Dan Field
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 2.2.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Linux implementation of the path_provider plugin
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.1.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A common platform interface for the path_provider plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.3.0
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Windows implementation of the path_provider plugin
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## petitparser/dart-petitparser
-Version: 6.0.2
-
-License: [mit](https://github.com/petitparser/dart-petitparser/blob/main/LICENSE)
-
-Description: A dynamic parser framework to build efficient grammars and parsers quickly.
-
-> The MIT License
-> 
-> Copyright (c) 2006-2023 Lukas Renggli.
-> All rights reserved.
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in
-> all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-> THE SOFTWARE.
----
-
-
-
-## dart-lang/core
-Version: 3.1.6
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: A pluggable, mockable platform information abstraction for Dart.
-
-> Copyright 2017, the Dart project authors. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.1.8
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Reusable base class for platform interfaces of Flutter federated plugins, to help enforce best practices.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.10.1+2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A widget to prevent clicks from being swallowed by underlying HtmlElementViews on the web.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.10.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: iOS implementation of the pointer_interceptor plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.10.0+1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A common platform interface for the pointer_interceptor plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 0.10.2+1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Web implementation of the pointer_interceptor plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/pool
-Version: 1.5.1
-
-License: [bsd-3-clause](https://github.com/dart-archive/pool/blob/master/LICENSE)
-
-Description: Manage a finite pool of resources. Useful for controlling concurrent file system or network requests.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 5.0.3
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A pluggable, mockable process invocation abstraction for Dart.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 2.1.5
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Versions and version constraints implementing pub's versioning policy. This is very similar to vanilla semver, with a few corner cases.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## VeryGoodOpenSource/pub_updater
-Version: 0.5.0
-
-License: [mit](https://github.com/VeryGoodOpenSource/pub_updater/blob/main/LICENSE)
-
-Description: A Dart package which enables checking whether a package is up to date.
-
-> MIT License
-> 
-> Copyright (c) 2021 Very Good Ventures
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/tools
-Version: 1.5.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Simple package for parsing pubspec.yaml files with a type-safe API and rich error reporting.
-
-> Copyright 2018, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## ReactiveX/rxdart
-Version: 0.28.0
-
-License: [apache-2.0](https://github.com/ReactiveX/rxdart/blob/master/LICENSE)
-
-Description: RxDart is an implementation of the popular ReactiveX api for asynchronous programming, leveraging the native Dart Streams api.
-
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright [yyyy] [name of copyright owner]
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## getsentry/sentry-dart
-Version: 8.14.1
-
-License: [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
-
-Description: A crash reporting library for Dart that sends crash reports to Sentry.io. This library supports Dart VM and Web. For Flutter consider sentry_flutter instead.
-
-
-> // Copyright 2014 The Chromium Authors. All rights reserved.
-> //
-> // Redistribution and use in source and binary forms, with or without
-> // modification, are permitted provided that the following conditions are
-> // met:
-> //
-> //    * Redistributions of source code must retain the above copyright
-> // notice, this list of conditions and the following disclaimer.
-> //    * Redistributions in binary form must reproduce the above
-> // copyright notice, this list of conditions and the following disclaimer
-> // in the documentation and/or other materials provided with the
-> // distribution.
-> //    * Neither the name of Google Inc. nor the names of its
-> // contributors may be used to endorse or promote products derived from
-> // this software without specific prior written permission.
-> //
-> // THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> // "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> // LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> // A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> // OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> // SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> // LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> // DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> // THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> // (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> // OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## getsentry/sentry-dart
-Version: 8.14.1
-
-License: [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
-
-Description: An integration which adds support for performance tracing for the Dio package.
-
-> MIT License
-> 
-> Copyright (c) 2019 Sentry
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## getsentry/sentry-dart
-Version: 8.14.1
-
-License: [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
-
-Description: Sentry SDK for Flutter. This package aims to support different Flutter targets by relying on the many platforms supported by Sentry with native SDKs.
-
-> MIT License
-> 
-> Copyright (c) 2019 Sentry
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## getsentry/sentry-dart
-Version: 8.14.1
-
-License: [mit](https://github.com/getsentry/sentry-dart/blob/main/LICENSE)
-
-Description: An integration which adds support for recording log from the logging package.
-
-> MIT License
-> 
-> Copyright (c) 2019 Sentry
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 2.5.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Flutter plugin for reading and writing simple key-value pairs. Wraps NSUserDefaults on iOS and SharedPreferences on Android.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.4.5
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Android implementation of the shared_preferences plugin
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.5.4
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: iOS and macOS implementation of the shared_preferences plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.4.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Linux implementation of the shared_preferences plugin
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.4.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A common platform interface for the shared_preferences plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.4.3
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Web platform implementation of shared_preferences
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.4.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Windows implementation of shared_preferences
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/shelf
-Version: 1.4.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/shelf/blob/master/LICENSE)
-
-Description: A model for web server middleware that encourages composition and easy reuse.
-
-
-> Copyright 2014, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/shelf
-Version: 2.0.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/shelf/blob/master/LICENSE)
-
-Description: A shelf handler that wires up a listener for every connection.
-
-> Copyright 2014, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## Milad-Akarie/skeletonizer
-Version: 1.4.3
-
-License: [mit](https://github.com/Milad-Akarie/skeletonizer/blob/main/LICENSE)
-
-Description: Converts already built widgets into skeleton loaders with no extra effort.
-
-> MIT License
-> 
-> Copyright (c) 2023 Milad Akarie
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## Kavantix/sliver_tools
-Version: 0.2.12
-
-License: [mit](https://github.com/Kavantix/sliver_tools/blob/master/LICENSE)
-
-Description: A set of useful sliver tools that are missing from the flutter framework
-
-> The MIT License (MIT)
-> 
-> Copyright (c) 2020 Pieter van Loon
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
-
-
-
-## dart-lang/source_gen
-Version: 2.0.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/source_gen/blob/master/LICENSE)
-
-Description: Source code generation builders and utilities for the Dart build system
-
-> Copyright 2015, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## google/source_helper.dart
-Version: 1.3.5
-
-License: [apache-2.0](https://github.com/google/source_helper.dart/blob/main/LICENSE)
-
-Description: Utilities to help with Dart source code generation. Includes utilities for properly generating String literals from any String value.
-
-> Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright [yyyy] [name of copyright owner]
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## dart-lang/tools
-Version: 1.10.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Provides a standard representation for source code locations and spans.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## Naddiseo/dart-sprintf
-Version: 7.0.0
-
-License: [bsd-2-clause](https://github.com/Naddiseo/dart-sprintf/blob/master/LICENSE)
-
-Description: Dart implementation of sprintf. Provides simple printf like formatting such as sprintf("hello %s", ["world"]);
-
-> Copyright (c) 2012, Richard Eames
-> All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification, 
-> are permitted provided that the following conditions are met:
-> 
-> 1. Redistributions of source code must retain the above copyright notice, this 
->    list of conditions and the following disclaimer.
-> 2. Redistributions in binary form must reproduce the above copyright notice, 
->    this list of conditions and the following disclaimer in the documentation 
->    and/or other materials provided with the distribution.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED 
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE 
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES 
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; 
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON 
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT 
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.12.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A package for manipulating stack traces and printing them readably.
-
-> Copyright 2014, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 2.1.4
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: An abstraction for two-way communication channels based on the Dart Stream class.
-
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 2.1.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A collection of utilities to transform and manipulate streams.
-
-> Copyright 2017, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.4.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A class for parsing strings using a sequence of patterns.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.2.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: Useful Unicode glyphs and ASCII substitutes.
-
-> Copyright 2017, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## jogboms/time.dart
-Version: 2.1.5
-
-License: [mit](https://github.com/jogboms/time.dart/blob/master/LICENSE)
-
-Description: Type-safe DateTime and Duration calculations, powered by extensions.
-
-> MIT License
-> 
-> Copyright (c) 2019 Jeremiah Ogbomo
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## srawlins/timezone
-Version: 0.9.4
-
-License: [bsd-2-clause](https://github.com/srawlins/timezone/blob/master/LICENSE)
-
-Description: Time zone database and time zone aware DateTime.
-
-> Copyright (c) 2014, timezone project authors.
-> All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above copyright
->       notice, this list of conditions and the following disclaimer in the
->       documentation and/or other materials provided with the distribution.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL <COPYRIGHT HOLDER> BE LIABLE FOR ANY
-> DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
-> ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.0.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A simple package for tracking the performance of synchronous and asynchronous actions.
-
-> Copyright 2018, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## brianegan/transparent_image
-Version: 2.0.1
-
-License: [mit](https://github.com/brianegan/transparent_image/blob/master/LICENSE)
-
-Description: A transparent image in Dart code, represented as a Uint8List.
-
-> The MIT License (MIT)
-> Copyright (c) 2018 Brian Egan
-> 
-> Permission is hereby granted, free of charge, to any
-> person obtaining a copy of this software and associated
-> documentation files (the "Software"), to deal in the
-> Software without restriction, including without limitation
-> the rights to use, copy, modify, merge, publish, distribute,
-> sublicense, and/or sell copies of the Software, and to
-> permit persons to whom the Software is furnished to do
-> so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall
-> be included in all copies or substantial portions of
-> the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-> EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
-> OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-> NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
-> BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
-> ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-> CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-> THE SOFTWARE.
----
-
-
-
-## dart-lang/core
-Version: 1.4.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/core/blob/main/LICENSE)
-
-Description: Utility functions and classes related to the dart:typed_data library.
-
-> Copyright 2015, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 6.3.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Flutter plugin for launching a URL. Supports web, phone, SMS, and email schemes.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 6.3.14
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Android implementation of the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 6.3.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: iOS implementation of the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 3.2.1
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Linux implementation of the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 3.2.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: macOS implementation of the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.3.2
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A common platform interface for the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 2.3.3
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Web platform implementation of url_launcher
-
-> url_launcher_web
-> 
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-> --------------------------------------------------------------------------------
-> platform_detect
-> 
->                                  Apache License
->                            Version 2.0, January 2004
->                         http://www.apache.org/licenses/
-> 
->    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-> 
->    1. Definitions.
-> 
->       "License" shall mean the terms and conditions for use, reproduction,
->       and distribution as defined by Sections 1 through 9 of this document.
-> 
->       "Licensor" shall mean the copyright owner or entity authorized by
->       the copyright owner that is granting the License.
-> 
->       "Legal Entity" shall mean the union of the acting entity and all
->       other entities that control, are controlled by, or are under common
->       control with that entity. For the purposes of this definition,
->       "control" means (i) the power, direct or indirect, to cause the
->       direction or management of such entity, whether by contract or
->       otherwise, or (ii) ownership of fifty percent (50%) or more of the
->       outstanding shares, or (iii) beneficial ownership of such entity.
-> 
->       "You" (or "Your") shall mean an individual or Legal Entity
->       exercising permissions granted by this License.
-> 
->       "Source" form shall mean the preferred form for making modifications,
->       including but not limited to software source code, documentation
->       source, and configuration files.
-> 
->       "Object" form shall mean any form resulting from mechanical
->       transformation or translation of a Source form, including but
->       not limited to compiled object code, generated documentation,
->       and conversions to other media types.
-> 
->       "Work" shall mean the work of authorship, whether in Source or
->       Object form, made available under the License, as indicated by a
->       copyright notice that is included in or attached to the work
->       (an example is provided in the Appendix below).
-> 
->       "Derivative Works" shall mean any work, whether in Source or Object
->       form, that is based on (or derived from) the Work and for which the
->       editorial revisions, annotations, elaborations, or other modifications
->       represent, as a whole, an original work of authorship. For the purposes
->       of this License, Derivative Works shall not include works that remain
->       separable from, or merely link (or bind by name) to the interfaces of,
->       the Work and Derivative Works thereof.
-> 
->       "Contribution" shall mean any work of authorship, including
->       the original version of the Work and any modifications or additions
->       to that Work or Derivative Works thereof, that is intentionally
->       submitted to Licensor for inclusion in the Work by the copyright owner
->       or by an individual or Legal Entity authorized to submit on behalf of
->       the copyright owner. For the purposes of this definition, "submitted"
->       means any form of electronic, verbal, or written communication sent
->       to the Licensor or its representatives, including but not limited to
->       communication on electronic mailing lists, source code control systems,
->       and issue tracking systems that are managed by, or on behalf of, the
->       Licensor for the purpose of discussing and improving the Work, but
->       excluding communication that is conspicuously marked or otherwise
->       designated in writing by the copyright owner as "Not a Contribution."
-> 
->       "Contributor" shall mean Licensor and any individual or Legal Entity
->       on behalf of whom a Contribution has been received by Licensor and
->       subsequently incorporated within the Work.
-> 
->    2. Grant of Copyright License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       copyright license to reproduce, prepare Derivative Works of,
->       publicly display, publicly perform, sublicense, and distribute the
->       Work and such Derivative Works in Source or Object form.
-> 
->    3. Grant of Patent License. Subject to the terms and conditions of
->       this License, each Contributor hereby grants to You a perpetual,
->       worldwide, non-exclusive, no-charge, royalty-free, irrevocable
->       (except as stated in this section) patent license to make, have made,
->       use, offer to sell, sell, import, and otherwise transfer the Work,
->       where such license applies only to those patent claims licensable
->       by such Contributor that are necessarily infringed by their
->       Contribution(s) alone or by combination of their Contribution(s)
->       with the Work to which such Contribution(s) was submitted. If You
->       institute patent litigation against any entity (including a
->       cross-claim or counterclaim in a lawsuit) alleging that the Work
->       or a Contribution incorporated within the Work constitutes direct
->       or contributory patent infringement, then any patent licenses
->       granted to You under this License for that Work shall terminate
->       as of the date such litigation is filed.
-> 
->    4. Redistribution. You may reproduce and distribute copies of the
->       Work or Derivative Works thereof in any medium, with or without
->       modifications, and in Source or Object form, provided that You
->       meet the following conditions:
-> 
->       (a) You must give any other recipients of the Work or
->           Derivative Works a copy of this License; and
-> 
->       (b) You must cause any modified files to carry prominent notices
->           stating that You changed the files; and
-> 
->       (c) You must retain, in the Source form of any Derivative Works
->           that You distribute, all copyright, patent, trademark, and
->           attribution notices from the Source form of the Work,
->           excluding those notices that do not pertain to any part of
->           the Derivative Works; and
-> 
->       (d) If the Work includes a "NOTICE" text file as part of its
->           distribution, then any Derivative Works that You distribute must
->           include a readable copy of the attribution notices contained
->           within such NOTICE file, excluding those notices that do not
->           pertain to any part of the Derivative Works, in at least one
->           of the following places: within a NOTICE text file distributed
->           as part of the Derivative Works; within the Source form or
->           documentation, if provided along with the Derivative Works; or,
->           within a display generated by the Derivative Works, if and
->           wherever such third-party notices normally appear. The contents
->           of the NOTICE file are for informational purposes only and
->           do not modify the License. You may add Your own attribution
->           notices within Derivative Works that You distribute, alongside
->           or as an addendum to the NOTICE text from the Work, provided
->           that such additional attribution notices cannot be construed
->           as modifying the License.
-> 
->       You may add Your own copyright statement to Your modifications and
->       may provide additional or different license terms and conditions
->       for use, reproduction, or distribution of Your modifications, or
->       for any such Derivative Works as a whole, provided Your use,
->       reproduction, and distribution of the Work otherwise complies with
->       the conditions stated in this License.
-> 
->    5. Submission of Contributions. Unless You explicitly state otherwise,
->       any Contribution intentionally submitted for inclusion in the Work
->       by You to the Licensor shall be under the terms and conditions of
->       this License, without any additional terms or conditions.
->       Notwithstanding the above, nothing herein shall supersede or modify
->       the terms of any separate license agreement you may have executed
->       with Licensor regarding such Contributions.
-> 
->    6. Trademarks. This License does not grant permission to use the trade
->       names, trademarks, service marks, or product names of the Licensor,
->       except as required for reasonable and customary use in describing the
->       origin of the Work and reproducing the content of the NOTICE file.
-> 
->    7. Disclaimer of Warranty. Unless required by applicable law or
->       agreed to in writing, Licensor provides the Work (and each
->       Contributor provides its Contributions) on an "AS IS" BASIS,
->       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
->       implied, including, without limitation, any warranties or conditions
->       of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
->       PARTICULAR PURPOSE. You are solely responsible for determining the
->       appropriateness of using or redistributing the Work and assume any
->       risks associated with Your exercise of permissions under this License.
-> 
->    8. Limitation of Liability. In no event and under no legal theory,
->       whether in tort (including negligence), contract, or otherwise,
->       unless required by applicable law (such as deliberate and grossly
->       negligent acts) or agreed to in writing, shall any Contributor be
->       liable to You for damages, including any direct, indirect, special,
->       incidental, or consequential damages of any character arising as a
->       result of this License or out of the use or inability to use the
->       Work (including but not limited to damages for loss of goodwill,
->       work stoppage, computer failure or malfunction, or any and all
->       other commercial damages or losses), even if such Contributor
->       has been advised of the possibility of such damages.
-> 
->    9. Accepting Warranty or Additional Liability. While redistributing
->       the Work or Derivative Works thereof, You may choose to offer,
->       and charge a fee for, acceptance of support, warranty, indemnity,
->       or other liability obligations and/or rights consistent with this
->       License. However, in accepting such obligations, You may act only
->       on Your own behalf and on Your sole responsibility, not on behalf
->       of any other Contributor, and only if You agree to indemnify,
->       defend, and hold each Contributor harmless for any liability
->       incurred by, or claims asserted against, such Contributor by reason
->       of your accepting any such warranty or additional liability.
-> 
->    END OF TERMS AND CONDITIONS
-> 
->    APPENDIX: How to apply the Apache License to your work.
-> 
->       To apply the Apache License to your work, attach the following
->       boilerplate notice, with the fields enclosed by brackets "[]"
->       replaced with your own identifying information. (Don't include
->       the brackets!)  The text should be enclosed in the appropriate
->       comment syntax for the file format. We also recommend that a
->       file or class name and description of purpose be included on the
->       same "printed page" as the copyright notice for easier
->       identification within third-party archives.
-> 
->    Copyright 2017 Workiva Inc.
-> 
->    Licensed under the Apache License, Version 2.0 (the "License");
->    you may not use this file except in compliance with the License.
->    You may obtain a copy of the License at
-> 
->        http://www.apache.org/licenses/LICENSE-2.0
-> 
->    Unless required by applicable law or agreed to in writing, software
->    distributed under the License is distributed on an "AS IS" BASIS,
->    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
->    See the License for the specific language governing permissions and
->    limitations under the License.
----
-
-
-
-## flutter/packages
-Version: 3.1.4
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: Windows implementation of the url_launcher plugin.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## Daegalus/dart-uuid
-Version: 4.5.1
-
-License: [mit](https://github.com/daegalus/dart-uuid/blob/main/LICENSE)
-
-Description: RFC4122 (v1, v4, v5, v6, v7, v8) UUID Generator and Parser for Dart
-
-
-> Copyright (c) 2021 Yulian Kuncheff
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
----
-
-
-
-## flutter/packages
-Version: 1.1.18
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A vector graphics rendering package for Flutter using a binary encoding.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 1.1.13
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: An encoding library for the binary format used in `package:vector_graphics`
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 1.1.16
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A compiler to convert SVGs to the binary format used by `package:vector_graphics`.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## google/vector_math.dart
-Version: 2.1.4
-
-License: [other](https://github.com/google/vector_math.dart/blob/master/LICENSE)
-
-Description: A Vector Math library for 2D and 3D applications.
-
-> Copyright 2015, Google Inc. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->    * Redistributions of source code must retain the above copyright
-> notice, this list of conditions and the following disclaimer.
->    * Redistributions in binary form must reproduce the above
-> copyright notice, this list of conditions and the following disclaimer
-> in the documentation and/or other materials provided with the
-> distribution.
-> 
->    * Neither the name of Google Inc. nor the names of its
-> contributors may be used to endorse or promote products derived from
-> this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-> 
-> Copyright (C) 2013 Andrew Magill
-> 
-> This software is provided 'as-is', without any express or implied
-> warranty.  In no event will the authors be held liable for any damages
-> arising from the use of this software.
-> 
-> Permission is granted to anyone to use this software for any purpose,
-> including commercial applications, and to alter it and redistribute it
-> freely, subject to the following restrictions:
-> 
-> 1. The origin of this software must not be misrepresented; you must not
->    claim that you wrote the original software. If you use this software
->    in a product, an acknowledgment in the product documentation would be
->    appreciated but is not required.
-> 2. Altered source versions must be plainly marked as such, and must not be
->    misrepresented as being the original software.
-> 3. This notice may not be removed or altered from any source distribution.
----
-
-
-
-## google/flutter.widgets
-Version: 0.4.0+2
-
-License: [bsd-3-clause](https://github.com/google/flutter.widgets/blob/master/LICENSE)
-
-Description: A widget that detects the visibility of its child and notifies a callback.
-
-
-> Copyright 2018 the Dart project authors, Inc. All rights reserved.
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/sdk
-Version: 14.3.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/sdk/blob/main/LICENSE)
-
-Description: A library to communicate with a service implementing the Dart VM service protocol.
-
-> Copyright 2015, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/tools
-Version: 1.1.1
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A file system watcher. It monitors changes to contents of directories and sends notifications when files have been added, removed, or modified.
-
-> Copyright 2014, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/web
-Version: 1.1.0
-
-License: [bsd-3-clause](https://github.com/dart-lang/web/blob/main/LICENSE)
-
-Description: Lightweight browser API bindings built around JS interop.
-
-> Copyright 2023, the Dart project authors.
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/http
-Version: 0.1.6
-
-License: [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
-
-Description: Any easy-to-use library for communicating with WebSockets that has multiple implementations.
-
-> Copyright 2024, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## dart-lang/http
-Version: 3.0.2
-
-License: [bsd-3-clause](https://github.com/dart-lang/http/blob/master/LICENSE)
-
-Description: StreamChannel wrappers for WebSockets. Provides a cross-platform WebSocketChannel API, a cross-platform implementation of that API that communicates over an underlying StreamChannel.
-
-> Copyright 2016, the Dart project authors. 
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are
-> met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google LLC nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-> "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-> LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-> A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-> OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-> SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-> LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-> DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-> THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## web_utils
-Version: 1.0.0
-
-License: [other]()
-
-Description: Web platform specific utilities for Electra.
-
-> 
----
-
-
-
-## halildurmus/win32
-Version: 5.10.1
-
-License: [bsd-3-clause](https://github.com/halildurmus/win32/blob/main/LICENSE)
-
-Description: Access common Win32 APIs directly from Dart using FFI — no C required!
-
-
-> BSD 3-Clause License
-> 
-> Copyright (c) 2024, Halil Durmus
-> 
-> Redistribution and use in source and binary forms, with or without
-> modification, are permitted provided that the following conditions are met:
-> 
-> 1. Redistributions of source code must retain the above copyright notice, this
->    list of conditions and the following disclaimer.
-> 
-> 2. Redistributions in binary form must reproduce the above copyright notice,
->    this list of conditions and the following disclaimer in the documentation
->    and/or other materials provided with the distribution.
-> 
-> 3. Neither the name of the copyright holder nor the names of its
->    contributors may be used to endorse or promote products derived from
->    this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-> AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-> IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-> FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-> DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-> SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-> CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-> OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-> OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## flutter/packages
-Version: 1.1.0
-
-License: [bsd-3-clause](https://github.com/flutter/packages/blob/main/LICENSE)
-
-Description: A Dart package for reading XDG directory configuration information on Linux.
-
-> Copyright 2013 The Flutter Authors. All rights reserved.
-> 
-> Redistribution and use in source and binary forms, with or without modification,
-> are permitted provided that the following conditions are met:
-> 
->     * Redistributions of source code must retain the above copyright
->       notice, this list of conditions and the following disclaimer.
->     * Redistributions in binary form must reproduce the above
->       copyright notice, this list of conditions and the following
->       disclaimer in the documentation and/or other materials provided
->       with the distribution.
->     * Neither the name of Google Inc. nor the names of its
->       contributors may be used to endorse or promote products derived
->       from this software without specific prior written permission.
-> 
-> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-> ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-> WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-> DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-> ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-> (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-> LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-> ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-> (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-> SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
----
-
-
-
-## renggli/dart-xml
-Version: 6.5.0
-
-License: [mit](https://github.com/renggli/dart-xml/blob/main/LICENSE)
-
-Description: A lightweight library for parsing, traversing, querying, transforming and building XML documents.
-
-> The MIT License
-> 
-> Copyright (c) 2006-2023 Lukas Renggli.
-> All rights reserved.
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy
-> of this software and associated documentation files (the "Software"), to deal
-> in the Software without restriction, including without limitation the rights
-> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-> copies of the Software, and to permit persons to whom the Software is
-> furnished to do so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in
-> all copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-> THE SOFTWARE.
----
-
-
-
-## dart-lang/tools
-Version: 3.1.3
-
-License: [bsd-3-clause](https://github.com/dart-lang/tools/blob/main/LICENSE)
-
-Description: A parser for YAML, a human-friendly data serialization standard
-
-> Copyright (c) 2014, the Dart project authors.
-> Copyright (c) 2006, Kirill Simonov.
-> 
-> Permission is hereby granted, free of charge, to any person obtaining a copy of
-> this software and associated documentation files (the "Software"), to deal in
-> the Software without restriction, including without limitation the rights to
-> use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
-> of the Software, and to permit persons to whom the Software is furnished to do
-> so, subject to the following conditions:
-> 
-> The above copyright notice and this permission notice shall be included in all
-> copies or substantial portions of the Software.
-> 
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-> SOFTWARE.
----
+* [@tanstack/store](https://github.com/TanStack/store/tree/HEAD/packages/store) (v 0.11.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/virtual-core](https://github.com/TanStack/virtual/tree/HEAD/packages/virtual-core) (v 3.16.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/virtual-file-routes](https://github.com/TanStack/router/tree/HEAD/packages/virtual-file-routes) (v 1.162.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/command-line-args](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/command-line-args) (v 5.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/command-line-usage](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/command-line-usage) (v 5.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/connect](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/connect) (v 3.4.38) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/css-font-loading-module](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/css-font-loading-module) (v 0.0.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-array](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-array) (v 3.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-color](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-color) (v 3.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-drag](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-drag) (v 3.0.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-ease](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-ease) (v 3.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-interpolate](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-interpolate) (v 3.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-path](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-path) (v 3.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-scale](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-scale) (v 4.0.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-selection](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-selection) (v 3.0.11) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-shape](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-shape) (v 3.1.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-time](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-time) (v 3.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-timer](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-timer) (v 3.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-transition](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-transition) (v 3.0.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/d3-zoom](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/d3-zoom) (v 3.0.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/debug](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/debug) (v 4.1.12) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/estree](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/estree) (v 1.0.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/estree-jsx](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/estree-jsx) (v 1.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/geojson](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/geojson) (v 7946.0.16) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/google.maps](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/google.maps) (v 3.64.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/hast](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/hast) (v 3.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/mdast](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/mdast) (v 4.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/ms](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/ms) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/mysql](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/mysql) (v 2.15.27) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node) (v 24.13.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node) (v 25.9.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/offscreencanvas](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/offscreencanvas) (v 2019.7.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/pako](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/pako) (v 2.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/pg](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/pg) (v 8.15.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/pg-pool](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/pg-pool) (v 2.0.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/react](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/react) (v 19.2.14) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/tedious](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/tedious) (v 4.0.14) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/unist](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/unist) (v 2.0.11) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/unist](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/unist) (v 3.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@types/use-sync-external-store](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/use-sync-external-store) (v 0.0.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@ungap/structured-clone](https://github.com/ungap/structured-clone) (v 1.3.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [@vis.gl/react-google-maps](https://github.com/visgl/react-google-maps) (v 1.8.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@xstate/fsm](https://github.com/statelyai/xstate) (v 1.6.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@xyflow/react](https://github.com/xyflow/xyflow/tree/HEAD/packages/react) (v 12.10.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@xyflow/system](https://github.com/xyflow/xyflow/tree/HEAD/packages/system) (v 0.0.74) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [acorn](https://github.com/acornjs/acorn) (v 8.16.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [acorn-import-attributes](https://github.com/xtuc/acorn-import-attributes) (v 1.9.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [adler-32](https://github.com/SheetJS/js-adler32) (v 1.3.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [agent-base](https://github.com/TooTallNate/node-agent-base) (v 6.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ansi-regex](https://github.com/chalk/ansi-regex) (v 5.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ansi-styles](https://github.com/chalk/ansi-styles) (v 4.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ansis](https://github.com/webdiscus/ansis) (v 4.4.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [anynum](https://github.com/NaturalIntelligence/anynum) (v 1.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [apache-arrow](https://github.com/apache/arrow-js) (v 21.1.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [argparse](https://github.com/nodeca/argparse) (v 2.0.1) - [Python-2.0](https://spdx.org/licenses/Python-2.0.html)
+
+* [array-back](https://github.com/75lb/array-back) (v 6.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [babel-dead-code-elimination](https://github.com/pcattori/babel-dead-code-elimination) (v 1.0.12) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [bail](https://github.com/wooorm/bail) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [balanced-match](https://github.com/juliangruber/balanced-match) (v 4.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [base64-arraybuffer](https://github.com/niklasvh/base64-arraybuffer) (v 1.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [base64-js](https://github.com/beatgammit/base64-js) (v 1.5.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [baseline-browser-mapping](https://github.com/web-platform-dx/baseline-browser-mapping) (v 2.10.27) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [bowser](https://github.com/bowser-js/bowser) (v 2.14.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [brace-expansion](https://github.com/juliangruber/brace-expansion) (v 5.0.12) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [browserslist](https://github.com/browserslist/browserslist) (v 4.28.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [buffer](https://github.com/feross/buffer) (v 5.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [camelcase](https://github.com/sindresorhus/camelcase) (v 5.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [caniuse-lite](https://github.com/browserslist/caniuse-lite) (v 1.0.30001792) - [CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)
+
+* [ccount](https://github.com/wooorm/ccount) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [cfb](https://github.com/SheetJS/js-cfb) (v 1.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [chalk](https://github.com/chalk/chalk) (v 4.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [chalk-template](https://github.com/chalk/chalk-template) (v 0.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [character-entities](https://github.com/wooorm/character-entities) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [character-entities-html4](https://github.com/wooorm/character-entities-html4) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [character-entities-legacy](https://github.com/wooorm/character-entities-legacy) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [character-reference-invalid](https://github.com/wooorm/character-reference-invalid) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [chokidar](https://github.com/paulmillr/chokidar) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [cjs-module-lexer](https://github.com/nodejs/cjs-module-lexer) (v 2.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [classcat](https://github.com/jorgebucaran/classcat) (v 5.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [cliui](https://github.com/yargs/cliui) (v 6.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [clsx](https://github.com/lukeed/clsx) (v 2.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [cluster-key-slot](https://github.com/Salakar/cluster-key-slot) (v 1.1.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [codepage](https://github.com/SheetJS/js-codepage) (v 1.15.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [color-convert](https://github.com/Qix-/color-convert) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [color-name](https://github.com/colorjs/color-name) (v 1.1.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [comma-separated-tokens](https://github.com/wooorm/comma-separated-tokens) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [command-line-args](https://github.com/75lb/command-line-args) (v 6.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [command-line-usage](https://github.com/75lb/command-line-usage) (v 7.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [commander](https://github.com/tj/commander.js) (v 2.20.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [consola](https://github.com/unjs/consola) (v 3.4.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [convert-source-map](https://github.com/thlorenz/convert-source-map) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [cookie-es](https://github.com/unjs/cookie-es) (v 3.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [core-util-is](https://github.com/isaacs/core-util-is) (v 1.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [crc-32](https://github.com/SheetJS/js-crc32) (v 1.2.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [crossws](https://github.com/h3js/crossws) (v 0.4.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [css-line-break](https://github.com/niklasvh/css-line-break) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [csstype](https://github.com/frenic/csstype) (v 3.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [d3-array](https://github.com/d3/d3-array) (v 3.2.4) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-color](https://github.com/d3/d3-color) (v 3.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-dispatch](https://github.com/d3/d3-dispatch) (v 3.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-drag](https://github.com/d3/d3-drag) (v 3.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-ease](https://github.com/d3/d3-ease) (v 3.0.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [d3-format](https://github.com/d3/d3-format) (v 3.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-interpolate](https://github.com/d3/d3-interpolate) (v 3.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-path](https://github.com/d3/d3-path) (v 3.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-scale](https://github.com/d3/d3-scale) (v 4.0.2) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-selection](https://github.com/d3/d3-selection) (v 3.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-shape](https://github.com/d3/d3-shape) (v 3.2.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-time](https://github.com/d3/d3-time) (v 3.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-time-format](https://github.com/d3/d3-time-format) (v 4.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-timer](https://github.com/d3/d3-timer) (v 3.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-transition](https://github.com/d3/d3-transition) (v 3.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [d3-zoom](https://github.com/d3/d3-zoom) (v 3.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [db0](https://github.com/unjs/db0) (v 0.3.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [debug](https://github.com/debug-js/debug) (v 4.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [decamelize](https://github.com/sindresorhus/decamelize) (v 1.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [decimal.js-light](https://github.com/MikeMcl/decimal.js-light) (v 2.5.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference) (v 1.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [denque](https://github.com/invertase/denque) (v 2.1.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [dequal](https://github.com/lukeed/dequal) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [detect-libc](https://github.com/lovell/detect-libc) (v 2.1.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [devlop](https://github.com/wooorm/devlop) (v 1.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [diff](https://github.com/kpdecker/jsdiff) (v 8.0.4) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [dijkstrajs](https://github.com/tcort/dijkstrajs) (v 1.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [dompurify](https://github.com/cure53/DOMPurify) (v 3.4.17) - (MPL-2.0 OR Apache-2.0)
+
+* [dotenv](https://github.com/motdotla/dotenv) (v 16.6.1) - [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html)
+
+* [earcut](https://github.com/mapbox/earcut) (v 2.2.4) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [electron-to-chromium](https://github.com/Kilian/electron-to-chromium) (v 1.5.352) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [emoji-regex](https://github.com/mathiasbynens/emoji-regex) (v 8.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [enhanced-resolve](https://github.com/webpack/enhanced-resolve) (v 5.24.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [env-runner](https://github.com/unjs/env-runner) (v 0.1.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [es-toolkit](https://github.com/toss/es-toolkit) (v 1.45.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [escalade](https://github.com/lukeed/escalade) (v 3.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [escape-string-regexp](https://github.com/sindresorhus/escape-string-regexp) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [estree-util-is-identifier-name](https://github.com/syntax-tree/estree-util-is-identifier-name) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [eventemitter3](https://github.com/primus/eventemitter3) (v 5.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [events](https://github.com/Gozala/events) (v 3.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [exsolve](https://github.com/unjs/exsolve) (v 1.0.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [exsolve](https://github.com/unjs/exsolve) (v 1.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [extend](https://github.com/justmoon/node-extend) (v 3.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fast-deep-equal](https://github.com/epoberezkin/fast-deep-equal) (v 3.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fast-png](https://github.com/image-js/fast-png) (v 6.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fast-xml-builder](https://github.com/NaturalIntelligence/fast-xml-builder) (v 1.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) (v 5.12.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fdir](https://github.com/thecodrr/fdir) (v 6.5.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fetchdts](https://github.com/unjs/fetchdts) (v 0.1.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [fflate](https://github.com/101arrowz/fflate) (v 0.8.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [find-replace](https://github.com/75lb/find-replace) (v 5.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [find-up](https://github.com/sindresorhus/find-up) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [find-up](https://github.com/sindresorhus/find-up) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [flatbuffers](https://github.com/google/flatbuffers) (v 25.9.23) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [forwarded-parse](https://github.com/lpinca/forwarded-parse) (v 2.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [frac](https://github.com/SheetJS/frac) (v 1.1.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [gensync](https://github.com/loganfsmyth/gensync) (v 1.0.0-beta.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [get-caller-file](https://github.com/stefanpenner/get-caller-file) (v 2.0.5) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [gl-matrix](https://github.com/toji/gl-matrix) (v 3.4.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [glob](https://github.com/isaacs/node-glob) (v 13.0.6) - [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html)
+
+* [graceful-fs](https://github.com/isaacs/node-graceful-fs) (v 4.2.11) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [h3](https://github.com/h3js/h3) (v 2.0.1-rc.20) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [has-flag](https://github.com/sindresorhus/has-flag) (v 4.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [hast-util-to-jsx-runtime](https://github.com/syntax-tree/hast-util-to-jsx-runtime) (v 2.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [hast-util-whitespace](https://github.com/syntax-tree/hast-util-whitespace) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [hoist-non-react-statics](https://github.com/mridgway/hoist-non-react-statics) (v 3.3.2) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [hookable](https://github.com/unjs/hookable) (v 6.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [html-parse-stringify](https://github.com/henrikjoreteg/html-parse-stringify) (v 3.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [html-url-attributes](https://github.com/rehypejs/rehype-minify/tree/main/packages/html-url-attributes) (v 3.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [html2canvas-pro](https://github.com/yorickshan/html2canvas-pro) (v 2.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [html5-qrcode](https://github.com/mebjas/html5-qrcode) (v 2.3.8) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [https-proxy-agent](https://github.com/TooTallNate/node-https-proxy-agent) (v 5.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [httpxy](https://github.com/unjs/httpxy) (v 0.5.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [i18next](https://github.com/i18next/i18next) (v 26.3.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [i18next-icu](https://github.com/i18next/i18next-icu) (v 2.4.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ieee754](https://github.com/feross/ieee754) (v 1.2.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [immediate](https://github.com/calvinmetcalf/immediate) (v 3.0.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [immer](https://github.com/immerjs/immer) (v 10.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [immer](https://github.com/immerjs/immer) (v 11.1.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [import-in-the-middle](https://github.com/nodejs/import-in-the-middle) (v 2.0.6) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [import-in-the-middle](https://github.com/nodejs/import-in-the-middle) (v 3.0.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [inherits](https://github.com/isaacs/inherits) (v 2.0.4) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [inline-style-parser](https://github.com/remarkablemark/inline-style-parser) (v 0.2.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [internmap](https://github.com/mbostock/internmap) (v 2.0.3) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [intl-messageformat](https://github.com/formatjs/formatjs) (v 11.2.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [iobuffer](https://github.com/image-js/iobuffer) (v 5.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ioredis](https://github.com/luin/ioredis) (v 5.6.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-alphabetical](https://github.com/wooorm/is-alphabetical) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-alphanumerical](https://github.com/wooorm/is-alphanumerical) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-decimal](https://github.com/wooorm/is-decimal) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-fullwidth-code-point](https://github.com/sindresorhus/is-fullwidth-code-point) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-hexadecimal](https://github.com/wooorm/is-hexadecimal) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-plain-obj](https://github.com/sindresorhus/is-plain-obj) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [is-unsafe](https://github.com/NaturalIntelligence/is-unsafe) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [isarray](https://github.com/juliangruber/isarray) (v 1.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [isbot](https://github.com/omrilotan/isbot) (v 5.1.28) - [Unlicense](https://spdx.org/licenses/Unlicense.html)
+
+* [isexe](https://github.com/isaacs/isexe) (v 2.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [jiti](https://github.com/unjs/jiti) (v 2.7.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [jose](https://github.com/panva/jose) (v 6.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [js-tokens](https://github.com/lydell/js-tokens) (v 4.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [js-yaml](https://github.com/nodeca/js-yaml) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [jsesc](https://github.com/mathiasbynens/jsesc) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [json-bignum](https://github.com/datalanche/json-bignum) (v 0.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [json5](https://github.com/json5/json5) (v 2.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [jspdf](https://github.com/parallax/jsPDF) (v 4.2.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [jszip](https://github.com/Stuk/jszip) (v 3.10.1) - (MIT OR GPL-3.0-or-later)
+
+* [kdbush](https://github.com/mourner/kdbush) (v 4.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [leaflet](https://github.com/Leaflet/Leaflet) (v 1.9.4) - [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html)
+
+* [lie](https://github.com/calvinmetcalf/lie) (v 3.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [lightningcss](https://github.com/parcel-bundler/lightningcss) (v 1.32.0) - [MPL-2.0](https://spdx.org/licenses/MPL-2.0.html)
+
+* [lightningcss](https://github.com/parcel-bundler/lightningcss) (v 1.33.0) - [MPL-2.0](https://spdx.org/licenses/MPL-2.0.html)
+
+* [locate-path](https://github.com/sindresorhus/locate-path) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [locate-path](https://github.com/sindresorhus/locate-path) (v 6.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [lodash.camelcase](https://github.com/lodash/lodash) (v 4.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [lodash.defaults](https://github.com/lodash/lodash) (v 4.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [lodash.isarguments](https://github.com/lodash/lodash) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [long](https://github.com/dcodeIO/long.js) (v 5.3.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [longest-streak](https://github.com/wooorm/longest-streak) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [loose-envify](https://github.com/zertosh/loose-envify) (v 1.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [lru-cache](https://github.com/isaacs/node-lru-cache) (v 5.1.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [lru-cache](https://github.com/isaacs/node-lru-cache) (v 11.3.5) - [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html)
+
+* [lucide-react](https://github.com/lucide-icons/lucide/tree/HEAD/packages/lucide-react) (v 1.39.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [magic-string](https://github.com/Rich-Harris/magic-string) (v 0.30.21) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [markdown-table](https://github.com/wooorm/markdown-table) (v 3.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-find-and-replace](https://github.com/syntax-tree/mdast-util-find-and-replace) (v 3.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-from-markdown](https://github.com/syntax-tree/mdast-util-from-markdown) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm](https://github.com/syntax-tree/mdast-util-gfm) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm-autolink-literal](https://github.com/syntax-tree/mdast-util-gfm-autolink-literal) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm-footnote](https://github.com/syntax-tree/mdast-util-gfm-footnote) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm-strikethrough](https://github.com/syntax-tree/mdast-util-gfm-strikethrough) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm-table](https://github.com/syntax-tree/mdast-util-gfm-table) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-gfm-task-list-item](https://github.com/syntax-tree/mdast-util-gfm-task-list-item) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-mdx-expression](https://github.com/syntax-tree/mdast-util-mdx-expression) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-mdx-jsx](https://github.com/syntax-tree/mdast-util-mdx-jsx) (v 3.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-mdxjs-esm](https://github.com/syntax-tree/mdast-util-mdxjs-esm) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-phrasing](https://github.com/syntax-tree/mdast-util-phrasing) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-to-hast](https://github.com/syntax-tree/mdast-util-to-hast) (v 13.2.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-to-markdown](https://github.com/syntax-tree/mdast-util-to-markdown) (v 2.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mdast-util-to-string](https://github.com/syntax-tree/mdast-util-to-string) (v 4.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark](https://github.com/micromark/micromark/tree/main/packages/micromark) (v 4.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-core-commonmark](https://github.com/micromark/micromark/tree/main/packages/micromark-core-commonmark) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm](https://github.com/micromark/micromark-extension-gfm) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-autolink-literal](https://github.com/micromark/micromark-extension-gfm-autolink-literal) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-footnote](https://github.com/micromark/micromark-extension-gfm-footnote) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-strikethrough](https://github.com/micromark/micromark-extension-gfm-strikethrough) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table) (v 2.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-tagfilter](https://github.com/micromark/micromark-extension-gfm-tagfilter) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-extension-gfm-task-list-item](https://github.com/micromark/micromark-extension-gfm-task-list-item) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-factory-destination](https://github.com/micromark/micromark/tree/main/packages/micromark-factory-destination) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-factory-label](https://github.com/micromark/micromark/tree/main/packages/micromark-factory-label) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-factory-space](https://github.com/micromark/micromark/tree/main/packages/micromark-factory-space) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-factory-title](https://github.com/micromark/micromark/tree/main/packages/micromark-factory-title) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-factory-whitespace](https://github.com/micromark/micromark/tree/main/packages/micromark-factory-whitespace) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-character](https://github.com/micromark/micromark/tree/main/packages/micromark-util-character) (v 2.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-chunked](https://github.com/micromark/micromark/tree/main/packages/micromark-util-chunked) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-classify-character](https://github.com/micromark/micromark/tree/main/packages/micromark-util-classify-character) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-combine-extensions](https://github.com/micromark/micromark/tree/main/packages/micromark-util-combine-extensions) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-decode-numeric-character-reference](https://github.com/micromark/micromark/tree/main/packages/micromark-util-decode-numeric-character-reference) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-decode-string](https://github.com/micromark/micromark/tree/main/packages/micromark-util-decode-string) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-encode](https://github.com/micromark/micromark/tree/main/packages/micromark-util-encode) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-html-tag-name](https://github.com/micromark/micromark/tree/main/packages/micromark-util-html-tag-name) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-normalize-identifier](https://github.com/micromark/micromark/tree/main/packages/micromark-util-normalize-identifier) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-resolve-all](https://github.com/micromark/micromark/tree/main/packages/micromark-util-resolve-all) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-sanitize-uri](https://github.com/micromark/micromark/tree/main/packages/micromark-util-sanitize-uri) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-subtokenize](https://github.com/micromark/micromark/tree/main/packages/micromark-util-subtokenize) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-symbol](https://github.com/micromark/micromark/tree/main/packages/micromark-util-symbol) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [micromark-util-types](https://github.com/micromark/micromark/tree/main/packages/micromark-util-types) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [minimatch](https://github.com/isaacs/minimatch) (v 10.2.5) - [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html)
+
+* [minipass](https://github.com/isaacs/minipass) (v 7.1.3) - [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html)
+
+* [mitt](https://github.com/developit/mitt) (v 3.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [mjolnir.js](https://github.com/visgl/mjolnir.js) (v 3.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [module-details-from-path](https://github.com/watson/module-details-from-path) (v 1.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ms](https://github.com/vercel/ms) (v 2.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [nanoid](https://github.com/ai/nanoid) (v 3.3.18) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [next-themes](https://github.com/pacocoursey/next-themes) (v 0.4.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [nf3](https://github.com/unjs/nf3) (v 0.3.14) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [nitro](https://github.com/nitrojs/nitro) (v 3.0.260311-beta) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [node-fetch](https://github.com/bitinn/node-fetch) (v 2.7.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [node-releases](https://github.com/chicoxyzzy/node-releases) (v 2.0.38) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [nuqs](https://github.com/47ng/nuqs/tree/HEAD/packages/nuqs) (v 2.8.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [object-assign](https://github.com/sindresorhus/object-assign) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ocache](https://github.com/unjs/ocache) (v 0.1.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ofetch](https://github.com/unjs/ofetch) (v 2.0.0-alpha.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ohash](https://github.com/unjs/ohash) (v 2.0.11) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [p-limit](https://github.com/sindresorhus/p-limit) (v 2.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [p-limit](https://github.com/sindresorhus/p-limit) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [p-locate](https://github.com/sindresorhus/p-locate) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [p-locate](https://github.com/sindresorhus/p-locate) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [p-try](https://github.com/sindresorhus/p-try) (v 2.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [pako](https://github.com/nodeca/pako) (v 1.0.11) - (MIT AND Zlib)
+
+* [pako](https://github.com/nodeca/pako) (v 2.1.0) - (MIT AND Zlib)
+
+* [parse-entities](https://github.com/wooorm/parse-entities) (v 4.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [path-exists](https://github.com/sindresorhus/path-exists) (v 4.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [path-expression-matcher](https://github.com/NaturalIntelligence/path-expression-matcher) (v 1.6.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [path-scurry](https://github.com/isaacs/path-scurry) (v 2.0.2) - [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html)
+
+* [pathe](https://github.com/unjs/pathe) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [pg-int8](https://github.com/charmander/pg-int8) (v 1.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [pg-protocol](https://github.com/brianc/node-postgres/tree/HEAD/packages/pg-protocol) (v 1.13.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [pg-types](https://github.com/brianc/node-pg-types) (v 2.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [picocolors](https://github.com/alexeyraspopov/picocolors) (v 1.1.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [picomatch](https://github.com/micromatch/picomatch) (v 4.0.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [pngjs](https://github.com/lukeapage/pngjs) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [postcss](https://github.com/postcss/postcss) (v 8.5.23) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [postgres-array](https://github.com/bendrucker/postgres-array) (v 2.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [postgres-bytea](https://github.com/bendrucker/postgres-bytea) (v 1.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [postgres-date](https://github.com/bendrucker/postgres-date) (v 1.0.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [postgres-interval](https://github.com/bendrucker/postgres-interval) (v 1.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [preact](https://github.com/preactjs/preact) (v 10.29.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [prettier](https://github.com/prettier/prettier) (v 3.9.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [process-nextick-args](https://github.com/calvinmetcalf/process-nextick-args) (v 2.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [progress](https://github.com/visionmedia/node-progress) (v 2.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [prop-types](https://github.com/facebook/prop-types) (v 15.8.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [property-information](https://github.com/wooorm/property-information) (v 7.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [protobufjs](https://github.com/protobufjs/protobuf.js) (v 8.8.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [proxy-from-env](https://github.com/Rob--W/proxy-from-env) (v 1.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [qrcode](https://github.com/soldair/node-qrcode) (v 1.5.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react](https://github.com/facebook/react/tree/HEAD/packages/react) (v 19.2.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-dom](https://github.com/facebook/react/tree/HEAD/packages/react-dom) (v 19.2.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-hook-form](https://github.com/react-hook-form/react-hook-form) (v 7.71.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-i18next](https://github.com/i18next/react-i18next) (v 17.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-is](https://github.com/facebook/react/tree/HEAD/packages/react-is) (v 16.13.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-is](https://github.com/facebook/react/tree/HEAD/packages/react-is) (v 19.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-markdown](https://github.com/remarkjs/react-markdown) (v 10.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [react-redux](https://github.com/reduxjs/react-redux) (v 9.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [readable-stream](https://github.com/nodejs/readable-stream) (v 2.3.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [readable-stream](https://github.com/nodejs/readable-stream) (v 3.6.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [readdirp](https://github.com/paulmillr/readdirp) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [recharts](https://github.com/recharts/recharts) (v 3.8.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [redis-errors](https://github.com/NodeRedis/redis-errors) (v 1.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [redis-parser](https://github.com/NodeRedis/node-redis-parser) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [redux](https://github.com/reduxjs/redux) (v 5.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [redux-thunk](https://github.com/reduxjs/redux-thunk) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [remark-gfm](https://github.com/remarkjs/remark-gfm) (v 4.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [remark-parse](https://github.com/remarkjs/remark/tree/main/packages/remark-parse) (v 11.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [remark-rehype](https://github.com/remarkjs/remark-rehype) (v 11.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [remark-stringify](https://github.com/remarkjs/remark/tree/main/packages/remark-stringify) (v 11.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [require-directory](https://github.com/troygoode/node-require-directory) (v 2.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [require-in-the-middle](https://github.com/nodejs/require-in-the-middle) (v 8.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [require-main-filename](https://github.com/yargs/require-main-filename) (v 2.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [reselect](https://github.com/reduxjs/reselect) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rolldown](https://github.com/rolldown/rolldown/tree/HEAD/packages/rolldown) (v 1.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rolldown](https://github.com/rolldown/rolldown/tree/HEAD/packages/rolldown) (v 1.1.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rollup](https://github.com/rollup/rollup) (v 4.65.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rou3](https://github.com/h3js/rou3) (v 0.8.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rrdom](https://github.com/rrweb-io/rrweb/tree/HEAD/packages/rrdom) (v 2.1.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rrweb](https://github.com/rrweb-io/rrweb) (v 2.0.0-alpha.20) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [rrweb-snapshot](https://github.com/rrweb-io/rrweb/tree/HEAD/packages/rrweb-snapshot) (v 2.1.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [safe-buffer](https://github.com/feross/safe-buffer) (v 5.1.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [safe-buffer](https://github.com/feross/safe-buffer) (v 5.2.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [scheduler](https://github.com/facebook/react/tree/HEAD/packages/scheduler) (v 0.27.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [semver](https://github.com/npm/node-semver) (v 6.3.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [seroval](https://github.com/lxsmnsyc/seroval) (v 1.6.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [seroval-plugins](https://github.com/lxsmnsyc/seroval) (v 1.6.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [set-blocking](https://github.com/yargs/set-blocking) (v 2.0.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [setimmediate](https://github.com/YuzuJS/setImmediate) (v 1.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [sonner](https://github.com/emilkowalski/sonner) (v 2.0.8) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [source-map](https://github.com/mozilla/source-map) (v 0.7.6) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [source-map-js](https://github.com/7rulnik/source-map-js) (v 1.2.2) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [space-separated-tokens](https://github.com/wooorm/space-separated-tokens) (v 2.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [srvx](https://github.com/h3js/srvx) (v 0.11.13) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [srvx](https://github.com/h3js/srvx) (v 0.11.22) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ssf](https://github.com/SheetJS/ssf) (v 0.11.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [standard-as-callback](https://github.com/luin/asCallback) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [stream-browserify](https://github.com/browserify/stream-browserify) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [string_decoder](https://github.com/nodejs/string_decoder) (v 1.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [string_decoder](https://github.com/nodejs/string_decoder) (v 1.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [string-width](https://github.com/sindresorhus/string-width) (v 4.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [stringify-entities](https://github.com/wooorm/stringify-entities) (v 4.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [strip-ansi](https://github.com/chalk/strip-ansi) (v 6.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [strnum](https://github.com/NaturalIntelligence/strnum) (v 2.5.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [style-to-js](https://github.com/remarkablemark/style-to-js) (v 1.1.17) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [style-to-object](https://github.com/remarkablemark/style-to-object) (v 1.0.9) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [supercluster](https://github.com/mapbox/supercluster) (v 8.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [supports-color](https://github.com/chalk/supports-color) (v 7.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [table-layout](https://github.com/75lb/table-layout) (v 4.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [tailwindcss](https://github.com/tailwindlabs/tailwindcss/tree/HEAD/packages/tailwindcss) (v 4.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [tapable](https://github.com/webpack/tapable) (v 2.3.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [text-segmentation](https://github.com/niklasvh/text-segmentation) (v 1.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [tiny-invariant](https://github.com/alexreardon/tiny-invariant) (v 1.3.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [tinyglobby](https://github.com/SuperchupuDev/tinyglobby) (v 0.2.17) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [topojson-client](https://github.com/topojson/topojson-client) (v 3.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [tr46](https://github.com/Sebmaster/tr46.js) (v 0.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [trim-lines](https://github.com/wooorm/trim-lines) (v 3.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [trough](https://github.com/wooorm/trough) (v 2.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [tslib](https://github.com/Microsoft/tslib) (v 2.8.1) - [0BSD](https://spdx.org/licenses/0BSD.html)
+
+* [typical](https://github.com/75lb/typical) (v 7.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ua-parser-js](https://github.com/faisalman/ua-parser-js) (v 1.0.41) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [ufo](https://github.com/unjs/ufo) (v 1.6.4) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [undici-types](https://github.com/nodejs/undici) (v 7.18.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [undici-types](https://github.com/nodejs/undici) (v 7.24.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unenv](https://github.com/unjs/unenv) (v 2.0.0-rc.24) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unified](https://github.com/unifiedjs/unified) (v 11.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unist-util-is](https://github.com/syntax-tree/unist-util-is) (v 6.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unist-util-position](https://github.com/syntax-tree/unist-util-position) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unist-util-stringify-position](https://github.com/syntax-tree/unist-util-stringify-position) (v 4.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unist-util-visit](https://github.com/syntax-tree/unist-util-visit) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unist-util-visit-parents](https://github.com/syntax-tree/unist-util-visit-parents) (v 6.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unplugin](https://github.com/unjs/unplugin) (v 3.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [unstorage](https://github.com/unjs/unstorage) (v 2.0.0-alpha.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [update-browserslist-db](https://github.com/browserslist/update-db) (v 1.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [uplot](https://github.com/leeoniya/uPlot) (v 1.6.32) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [use-local-storage-state](https://github.com/astoilkov/use-local-storage-state) (v 19.5.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [use-sync-external-store](https://github.com/facebook/react/tree/HEAD/packages/use-sync-external-store) (v 1.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [util-deprecate](https://github.com/TooTallNate/util-deprecate) (v 1.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [utrie](https://github.com/niklasvh/utrie) (v 1.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [vfile](https://github.com/vfile/vfile) (v 6.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [vfile-message](https://github.com/vfile/vfile-message) (v 4.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [victory-vendor](https://github.com/FormidableLabs/victory) (v 37.3.6) - MIT AND ISC
+
+* [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) (v 8.1.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [vitefu](https://github.com/svitejs/vitefu) (v 1.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [void-elements](https://github.com/pugjs/void-elements) (v 3.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [web-vitals](https://github.com/GoogleChrome/web-vitals) (v 5.1.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [webidl-conversions](https://github.com/jsdom/webidl-conversions) (v 3.0.1) - [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html)
+
+* [webpack-virtual-modules](https://github.com/sysgears/webpack-virtual-modules) (v 0.6.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [whatwg-url](https://github.com/jsdom/whatwg-url) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [which](https://github.com/isaacs/node-which) (v 2.0.2) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [which-module](https://github.com/nexdrew/which-module) (v 2.0.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [wmf](https://github.com/SheetJS/js-wmf) (v 1.0.2) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [word](https://github.com/SheetJS/js-word) (v 0.3.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [wordwrapjs](https://github.com/75lb/wordwrapjs) (v 5.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [world-atlas](https://github.com/topojson/world-atlas) (v 2.0.2) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [wrap-ansi](https://github.com/chalk/wrap-ansi) (v 6.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [xlsx](https://github.com/SheetJS/sheetjs) (v 0.18.5) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [xml-naming](https://github.com/NaturalIntelligence/xml-naming) (v 0.3.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [xmlbuilder2](https://github.com/oozcitak/xmlbuilder2) (v 4.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [xtend](https://github.com/Raynos/xtend) (v 4.0.2) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [y18n](https://github.com/yargs/y18n) (v 4.0.3) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [yallist](https://github.com/isaacs/yallist) (v 3.1.1) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [yargs](https://github.com/yargs/yargs) (v 15.4.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [yargs-parser](https://github.com/yargs/yargs-parser) (v 18.1.3) - [ISC](https://spdx.org/licenses/ISC.html)
+
+* [yocto-queue](https://github.com/sindresorhus/yocto-queue) (v 0.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [zod](https://github.com/colinhacks/zod) (v 4.6.6) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [zustand](https://github.com/pmndrs/zustand) (v 4.5.7) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [zustand](https://github.com/pmndrs/zustand) (v 5.0.14) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [zwitch](https://github.com/wooorm/zwitch) (v 2.0.4) - [MIT](https://spdx.org/licenses/MIT.html)
