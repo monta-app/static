@@ -24,6 +24,15 @@ Here is our list of dependencies
  - [Zod](https://zod.dev/)
  - [pnpm](https://pnpm.io/) / [Turborepo](https://turborepo.com/)
 
+# Monta Maps (Web)
+
+ - [React](https://react.dev/) / [TypeScript](https://www.typescriptlang.org/) ([Dependencies](https://app.monta.app/static/maps-dependencies))
+ - [Vite](https://vite.dev/)
+ - [vis.gl React Google Maps](https://github.com/visgl/react-google-maps)
+ - [TanStack Query](https://tanstack.com/query)
+ - [Zustand](https://github.com/pmndrs/zustand)
+ - [i18next](https://www.i18next.com/)
+
 # Server
 
  - [PHP](https://www.php.net)
