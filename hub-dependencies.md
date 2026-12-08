@@ -40,6 +40,8 @@
 
 * [@dnd-kit/utilities](https://github.com/clauderic/dnd-kit/tree/HEAD/packages/utilities) (v 3.2.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@e965/xlsx](https://github.com/e965/sheetjs-npm-publisher) (v 0.20.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
 * [@floating-ui/core](https://github.com/floating-ui/floating-ui/tree/HEAD/packages/core) (v 1.7.5) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [@floating-ui/dom](https://github.com/floating-ui/floating-ui/tree/HEAD/packages/dom) (v 1.7.6) - [MIT](https://spdx.org/licenses/MIT.html)
@@ -94,9 +96,9 @@
 
 * [@mermaid-js/parser](https://github.com/mermaid-js/mermaid/tree/HEAD/packages/parser) (v 1.2.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [@openpanel/sdk](https://www.npmjs.com/package/@openpanel/sdk) (v 1.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
+* [@openpanel/sdk](https://www.npmjs.com/package/%40openpanel/sdk) (v 1.3.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [@openpanel/web](https://www.npmjs.com/package/@openpanel/web) (v 1.4.1) - [MIT](https://spdx.org/licenses/MIT.html)
+* [@openpanel/web](https://www.npmjs.com/package/%40openpanel/web) (v 1.4.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [@opentelemetry/api](https://github.com/open-telemetry/opentelemetry-js) (v 1.9.1) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
@@ -411,6 +413,8 @@
 * [dijkstrajs](https://github.com/tcort/dijkstrajs) (v 1.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [dompurify](https://github.com/cure53/DOMPurify) (v 3.4.17) - (MPL-2.0 OR Apache-2.0)
+
+* [dompurify](https://github.com/cure53/DOMPurify) (v 3.5.0) - (MPL-2.0 OR Apache-2.0)
 
 * [embla-carousel](https://github.com/davidjerleke/embla-carousel) (v 8.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -743,8 +747,6 @@
 * [web-vitals](https://github.com/GoogleChrome/web-vitals) (v 5.1.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
 * [world-atlas](https://github.com/topojson/world-atlas) (v 2.0.2) - [ISC](https://spdx.org/licenses/ISC.html)
-
-* [xlsx](https://github.com/SheetJS/sheetjs) (v 0.18.5) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
 * [zod](https://github.com/colinhacks/zod) (v 4.6.6) - [MIT](https://spdx.org/licenses/MIT.html)
 

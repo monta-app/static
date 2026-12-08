@@ -1,5 +1,7 @@
 # Licenses
 ## Summary
+* [@headlessui/react](https://github.com/tailwindlabs/headlessui/tree/HEAD/packages/%40headlessui-react) (v 1.7.19) - [MIT](https://spdx.org/licenses/MIT.html)
+
 * [@radix-ui/primitive](https://github.com/radix-ui/primitives) (v 1.1.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [@radix-ui/react-accordion](https://github.com/radix-ui/primitives) (v 1.2.12) - [MIT](https://spdx.org/licenses/MIT.html)
@@ -76,11 +78,17 @@
 
 * [@tanstack/react-query-devtools](https://github.com/TanStack/query/tree/HEAD/packages/react-query-devtools) (v 5.90.2) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@tanstack/react-virtual](https://github.com/TanStack/virtual/tree/HEAD/packages/react-virtual) (v 3.13.12) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [@tanstack/virtual-core](https://github.com/TanStack/virtual/tree/HEAD/packages/virtual-core) (v 3.13.12) - [MIT](https://spdx.org/licenses/MIT.html)
+
 * [@vis.gl/react-google-maps](https://github.com/visgl/react-google-maps) (v 1.6.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [aria-hidden](https://github.com/theKashey/aria-hidden) (v 1.2.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [axios](https://github.com/axios/axios) (v 1.20.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [client-only](https://reactjs.org/) (v 0.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [clsx](https://github.com/lukeed/clsx) (v 2.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -148,9 +156,9 @@
 
 * [react-remove-scroll-bar](https://github.com/theKashey/react-remove-scroll-bar) (v 2.3.8) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [react-router](https://github.com/remix-run/react-router/tree/HEAD/packages/react-router) (v 7.18.4) - [MIT](https://spdx.org/licenses/MIT.html)
+* [react-router](https://github.com/remix-run/react-router/tree/HEAD/packages/react-router) (v 7.18.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [react-router-dom](https://github.com/remix-run/react-router/tree/HEAD/packages/react-router-dom) (v 7.18.4) - [MIT](https://spdx.org/licenses/MIT.html)
+* [react-router-dom](https://github.com/remix-run/react-router/tree/HEAD/packages/react-router-dom) (v 7.18.7) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [react-style-singleton](https://github.com/theKashey/react-style-singleton) (v 2.2.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
