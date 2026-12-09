@@ -15,7 +15,7 @@ In this notice, "Monta", "we", "us" and "our" mean Monta ApS. "You" means the Mo
 
 Connecting an app is optional. You can disconnect it at any time.
 
-Where this notice says nothing, the Privacy Policy applies.
+Monta is the data controller for the personal data described in this notice. Where this notice says nothing, the Privacy Policy applies.
 
 ## 2. Google Calendar and Google Meet
 
@@ -50,6 +50,10 @@ Monta sends your own data to Google, on your instruction. For each event, Monta 
 - the email addresses of the guests that you, or your settings, invite;
 - a request for a Google Meet link.
 
+Monta doesn't put passwords or payment details in events. If your settings send invitations, Google, not Monta, emails them to the guests.
+
+Google processes this information under your own agreement with Google, and may do so outside the EU/EEA.
+
 ### 2.4 How Monta uses this information
 
 Monta uses this information only to:
@@ -57,13 +61,17 @@ Monta uses this information only to:
 - create, update and cancel events, with their Google Meet links, in the calendars Monta created;
 - show in Monta's products which Google account is connected and its status, and the events and Google Meet links Monta created, to you and to the people the events are for.
 
-### 2.5 How Monta stores and protects this information
+### 2.5 Legal basis
+
+Where you are the customer, Monta processes this information to perform its contract with you (Art. 6(1)(b) GDPR). For other people, such as the person who connects the account and the guests, Monta relies on its and the customer's legitimate interest in scheduling and coordinating the work (Art. 6(1)(f) GDPR), as for contact persons in section 2.3 of the Privacy Policy.
+
+### 2.6 How Monta stores and protects this information
 
 Monta stores this information in its databases on Amazon Web Services (AWS), in the EU (Ireland).
 
 Monta encrypts the OAuth tokens with AWS Key Management Service (KMS) envelope encryption. Only the Monta service that calls Google can decrypt them. Monta's products never show them.
 
-### 2.6 Disconnecting, and what Monta keeps
+### 2.7 Disconnecting, and what Monta keeps
 
 You can disconnect a Google account in Monta Hub at any time. When you do, Monta:
 
@@ -75,11 +83,11 @@ If Google can't revoke the access at that moment, the account stays connected an
 
 Where Monta offers it, you can choose to first remove upcoming events from the calendar. Past events always stay. The calendars Monta created, and any events left in them, stay in your Google account. You can delete them in Google Calendar.
 
-After you disconnect, Monta keeps a record that the account was connected: its email address and the IDs of the calendars Monta created. Monta also keeps each event's ID, link and Google Meet link with the work it was created for, until that work is deleted in Monta.
+After you disconnect, Monta keeps a record that the account was connected: its email address, and the IDs and names of the calendars Monta created. Monta also keeps each event's ID, link and Google Meet link with the work it was created for. Monta stores this information as described in section 5 of the Privacy Policy.
 
 You can also remove Monta's access in your Google account, at [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions). Monta can then no longer use the account. The next time Monta tries, Monta Hub marks the account as needing to be reconnected. To also delete the tokens Monta holds, disconnect the account in Monta Hub.
 
-### 2.7 Sharing and limited use
+### 2.8 Sharing and limited use
 
 Monta does not sell this information. Monta does not share it with third parties, except the service providers Monta needs to provide this integration, such as AWS for hosting, or where the law requires it.
 
