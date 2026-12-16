@@ -105,4 +105,4 @@ If you have any questions about this notice, or you wish to exercise your rights
 
 Monta may update this notice, for example when we add a connected app. Below is the date of the most recent version.
 
-Date of the most recent version of this notice: 9 December 2026.
+Date of the most recent version of this notice: 16 December 2026.
