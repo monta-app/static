@@ -94,7 +94,7 @@ Le Wallet est un mode de paiement virtuel pour payer la recharge d’un Véhicul
 L’Utilisateur est responsable de tous les paiements effectués via le Wallet. En cas d'utilisation abusive par un tiers, l’Opérateur couvrira la perte si l’Utilisateur n’a pas agi frauduleusement, a respecté les conditions et informé le Support rapidement. Toute contestation doit être notifiée promptement.
 
 ### 2.3.3 Crédits
-Les crédits issus de parrainages, codes promotionnels ou PowerBank ne peuvent être utilisés que pour la recharge et les achats dans l’Application et ne sont pas retirables. Ils ne peuvent être partagés qu’avec des non-utilisateurs existants. Toute violation des CGUS entraînera leur annulation, avec retrait automatique des crédits non utilisés après 6 mois.
+Les crédits issus de parrainages, codes promotionnels ou Grid Services ne peuvent être utilisés que pour la recharge et les achats dans l’Application et ne sont pas retirables. Ils ne peuvent être partagés qu’avec des non-utilisateurs existants. Toute violation des CGUS entraînera leur annulation, avec retrait automatique des crédits non utilisés après 6 mois.
 
 ---
 

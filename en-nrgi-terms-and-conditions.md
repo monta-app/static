@@ -125,7 +125,7 @@ Brugeren er ansvarlig for alle betalinger foretaget ved brug af Wallet. I tilfæ
 
 Det er af stor betydning for NRGi, at vores brugere er trygge ved at bruge vores betalingsmuligheder, herunder Wallet. Alle personlige oplysninger, der bruges til et køb eller brug af Wallet, behandles ansvarligt og i overensstemmelse med gældende betalings- og databeskyttelseslove. Der henvises til NRGi's Persondatapolitik for mere information.
 
-NRGi-kreditter: Kreditter modtaget i din Wallet fra henvisninger, kampagnekoder eller ved deltagelse i PowerBank, kan kun bruges til køb i NRGi Opladning og kan ikke trækkes tilbage. Henvisninger og kampagnekoder må kun deles med personer, der ikke er eksisterende NRGi-brugere. Enhver overtrædelse heraf vil resultere i, at sådanne kreditter annulleres. Ubrugte kreditter fjernes automatisk og uden varsel fra din konto 6 måneder fra den dato, de blev modtaget.
+NRGi-kreditter: Kreditter modtaget i din Wallet fra henvisninger, kampagnekoder eller ved deltagelse i Grid Services, kan kun bruges til køb i NRGi Opladning og kan ikke trækkes tilbage. Henvisninger og kampagnekoder må kun deles med personer, der ikke er eksisterende NRGi-brugere. Enhver overtrædelse heraf vil resultere i, at sådanne kreditter annulleres. Ubrugte kreditter fjernes automatisk og uden varsel fra din konto 6 måneder fra den dato, de blev modtaget.
 Forbrugerombudsmanden behandler klager over NRGi's generelle vilkår og markedsføring. Forbrugerombudsmanden kan endvidere behandle klager over informationsrettigheder, tredjemands misbrug af kort, best practices mv. efter betalingsloven.
 
 **15. Gældende lov og jurisdiktion**

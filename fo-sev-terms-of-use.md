@@ -324,7 +324,7 @@ Gjaldslmppuni, verða viðgjørdar á ábyrgdarfullan hátt og í samsvari við 
 dátuverndarlógir. Sí Sev Dátuverndarkunning fyri nærri kunning.
 
 **Monta Credits:** Kredit, móttikin í tíni Gjaldsmappu frá tilvísingum, kampanjukodum ella við luttøku í
-PowerBank, kann bert nýtast til løðing og keyp í Monta-appini og kann ikki takast út. Tilvísingar og
+Grid Services, kann bert nýtast til løðing og keyp í Monta-appini og kann ikki takast út. Tilvísingar og
 kampanjukodur kunnu bert deilast við persónar, sum ikki eru verandi Monta-brúkarar. Brot á hetta førir
 
 
@@ -334,14 +334,14 @@ konto 6 mánaðir eftir móttøku.
 Roynt eigur fyrst at royna at loysa ósemjur í sátt og semju. Føroyskur rættur er galdandi og Føroya
 Rættur er vernating.
 
-### 15. PowerBank & Netstabilitetur
+### 15. Grid Services & Netstabilitetur
 
 Sev og Monta arbeiða støðugt fyri eitt meira burðardygt og ment net. Sum partur av hesum arbeiði
 bjóða vit funktiónir, sum hjálpa at javnviga elnýtslu og stuðla netstabilitet.
 
-**PowerBank:** PowerBank loyvir Monta at steðga fyribils eina løðing, og soleiðis stuðla undir stabiliteti
+**Grid Services:** Grid Services loyvir Monta at steðga fyribils eina løðing, og soleiðis stuðla undir stabiliteti
 á elnetinum. Hesin fyribils steðgur hevur ikki stórvegis ávirkan á samlaðu løðingina av tínum elbili. Tú
-kanst til eina og hvørja tíð velja at ikki luttaka við at sløkkja PowerBank í Appini.
+kanst til eina og hvørja tíð velja at ikki luttaka við at sløkkja Grid Services í Appini.
 
 **SmartCharging:** Tá tú nýtir SmartCharging til at skipa eina løðing, kann Monta samstarva við veitarar
 av skiftandi orkutænastum fyri at stuðla undir netstabiliteti. Við at góðtaka Nýtslutreytirnar góðtekur
