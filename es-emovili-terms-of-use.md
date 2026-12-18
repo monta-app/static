@@ -84,7 +84,7 @@ El usuario es responsable de cualquier pago realizado mediante la Wallet. En cas
 
 Es de gran importancia para Emovili Fast que nuestros usuarios se sientan cómodos utilizando nuestras opciones de pago, incluida la Wallet. Cualquier información personal utilizada para una compra o uso de la Wallet se procesa de manera responsable y cumpliendo con las leyes aplicables de pagos y protección de datos. Consulte la política de privacidad de Emovili Fast para obtener más información.
 
-Emovili Fast Credits: Los créditos recibidos en su Wallet a través de referencias, códigos promocionales o mediante la participación en PowerBank, solo se pueden utilizar para compras en la aplicación Emovili Fast y no se pueden retirar. Las referencias y los códigos promocionales solo se pueden compartir con personas que no sean usuarios existentes de Emovili Fast. Cualquier violación de esto resultará en la anulación de dichos créditos. Los créditos no utilizados se eliminan automáticamente y sin previo aviso de su cuenta 6 meses después de la fecha de recepción.
+Emovili Fast Credits: Los créditos recibidos en su Wallet a través de referencias, códigos promocionales o mediante la participación en Grid Services, solo se pueden utilizar para compras en la aplicación Emovili Fast y no se pueden retirar. Las referencias y los códigos promocionales solo se pueden compartir con personas que no sean usuarios existentes de Emovili Fast. Cualquier violación de esto resultará en la anulación de dichos créditos. Los créditos no utilizados se eliminan automáticamente y sin previo aviso de su cuenta 6 meses después de la fecha de recepción.
 
 ## 15. Ley y Jurisdicción Aplicables
 Este acuerdo está sujeto a las leyes españolas.
