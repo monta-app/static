@@ -133,15 +133,15 @@ The User is liable for any payments made by use of the Wallet. In the event of m
 
 It is of great importance to Monta that our users are comfortable using our payment options, including the Wallet. Any personal information used for a purchase or use of the Wallet is processed responsibly and in compliance with applicable payment and data protection laws. Please refer to Monta’s privacy policy for more information. 
 
-Monta Credits: Credits received in your Wallet from referrals, promotion codes or by participation in PowerBank, may only be used for charging and purchases in the Monta app and cannot be withdrawn. Referrals and promo codes may only be shared with individuals who are not existing Monta users. Any violation hereof will result in such credits being annulled. Unused Credits are automatically and without notice removed from your account 6 months from the date they were received.
+Monta Credits: Credits received in your Wallet from referrals, promotion codes or by participation in Grid Services, may only be used for charging and purchases in the Monta app and cannot be withdrawn. Referrals and promo codes may only be shared with individuals who are not existing Monta users. Any violation hereof will result in such credits being annulled. Unused Credits are automatically and without notice removed from your account 6 months from the date they were received.
 
 The Danish Consumer Ombudsman (Forbrugerombudsmand) handles complaints regarding Monta’s general terms and marketing. Further, the Forbrugerombudsmand may handle complaints on information rights, third party misuse of card, best practices, etc. in accordance with the Danish Payment Act. 
 
-**15. PowerBank & Grid Stability**
+**15. Grid Services & Grid Stability**
 
 Monta continuously works for a more sustainable and developed grid. As part of this commitment, we offer features that help balance electricity demand and support grid stability.
 
-PowerBank: PowerBank allows Monta to temporarily pause an ongoing charge, thereby contributing to the stability of the electricity grid. The temporary pause will not have a noticeable effect on the total charge of your electric vehicle. You can at any time opt out of participating by toggling off PowerBank in the App or the Hub.
+Grid Services: Grid Services allows Monta to temporarily pause an ongoing charge, thereby contributing to the stability of the electricity grid. The temporary pause will not have a noticeable effect on the total charge of your electric vehicle. You can at any time opt out of participating by toggling off Grid Services in the App or the Hub.
 
 SmartCharging: When you make use of SmartCharging to schedule a charge session, Monta may partner with energy flexibility service providers to support stabilizing the grid. By accepting the Terms of Use, you accept that your charging may be optimised to times when electricity demand is lower or renewable energy is more abundant. Our energy flexibility partners may seek smart meter data from your electricity supplier and combine this with information obtained from Monta to verify your flexible charging patterns. Participation is entirely voluntary, and you can opt out at any time through your account settings. You have the ability to set your own charging criteria in the App or Hub.
 
