@@ -200,7 +200,7 @@ The User is liable for any payments made by use of a Wallet. In the event of mis
 It is of great importance to Norlys that our users are comfortable using our payment options, including the  Wallets. Any personal information used for a purchase or use of a Wallet is processed responsibly and in  compliance with applicable payment and data protection laws. Please refer to Norlys’ Privacy Policy for more  information. 
 
 
-Norlys Credits: Credits received in your Personal Wallet from referrals, promotion codes or by participation in  PowerBank, may only be used for purchases in the Norlys app and cannot be withdrawn. Referrals and  promo codes may only be shared with individuals who are not existing Norlys Opladning users. Any violation  hereof will result in such credits being annulled. Unused Credits are automatically and without notice  removed from your Personal Wallet(s) 6 months from the date they were received. 
+Norlys Credits: Credits received in your Personal Wallet from referrals, promotion codes or by participation in  Grid Services, may only be used for purchases in the Norlys app and cannot be withdrawn. Referrals and  promo codes may only be shared with individuals who are not existing Norlys Opladning users. Any violation  hereof will result in such credits being annulled. Unused Credits are automatically and without notice  removed from your Personal Wallet(s) 6 months from the date they were received. 
 
 
 The Danish Consumer Ombudsman (Forbrugerombudsmanden) handles complaints regarding Norlys’  general terms and marketing. Further, Forbrugerombudsmanden may handle complaints on information  rights, third party misuse of card, best practices, etc. in accordance with the Danish Payment Act. 
