@@ -1,6 +1,6 @@
 # Licenses
 ## Summary
-* [\_flutterfire\_internals](https://github.com/firebase/flutterfire/tree/main/packages/_flutterfire_internals) (v 1.3.78) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [\_flutterfire\_internals](https://github.com/firebase/flutterfire/tree/main/packages/_flutterfire_internals) (v 1.4.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [accessibility\_tools](https://github.com/rebelappstudio/accessibility_tools) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -11,6 +11,8 @@
 * [alice\_dio](https://github.com/jhomlala/alice) (v 1.3.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
 * [alice\_http](https://github.com/jhomlala/alice) (v 1.4.3) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+
+* [android\_file\_picker](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_android) (v 2.4.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [android\_intent\_plus](https://github.com/fluttercommunity/plus_plugins/tree/main/packages/android_intent_plus) (v 6.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
@@ -56,7 +58,7 @@
 
 * [cross\_cache](https://github.com/flyerhq/flutter_chat_ui) (v 1.1.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [cross\_file](https://github.com/flutter/packages/tree/main/packages/cross_file) (v 0.3.5+2) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [cross\_file](https://github.com/flutter/packages/tree/main/packages/cross_file) (v 0.3.5+5) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [crypto](https://github.com/dart-lang/core/tree/main/pkgs/crypto) (v 3.0.7) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
@@ -86,7 +88,7 @@
 
 * [email\_validator](https://github.com/fredeil/email-validator.dart) (v 3.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [envied](https://github.com/petercinibulk/envied) (v 1.3.10) - [MIT](https://spdx.org/licenses/MIT.html)
+* [envied](https://github.com/petercinibulk/envied) (v 1.3.11) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [equatable](https://github.com/felangel/equatable) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -102,6 +104,16 @@
 
 * [file](https://github.com/dart-lang/tools/tree/main/pkgs/file) (v 7.0.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
+* [file\_picker](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker) (v 13.6.3) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [file\_picker\_darwin](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_darwin) (v 2.7.1) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [file\_picker\_linux](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_linux) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [file\_picker\_platform\_interface](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_platform_interface) (v 4.5.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [file\_picker\_web](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_web) (v 4.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
 * [file\_selector\_linux](https://github.com/flutter/packages/tree/main/packages/file_selector/file_selector_linux) (v 0.9.4) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [file\_selector\_macos](https://github.com/flutter/packages/tree/main/packages/file_selector/file_selector_macos) (v 0.9.5) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
@@ -112,37 +124,43 @@
 
 * [fimber](https://github.com/magillus/flutter-fimber/tree/master/fimber) (v 0.7.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [firebase\_analytics](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics) (v 13.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_analytics](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics) (v 13.2.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_analytics\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics_platform_interface) (v 6.0.8) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_analytics\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics_platform_interface) (v 6.1.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_analytics\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics_web) (v 0.6.2+14) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_analytics\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_analytics/firebase_analytics_web) (v 0.6.4+16) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_core](https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core) (v 5.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_app\_check](https://github.com/firebase/flutterfire/tree/main/packages/firebase_app_check/firebase_app_check) (v 0.5.3) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [firebase\_app\_check\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_app_check/firebase_app_check_platform_interface) (v 0.5.3+5) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [firebase\_app\_check\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_app_check/firebase_app_check_web) (v 0.3.3+5) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
+* [firebase\_core](https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core) (v 5.3.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [firebase\_core\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core_platform_interface) (v 8.1.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_core\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core_web) (v 4.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_core\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core_web) (v 4.3.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_crashlytics](https://github.com/firebase/flutterfire/tree/main/packages/firebase_crashlytics/firebase_crashlytics) (v 6.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_crashlytics](https://github.com/firebase/flutterfire/tree/main/packages/firebase_crashlytics/firebase_crashlytics) (v 6.2.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_crashlytics\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_crashlytics/firebase_crashlytics_platform_interface) (v 3.9.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_crashlytics\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_crashlytics/firebase_crashlytics_platform_interface) (v 3.10.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_in\_app\_messaging](https://github.com/firebase/flutterfire/tree/main/packages/firebase_in_app_messaging) (v 0.10.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_in\_app\_messaging](https://github.com/firebase/flutterfire/tree/main/packages/firebase_in_app_messaging) (v 0.10.3) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_in\_app\_messaging\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_in_app_messaging/firebase_in_app_messagin_platform_interface) (v 0.2.6+29) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_in\_app\_messaging\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_in_app_messaging/firebase_in_app_messagin_platform_interface) (v 0.2.8+31) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_messaging](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging) (v 17.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_messaging](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging) (v 17.2.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_messaging\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging_platform_interface) (v 4.11.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_messaging\_platform\_interface](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging_platform_interface) (v 4.12.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_messaging\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging_web) (v 4.3.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_messaging\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_messaging/firebase_messaging_web) (v 4.4.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_performance](https://github.com/firebase/flutterfire/tree/main/packages/firebase_performance/firebase_performance) (v 0.12.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_performance](https://github.com/firebase/flutterfire/tree/main/packages/firebase_performance/firebase_performance) (v 0.12.3) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_performance\_platform\_interface](https://firebase.google.com/docs/perf-mon/flutter/get-started) (v 0.2.1+8) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_performance\_platform\_interface](https://firebase.google.com/docs/perf-mon/flutter/get-started) (v 0.2.3+10) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [firebase\_performance\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_performance/firebase_performance_web) (v 0.1.9+14) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [firebase\_performance\_web](https://github.com/firebase/flutterfire/tree/main/packages/firebase_performance/firebase_performance_web) (v 0.1.11+16) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [fixnum](https://github.com/dart-lang/core/tree/main/pkgs/fixnum) (v 1.1.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
@@ -236,7 +254,7 @@
 
 * [flutter\_staggered\_grid\_view](https://github.com/letsar/flutter_staggered_grid_view) (v 0.7.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [flutter\_sticky\_header](https://github.com/letsar/flutter_sticky_header) (v 0.11.0) - [MIT](https://spdx.org/licenses/MIT.html)
+* [flutter\_sticky\_header](https://github.com/letsar/flutter_sticky_header) (v 0.11.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [flutter\_stripe](https://github.com/flutter-stripe/flutter_stripe) (v 12.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -272,19 +290,17 @@
 
 * [google\_identity\_services\_web](https://github.com/flutter/packages/tree/main/packages/google_identity_services_web) (v 0.3.3+1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [google\_maps](https://github.com/a14n/dart-google-maps) (v 8.2.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
+* [google\_maps](https://github.com/a14n/dart-google-maps) (v 8.3.0) - [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
-* [google\_maps\_flutter](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter) (v 2.14.2) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [google\_maps\_flutter](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter) (v 2.20.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [google\_maps\_flutter\_android](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_android) (v 2.19.6) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
-
-* [google\_maps\_flutter\_ios](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_ios) (v 2.18.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [google\_maps\_flutter\_android](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_android) (v 2.21.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [google\_maps\_flutter\_ios\_sdk9](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_ios_sdk9) (v 2.19.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [google\_maps\_flutter\_platform\_interface](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_platform_interface) (v 2.18.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [google\_maps\_flutter\_web](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_web) (v 0.5.14+3) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [google\_maps\_flutter\_web](https://github.com/flutter/packages/tree/main/packages/google_maps_flutter/google_maps_flutter_web) (v 0.6.5) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [google\_sign\_in](https://github.com/flutter/packages/tree/main/packages/google_sign_in/google_sign_in) (v 7.2.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
@@ -410,7 +426,7 @@
 
 * [mime](https://github.com/dart-lang/tools/tree/main/pkgs/mime) (v 2.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
-* [mobile\_scanner](https://github.com/juliansteenbakker/mobile_scanner) (v 7.5.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [mobile\_scanner](https://github.com/juliansteenbakker/mobile_scanner) (v 7.5.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [mocktail](https://github.com/felangel/mocktail) (v 1.0.5) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -462,7 +478,7 @@
 
 * [path\_parsing](https://github.com/flutter/packages/tree/main/third_party/packages/path_parsing) (v 1.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
-* [path\_provider](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider) (v 2.1.6) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+* [path\_provider](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider) (v 2.1.7) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [path\_provider\_android](https://github.com/flutter/packages/tree/main/packages/path_provider/path_provider_android) (v 2.2.23) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
@@ -672,6 +688,8 @@
 
 * [win32\_registry](https://github.com/halildurmus/win32/tree/main/packages/win32_registry) (v 3.0.3) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
+* [windows\_file\_picker](https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_windows) (v 2.2.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
 * [xdg\_directories](https://github.com/flutter/packages/tree/main/packages/xdg_directories) (v 1.1.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [xml](https://github.com/renggli/dart-xml) (v 7.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
@@ -680,7 +698,7 @@
 
 ## Details
 
-### \_flutterfire\_internals (v 1.3.78)
+### \_flutterfire\_internals (v 1.4.0)
 
 License: BSD-3-Clause
 
@@ -1413,6 +1431,38 @@ LICENSE:
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```
+
+---
+
+### android\_file\_picker (v 2.4.1)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ---
@@ -2457,7 +2507,7 @@ SOFTWARE.
 
 ---
 
-### cross\_file (v 0.3.5+2)
+### cross\_file (v 0.3.5+5)
 
 License: BSD-3-Clause
 
@@ -3511,7 +3561,7 @@ SOFTWARE.
 
 ---
 
-### envied (v 1.3.10)
+### envied (v 1.3.11)
 
 License: MIT
 
@@ -3960,6 +4010,166 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
+### file\_picker (v 13.6.3)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+### file\_picker\_darwin (v 2.7.1)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+### file\_picker\_linux (v 2.1.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+### file\_picker\_platform\_interface (v 4.5.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+### file\_picker\_web (v 4.4.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
 ### file\_selector\_linux (v 0.9.4)
 
 License: BSD-3-Clause
@@ -4317,7 +4527,7 @@ LICENSE:
 
 ---
 
-### firebase\_analytics (v 13.0.0)
+### firebase\_analytics (v 13.2.0)
 
 License: BSD-3-Clause
 
@@ -4354,7 +4564,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_analytics\_platform\_interface (v 6.0.8)
+### firebase\_analytics\_platform\_interface (v 6.1.0)
 
 License: BSD-3-Clause
 
@@ -4391,7 +4601,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_analytics\_web (v 0.6.2+14)
+### firebase\_analytics\_web (v 0.6.4+16)
 
 License: BSD-3-Clause
 
@@ -4428,7 +4638,121 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_core (v 5.0.0)
+### firebase\_app\_check (v 0.5.3)
+
+License: BSD-3-Clause
+
+LICENSE:
+
+```text
+// Copyright 2021 The Chromium Authors. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google Inc. nor the names of its
+// contributors may be used to endorse or promote products derived from
+// this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
+### firebase\_app\_check\_platform\_interface (v 0.5.3+5)
+
+License: BSD-3-Clause
+
+LICENSE:
+
+```text
+// Copyright 2021 The Chromium Authors. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google Inc. nor the names of its
+// contributors may be used to endorse or promote products derived from
+// this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
+### firebase\_app\_check\_web (v 0.3.3+5)
+
+License: BSD-3-Clause
+
+LICENSE:
+
+```text
+// Copyright 2021 The Chromium Authors. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google Inc. nor the names of its
+// contributors may be used to endorse or promote products derived from
+// this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
+### firebase\_core (v 5.3.0)
 
 License: BSD-3-Clause
 
@@ -4504,7 +4828,7 @@ LICENSE:
 
 ---
 
-### firebase\_core\_web (v 4.0.0)
+### firebase\_core\_web (v 4.3.0)
 
 License: BSD-3-Clause
 
@@ -4542,7 +4866,7 @@ LICENSE:
 
 ---
 
-### firebase\_crashlytics (v 6.0.0)
+### firebase\_crashlytics (v 6.2.0)
 
 License: BSD-3-Clause
 
@@ -4580,7 +4904,7 @@ LICENSE:
 
 ---
 
-### firebase\_crashlytics\_platform\_interface (v 3.9.1)
+### firebase\_crashlytics\_platform\_interface (v 3.10.0)
 
 License: BSD-3-Clause
 
@@ -4617,7 +4941,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_in\_app\_messaging (v 0.10.0)
+### firebase\_in\_app\_messaging (v 0.10.3)
 
 License: BSD-3-Clause
 
@@ -4654,7 +4978,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_in\_app\_messaging\_platform\_interface (v 0.2.6+29)
+### firebase\_in\_app\_messaging\_platform\_interface (v 0.2.8+31)
 
 License: BSD-3-Clause
 
@@ -4691,7 +5015,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_messaging (v 17.0.0)
+### firebase\_messaging (v 17.2.0)
 
 License: BSD-3-Clause
 
@@ -4729,7 +5053,7 @@ LICENSE:
 
 ---
 
-### firebase\_messaging\_platform\_interface (v 4.11.0)
+### firebase\_messaging\_platform\_interface (v 4.12.1)
 
 License: BSD-3-Clause
 
@@ -4766,7 +5090,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### firebase\_messaging\_web (v 4.3.0)
+### firebase\_messaging\_web (v 4.4.0)
 
 License: BSD-3-Clause
 
@@ -4804,7 +5128,7 @@ LICENSE:
 
 ---
 
-### firebase\_performance (v 0.12.0)
+### firebase\_performance (v 0.12.3)
 
 License: BSD-3-Clause
 
@@ -4842,7 +5166,7 @@ LICENSE:
 
 ---
 
-### firebase\_performance\_platform\_interface (v 0.2.1+8)
+### firebase\_performance\_platform\_interface (v 0.2.3+10)
 
 License: BSD-3-Clause
 
@@ -4880,7 +5204,7 @@ LICENSE:
 
 ---
 
-### firebase\_performance\_web (v 0.1.9+14)
+### firebase\_performance\_web (v 0.1.11+16)
 
 License: BSD-3-Clause
 
@@ -8336,7 +8660,7 @@ SOFTWARE.
 
 ---
 
-### flutter\_sticky\_header (v 0.11.0)
+### flutter\_sticky\_header (v 0.11.1)
 
 License: MIT
 
@@ -9446,7 +9770,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### google\_maps (v 8.2.0)
+### google\_maps (v 8.3.0)
 
 License: Apache-2.0
 
@@ -9633,7 +9957,7 @@ END OF TERMS AND CONDITIONS
 
 ---
 
-### google\_maps\_flutter (v 2.14.2)
+### google\_maps\_flutter (v 2.20.1)
 
 License: BSD-3-Clause
 
@@ -9669,43 +9993,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### google\_maps\_flutter\_android (v 2.19.6)
-
-License: BSD-3-Clause
-
-LICENSE:
-
-```text
-Copyright 2013 The Flutter Authors
-
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
-
-    * Redistributions of source code must retain the above copyright
-      notice, this list of conditions and the following disclaimer.
-    * Redistributions in binary form must reproduce the above
-      copyright notice, this list of conditions and the following
-      disclaimer in the documentation and/or other materials provided
-      with the distribution.
-    * Neither the name of Google Inc. nor the names of its
-      contributors may be used to endorse or promote products derived
-      from this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-```
-
----
-
-### google\_maps\_flutter\_ios (v 2.18.1)
+### google\_maps\_flutter\_android (v 2.21.0)
 
 License: BSD-3-Clause
 
@@ -9813,7 +10101,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### google\_maps\_flutter\_web (v 0.5.14+3)
+### google\_maps\_flutter\_web (v 0.6.5)
 
 License: BSD-3-Clause
 
@@ -13556,7 +13844,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-### mobile\_scanner (v 7.5.0)
+### mobile\_scanner (v 7.5.1)
 
 License: BSD-3-Clause
 
@@ -14829,7 +15117,7 @@ SOFTWARE.
 
 ---
 
-### path\_provider (v 2.1.6)
+### path\_provider (v 2.1.7)
 
 License: BSD-3-Clause
 
@@ -20070,6 +20358,38 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
+### windows\_file\_picker (v 2.2.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2018 Miguel Ruivo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ---

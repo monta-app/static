@@ -40,7 +40,7 @@ Here is our list of dependencies
  - [Laravel Octane](https://laravel.com/docs/octane)
  - [Laravel Horizon](https://laravel.com/docs/horizon)
  - [Livewire](https://livewire.laravel.com)
- - [Lighthouse (GraphQL)](https://lighthouse-php.com)
+ - [Lighthouse (GraphQL)](https://github.com/nuwave/lighthouse)
  - [Laravel Kafka](https://github.com/mateusjunges/laravel-kafka)
  - [Spatie Laravel packages](https://github.com/spatie)
  - [Guzzle](https://github.com/guzzle/guzzle)
