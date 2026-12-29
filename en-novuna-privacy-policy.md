@@ -75,7 +75,7 @@ We have explained below the purposes for which we may use information about you.
 * to process and administer your application and/or your “Check my Eligibility” search;
 * to carry out searches at Credit Reference Agencies pre-application, at the application stage, and periodically after that, and when we share your personal information with Credit Reference Agencies (see below where we explain more and refer to a separate leaflet to more information);
 * to improve our products and services and to ensure that content from the websites is presented in the most effective manner for you and for your computer (or other electronic Internet-enabled device);
-* to administer the websites and any applications which you access to use our services (including electronical vehicle charging application);
+* to administer the websites and any applications which you access to use our services (including electronic vehicle charging application);
 * for internal record keeping;
 * to contact you (directly, either by the Company, Group or through a relevant partner or agent) by e-mail or phone for any of the above reasons;
 * where necessary as part of any restructuring of the Company or sale of the Company's business or assets;

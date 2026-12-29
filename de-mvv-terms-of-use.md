@@ -80,7 +80,7 @@ Soweit MVV die Reservierung von Ladepunkten anbietet, kann MVV für die Reservie
 
 ## 8. Abrechnung
 
-8.1. Grundlage für die Abrechnung von Ladevorgängen sind die von dem Kunden vor dem Beginn jedes Ladevorgangsakzeptierten Preise bzw. Sondertarife für die jeweiligen Verbrauchsmengen kwh-basiert sowie ggf. zusätzlich eine zeitbasierte Blockiergebühr („Fair-Use-Gebühr“). Die Zahlungsabwicklung der Ladevorgänge erfolgt gegenüber dem Kundenunmittelbar nach dem Ladevorgang über das angegebene Zahlungsmittel. Der Kunde erhält direkt nach dem Ladevorgang einen Zahlungsbeleg.
+8.1. Grundlage für die Abrechnung von Ladevorgängen sind die von dem Kunden vor dem Beginn jedes Ladevorgangs akzeptierten Preise bzw. Sondertarife für die jeweiligen Verbrauchsmengen kwh-basiert sowie ggf. zusätzlich eine zeitbasierte Blockiergebühr („Fair-Use-Gebühr“). Die Zahlungsabwicklung der Ladevorgänge erfolgt gegenüber dem Kundenunmittelbar nach dem Ladevorgang über das angegebene Zahlungsmittel. Der Kunde erhält direkt nach dem Ladevorgang einen Zahlungsbeleg.
 
 8.2. Soweit der Kunde Kilometerguthaben von \&Charge für die Bezahlung der Ladevorgänge in Anspruch nimmt, richtet sich die Abwicklung des Einsatzes von Kilometerguthaben von \&Charge für die Bezahlung der Ladevorgänge nach den Bedingungen, die der Kunde mit \&Charge vereinbart hat. MVV haftet dem Kunden gegenüber weder für die erfolgreiche Kontoverknüpfung noch für den erfolgreichen Einsatz von Kilometerguthaben für einen bestimmten Ladevorgang.
 

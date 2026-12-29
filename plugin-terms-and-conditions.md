@@ -19,7 +19,7 @@ Date de la dernière modification : 08/12/2023
 
 1.4 En cas de contradiction entre les présentes conditions générales et les éventuelles conditions particulières de vente ou le contrat de service, les dispositions particulière de vente ou celles de l’éventuel contrat de service priment.
 
-1.5 Le Client une personne physique ou morale qui, à des fins professionnelles ou non, achète ou souhaite acheter les biens ou services de PluginComany. Le Client est donc tantôt une entreprise au sens de l’article 1er du livre 1 du Code de droit économique tantôt un consommateur, c’est-à-dire une personne physique qui agit à des fins qui n’entrent pas dans le cadre de son activité commerciale, industrielle, artisanale ou libérale. Le présent contrat s’adresse aussi bien aux copropriétés, hôteliers, restaurateurs, particuliers et, plus largement, à toute entreprise. Le Client est une personne valablement constituée et/ou capable juridiquement. Si le Client est une personne physique, celle-ci est capable sain d’esprit et a au moins 18 ans le jour de la passation de la commande.
+1.5 Le Client une personne physique ou morale qui, à des fins professionnelles ou non, achète ou souhaite acheter les biens ou services de PluginCompany. Le Client est donc tantôt une entreprise au sens de l’article 1er du livre 1 du Code de droit économique tantôt un consommateur, c’est-à-dire une personne physique qui agit à des fins qui n’entrent pas dans le cadre de son activité commerciale, industrielle, artisanale ou libérale. Le présent contrat s’adresse aussi bien aux copropriétés, hôteliers, restaurateurs, particuliers et, plus largement, à toute entreprise. Le Client est une personne valablement constituée et/ou capable juridiquement. Si le Client est une personne physique, celle-ci est capable sain d’esprit et a au moins 18 ans le jour de la passation de la commande.
 
 1.6 En passant ou confirmant sa commande, le Client accepte sans réserve les termes de ladite commande ainsi que l’intégralité de nos conditions générales de vente. Nos offres (antérieures aux commandes) sont également soumises à nos conditions générales.
 
@@ -267,7 +267,7 @@ Deze Algemene Voorwaarden zijn alleen van toepassing op bestellingen die bestemd
 
 ## ARTIKEL 5 : PRIJS
 
-5.1 Tenzij andersluidende bepalingen, zijn onze prijzen netto, exclusief btw en belastingen. Eventuele verplaatsingskosten worden gefactureerd aan de Klant, die dit aanvaardt..
+5.1 Tenzij andersluidende bepalingen, zijn onze prijzen netto, exclusief btw en belastingen. Eventuele verplaatsingskosten worden gefactureerd aan de Klant, die dit aanvaardt.
 
 5.2 In het geval dat de prijs van de diensten geleverd door een van onze onderaannemers of leveranciers zou worden verhoogd na het afsluiten van het contract, behouden wij ons het recht voor om deze prijsverhoging door te rekenen aan de Klant. Als de klant zich hiertegen verzet, hebben wij het recht om het contract eenzijdig op te zeggen door middel van een eenvoudige kennisgeving per aangetekende brief, zonder schadevergoeding.
 

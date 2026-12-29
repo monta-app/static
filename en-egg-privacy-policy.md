@@ -35,7 +35,7 @@ We collect and store your data safely and only for the time strictly necessary t
 
 **#4. You control your data.**
 
-You can control how we use your information, requesting any of the following from us at any time, by sending an email to: [privacy@crackingenergy.com](mailto:privacy@crackingenergy.com.)
+You can control how we use your information, requesting any of the following from us at any time, by sending an email to: [privacy@crackingenergy.com](mailto:privacy@crackingenergy.com)
 * **Withdraw your consent:** In case you have given your explicit consent to any of the uses mentioned here (Recommendations, targeted advertising, Directories) you can withdraw your consent at any time.
 * **Access your data:** You can request a copy of the personal data that we hold about you.
 * **Rectify your data:**  If the data we hold about you is inaccurate or incomplete you can request a rectification.
@@ -63,7 +63,7 @@ To facilitate our operations, we may transfer, store, and process your informati
 **#6. Do you want to contact us?**
 
 **The Company processing your data is** Phoenix Renewables Ltd (trading as ‘Egg’), with registered company address: Griffin House, 161 Hammersmith Road, London, England, W6 8BS.
-You can address any question, comment or request regarding your at our above mentioned postal address or via email at: [privacy@crackingenergy.com](mailto:privacy@crackingenergy.com.)
+You can address any question, comment or request regarding your at our above mentioned postal address or via email at: [privacy@crackingenergy.com](mailto:privacy@crackingenergy.com)
 
 **Data Supervisory Authority:** In case you’re not satisfied with the response we give you, you can also lodge a complaint in front of the Data Supervisory Authority, who in the UK is the Information Commissioner’s  Office, ICO ([https://ico.org.uk/](https://ico.org.uk/))
 

@@ -1,10 +1,10 @@
 **PLEASE READ CAREFULLY.**
 
-**IF YOU DO NOT AGREE TO ALL OF THESE TERMS, DO NOT USE THE SERVICES. YOUR USE OF OUR SERVICES IS CONDITIONAL UPON YOUR ACCEPTANCE OF THESE TERMS AS MAY BE AMENDED FROM TIME TO TIME, INCLUDING THE TERMS AND CONDITIONS AND POLICIES INCORPORATED BY REFERENCE, INCLUDING OUR PRIVACY NOTICE. A COPY OF THESE TERMS IS ALSO AVAILABLE ON OUR WEBSITE** [**www.evyve.co.uk**](https://protect.checkpoint.com/v2/r02/___http://www.evyve.co.uk___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6ZTIxNTplZTkyNjM2YzRjZTE3ODdjYjMwYWI4MTUyZjVjZmI2MzJkMmViNGUxY2RmYTJlOGRlNDM0MmMwOTE4ZTE3ODk0OnA6VDpO)
+**IF YOU DO NOT AGREE TO ALL OF THESE TERMS, DO NOT USE THE SERVICES. YOUR USE OF OUR SERVICES IS CONDITIONAL UPON YOUR ACCEPTANCE OF THESE TERMS AS MAY BE AMENDED FROM TIME TO TIME, INCLUDING THE TERMS AND CONDITIONS AND POLICIES INCORPORATED BY REFERENCE, INCLUDING OUR PRIVACY NOTICE. A COPY OF THESE TERMS IS ALSO AVAILABLE ON OUR WEBSITE** [**www.evyve.co.uk**](https://www.evyve.co.uk)
 
 **These terms and conditions are between you and Evyve Services Limited and they govern yours and our respective rights and obligations in respect of the Services and are valid from 15 January 2026.**
 
-**Please also see our** [**Privacy Notice**](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO) **available on our website.**
+**Please also see our** [**Privacy Notice**](https://evyve.co.uk/privacy-notice/) **available on our website.**
 
 1.  **DEFINITIONS AND INTERPRETATION**
     1.  **DEFINITIONS**
@@ -32,7 +32,7 @@
         | Network | our network of Charge Points. |
         | Overstay Charges | the fees payable for leaving a vehicle parked in, or in a manner that occupies or obstructs, a Charging Bay and/or access to a Charge Point beyond the permitted time or after a Charging Session ends (or the vehicle stops drawing power), where such fees are notified on the Charge Point, in the App/Website, in the Charges Guide and/or on signage at the location. Unless we notify different rates, grace periods or time thresholds for a particular location or Charge Point, Overstay Charges will be calculated as follows: <br>(a) Rapid DC charging: 50p per minute (£30 per hour), starting at the earlier of (i) 90 minutes after the Charging Session starts; and (ii) 10 minutes after the Charging Session ends or the vehicle stops drawing power, and continuing until the vehicle is removed (or it otherwise ceases to obstruct the Charging Bay/Charge Point). <br>(b) AC charging: 5p per minute (£3.00 per hour), starting at the earlier of (i) 5 hours after the Charging Session starts; and (ii) 10 minutes after the Charging Session ends or the vehicle stops drawing power, and continuing until the vehicle is removed (or it otherwise ceases to obstruct the Charging Bay/Charge Point).<br>Overstay Charges are calculated by reference to the times recorded by our systems and are charged per minute or part-minute (rounded up to the next whole minute). |
         | Payment Card | a credit or debit card issued by a financial institution giving the holder an option to borrow or use existing funds in their checking account at point of sale. |
-        | Privacy Notice | [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO) |Rapid DC
+        | Privacy Notice | [Privacy Notice](https://evyve.co.uk/privacy-notice/) |Rapid DC
         | Rapid DC | a Charging Session delivered via a DC Charge Point (or a Charge Point identified by us as DC/rapid in the App/Website/Charges Guide). |
         | Roaming RFID Card | an RFID card or tag issued by a third party (a Roaming Provider) that may be used (where permitted) to start a Charging Session on our Network. |
         | Roaming Provider | the third-party provider that issues a Roaming RFID Card and bills you under its own terms. |
@@ -99,7 +99,7 @@
     3.  You must ensure that as soon as reasonably practicable after a Charging Session ends (or when your vehicle stops drawing power) you remove your vehicle from the Charging Bay so that you do not obstruct access to the Charge Point for other users. Failure to do so may result in you incurring Overstay Charges and/or other fees notified at the location or in the Charges Guide.
     4.  By starting a Charging Session or attempting to use the Charging Services (by any method), you authorise us to charge any Overstay Charges to: (a) the Payment Card used to start that Charging Session; or (b) where you used the App, RFID Card or Account, the Payment Card registered to your Account. Overstay Charges may be charged after the Charging Session ends and may be processed as one or more transactions. Where a session is started using a Roaming RFID Card, Overstay Charges may be billed via the Roaming Provider where supported; otherwise Overstay Charges may not be available and alternative enforcement may apply.
     5.  Overstay Charges may continue to accrue until the vehicle is removed from the Charging Bay (or otherwise stops obstructing access), and you agree that Overstay Charges are payable regardless of the reason you remained in the Charging Bay (including where you are delayed or unable to return promptly).
-    6.  We may use Charge Point telemetry and/or other reasonable monitoring methods to determine Charging Session times and whether a Charging Bay is being obstructed. Any personal data processed for these purposes will be handled in accordance with our [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO).
+    6.  We may use Charge Point telemetry and/or other reasonable monitoring methods to determine Charging Session times and whether a Charging Bay is being obstructed. Any personal data processed for these purposes will be handled in accordance with our [Privacy Notice](https://evyve.co.uk/privacy-notice/).
 
 6.  **USING THE SERVICES**
     1.  It is your responsibility to comply with this Agreement and to follow our instructions when using the Services, and to use the Services safely and with reasonable skill and care, even if someone else is using your electric vehicle, Payment Card, RFID Card or App. This includes complying with all instructions displayed at the Charge Point and given by us and any authorised party in relation to the Services. You confirm that you have authority to use the vehicle and the relevant payment method and/or Account used to start a Charging Session. You are responsible for all Charges incurred using your Payment Card, RFID Card and/or Account unless caused by us.
@@ -118,7 +118,7 @@
         10.  you do not do anything that may cause any insurance policy relating to the Network, Charge Point or Charging Bay to become void or voidable or that increases the premium payable in respect of it, and if any act or omission by you results in an increased premium, you must pay us a sum equal to that increase on demand.
     5.  You shall comply with all instructions from us in relation to the delivery of the Services, and the connection and disconnection of your vehicle to and from the Charge Point and you shall reimburse us on demand in respect of all costs, claims, demands, expenses and liabilities which we may suffer or incur arising out of or in connection with your failure to comply with such instructions arising out of or in connection with your failure to comply with such instructions, including reasonable call-out, repair, cleaning and administration costs.
     6.  Unless caused by us, you are responsible for, and agree to indemnify us against, any loss or damage we incur arising from: (i) any unauthorised access or changes to your App or Website account arising from shared or unauthorised access to your mobile electronic device or other individuals having access to your App or Website login detail; and (ii) and any loss, damage, claim, liability, cost or expense arising from your breach of this Agreement or misuse of the Services
-    7.  If you know or suspect that anyone other than you knows your App or Website login details, you must promptly: (i) [contact us](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/contact/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6ZjkzYjoxYzU1NTVkMmYzNDQ4ZTZkOWVkYjg3Mjk4OTc3ZDY2YWRmODU3MTE0NjE5MDQ0ODY4MjI4ZWRkMGNmYmQ2ZWI4OnA6VDpO), and (ii) change your login details.
+    7.  If you know or suspect that anyone other than you knows your App or Website login details, you must promptly: (i) [contact us](https://evyve.co.uk/contact/), and (ii) change your login details.
     8.  Charge Points may generate electromagnetic fields. If you have a pacemaker and are unsure about whether it is safe for you to use a Charge Point, you should not use the Charge Point. If you use a Charge Point and feel unwell at any time, stop using it immediately and seek assistance. Nothing in this clause limits or excludes any liability we cannot limit or exclude under clause 18.1.
     9.  If you believe a Charge Point is faulty, damaged or unsafe, you must stop using it and report it to us using the contact details in clause 28 (Contact Us By). You must not attempt to repair, open, service or alter any Charge Point.
 
@@ -233,7 +233,7 @@
         2.  we have had a reasonable opportunity to disable access (including disabling the RFID Card and/or securing your Account).
     6.  We may (acting reasonably) suspend or restrict your Account, RFID Card and/or access to the Services if we believe it is necessary to protect you, us, other users, or the security of the Services (including where we suspect unauthorised use, fraud or a security incident). We are not responsible for any losses you suffer as a result of taking such protective steps.
     7.  Whilst we take reasonable measures to help protect the App and Website, we do not guarantee that the App, Website or any information transmitted through them will always be secure or free from unauthorised access, and you acknowledge that transmission of information over the internet is never completely secure.
-    8.  Other than personal data (which will be handled in accordance with our [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO)), any feedback, suggestions or other non-confidential information you provide to us via the App/Website may be used by us (without payment to you) to operate, maintain and improve the Services..
+    8.  Other than personal data (which will be handled in accordance with our [Privacy Notice](https://evyve.co.uk/privacy-notice/)), any feedback, suggestions or other non-confidential information you provide to us via the App/Website may be used by us (without payment to you) to operate, maintain and improve the Services.
 
 12. **CHANGING, CHARGES AND TERMS**
     1.  We may change Charges, introduce new Charges and/or amend Tariffs at any time. The Charges/Tariff that apply to a Charging Session are those displayed or otherwise notified for the relevant Charge Point at the time you start the Charging Session (including in the App/Website, Charges Guide, on the Charge Point and/or on signage at the location). You should check the applicable Charges/Tariff before starting a Charging Session.
@@ -384,10 +384,10 @@
 
 19. **PERSONAL INFORMATION**
     1.  You confirm and represent that the details you have provided to us at the time of registering for the App, Website and/or a RFID Card are correct. You must inform us as soon as practicable if your details change.
-    2.  For more details on how we use your information, please read the [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO) on our Website.
+    2.  For more details on how we use your information, please read the [Privacy Notice](https://evyve.co.uk/privacy-notice/) on our Website.
 
 20. **DATA**
-    1.  We process your data in accordance with our [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO).
+    1.  We process your data in accordance with our [Privacy Notice](https://evyve.co.uk/privacy-notice/).
     2.  Your payment details are not held by us but by a third-party payment service provider, who comply with PCI DSS Level 1.
 
 21. **CREDIT REFERENCE AND FRAUD PREVENTION AGENCIES**
@@ -400,7 +400,7 @@
         4.  checking details on proposals and claims for all types of insurance; or
         5.  checking details of job applicants and employees.
     4.  Fraud prevention agencies may retain records and may share such records with other organisations. The information they hold may be accessed from outside the UK.
-    5.  Please contact us if you want details of the relevant credit reference and/or fraud prevention agencies. Further detail about our processing of personal data is set out in our [Privacy Notice](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO).
+    5.  Please contact us if you want details of the relevant credit reference and/or fraud prevention agencies. Further detail about our processing of personal data is set out in our [Privacy Notice](https://evyve.co.uk/privacy-notice/).
 
 22. **THIRD PARTY MATERIALS**
     1.  Certain content, services or functionality available via the App, Website and/or Charge Points may include materials, services or links provided by third parties (for example, mapping, roaming access, payment processing, hosting, analytics or support tools). We are not responsible for examining or evaluating the content, availability, security, legality or accuracy of any third-party materials, websites, products or services and we do not warrant and will not have any liability or responsibility for them.
@@ -423,7 +423,7 @@
     3.  We use reasonable care to ensure written data and specifications are accurate in all material respects, but we do not guarantee that information (including availability/status information and non-tariff content) will always be complete, accurate or up to date.
 
 26. **COMPLAINTS**
-    1.  If you have a complaint, please [contact us](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/contact/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6ZjkzYjoxYzU1NTVkMmYzNDQ4ZTZkOWVkYjg3Mjk4OTc3ZDY2YWRmODU3MTE0NjE5MDQ0ODY4MjI4ZWRkMGNmYmQ2ZWI4OnA6VDpO). We will use reasonable endeavours to resolve any issues.
+    1.  If you have a complaint, please [contact us](https://evyve.co.uk/contact/). We will use reasonable endeavours to resolve any issues.
 
 27. **GENERAL**
     1.  We may transfer, assign, subcontract or otherwise deal with any of our rights and/or obligations under this Agreement to any person at any time (including to any member of our group) without your consent. This may include transferring responsibility for operation, billing and/or customer support. However, you must not transfer this Agreement (or any of your rights or obligations under it) to anyone else unless we have agreed in writing beforehand. We may refuse such a request in our discretion.
@@ -439,6 +439,6 @@
     7.  This Agreement is governed by English law. However, if you live in Scotland, Scots law will apply to this Agreement, and if you live in Northern Ireland, the law of Northern Ireland will apply. You may bring legal proceedings in relation to this Agreement either in the courts of the part of the United Kingdom where you live, or in the courts of England and Wales.
 
 28. **CONTACT US BY**
-    1.  Web: [contact us](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/contact/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6ZjkzYjoxYzU1NTVkMmYzNDQ4ZTZkOWVkYjg3Mjk4OTc3ZDY2YWRmODU3MTE0NjE5MDQ0ODY4MjI4ZWRkMGNmYmQ2ZWI4OnA6VDpO)
+    1.  Web: [contact us](https://evyve.co.uk/contact/)
     2.  Email: [customerservices@evyve.com](mailto:customerservices@evyve.com)
     3.  Post: Evyve Services Limited, Michael House 35 Chiswell Street, 2nd Floor, London, England, EC1Y 4SE.

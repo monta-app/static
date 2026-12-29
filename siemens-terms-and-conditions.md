@@ -18,7 +18,7 @@ This End User License Agreement for Mobile Applications ("Agreement") is between
 
 **2. Siemens Services**
 
-2.1 Siemens offers you to get in contact with the Siemens support team via the app (mail or call) for all questions related to charging sessions..
+2.1 Siemens offers you to get in contact with the Siemens support team via the app (mail or call) for all questions related to charging sessions.
 
 2.2 Apart from that, Siemens is only facilitating the access to the app for enabling you to receive benefits from your employer and/or services from Monta. You may also buy services from Siemens and/or Monta on your own account via the app.
 
@@ -26,7 +26,7 @@ This End User License Agreement for Mobile Applications ("Agreement") is between
 
 3.1 The app allows you to make use of services offered by the third party Monta Aps (Monta ApS with its registered seat in Copenhagen, Strandboulevarden 122, 5th floor, Denmark (“Monta”)) (“Monta Services”).
 
-3.2 The following services are provided to you by Monta via the app according to the [Terms of Use of Monta](https://app.monta.app/uk/terms-and-conditions) and and the [Privacy Policy](https://app.monta.app/uk/privacy-policy) of Monta (“Monta Services”) provided that you have an applicable agreement with your employer:
+3.2 The following services are provided to you by Monta via the app according to the [Terms of Use of Monta](https://app.monta.app/uk/terms-and-conditions) and the [Privacy Policy](https://app.monta.app/uk/privacy-policy) of Monta (“Monta Services”) provided that you have an applicable agreement with your employer:
  - Provision of information services and access technology to the charging infrastructure for electric and plug-in hybrid vehicles, as well as services for the use of a public network of charging stations in order to charge your electric vehicle. In addition, Monta offers to settle the charging fees with your employer if you have a corresponding agreement (“Public Charging”).
 - Settlement of home reimbursement services between your employer, provided that you have an applicable agreement with your employer (“Home Reimbursement Services”).
 - The ability for you to configure and connect a new charge point that shall be used for “Home Reimbursement Services”. 

@@ -6,7 +6,7 @@
 2. [Catégorie de données collectées, finalités et bases juridiques du traitement](#2-catégorie-de-données-collectées-finalités-et-bases-juridiques-du-traitement)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.1 [Visiteurs de l’Application/des portails utilisateurs et destinataires de la newsletter](#21-visiteurs-de-lapplicationdes-portails-utilisateurs-et-destinataires-de-la-newsletter)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2 [Clients](#22-clients)  
-&nbsp;&nbsp;&nbsp;&nbsp;2.3 [Prospect venant d’un autre fournisseur ou partenaire commercial](#23-prospect-vendant-dun-autre-fournisseur-ou-partenaire-commercial)  
+&nbsp;&nbsp;&nbsp;&nbsp;2.3 [Prospect venant d’un autre fournisseur ou partenaire commercial](#23-prospect-venant-dun-autre-fournisseur-ou-partenaire-commercial)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.4 [Demandes via la fonction de chat](#24-demandes-via-la-fonction-de-chat)  
 3. [Partage des données](#3-partage-des-données)  
 &nbsp;&nbsp;&nbsp;&nbsp;3.1 [Sous-traitants](#31-sous-traitants)  
@@ -17,7 +17,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;5.2 [Délais de conservation](#52-délais-de-conservation)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.1 [Visiteurs des portails utilisateurs ou de l’Application](#521-visiteurs-des-portails-utilisateurs-ou-de-lapplication)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.2 [Clients](#522-clients)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.3 [Prospects venant d’un autre fournisseur ou partenaire commercial](#523-prospects-vendant-dun-autre-fournisseur-ou-partenaire-commercial)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.3 [Prospects venant d’un autre fournisseur ou partenaire commercial](#523-prospects-venant-dun-autre-fournisseur-ou-partenaire-commercial)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.4 [Demandes via la fonction de chat](#524-demandes-via-la-fonction-de-chat)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.2.5 [Comptabilité](#525-comptabilité)  
 6. [Droits des utilisateurs](#6-droits-des-utilisateurs)  
@@ -47,7 +47,7 @@ Numéro d'immatriculation : 41668385
 En téléchargeant et en s’inscrivant à l'Application, l'utilisateur (ci-après dénommé "l'Utilisateur") accepte sans réserve :  
 - La présente Politique de confidentialité ainsi que les CGUS qui régissent l’utilisation des services exploités par le Responsable de traitement  
 - Les CGU de Monta ApS accessibles à l'URL : [https://app.monta.app/terms-and-conditions](https://app.monta.app/terms-and-conditions)  
-- La politique de confidentialité ([https://app.monta.app/fr/privacy-policy](https://app.monta.app/fr/privacy-policy)) et la politique de cookies ([https://monta.com/en/cookie-policy/](https://monta.com/en/cookie-policy/)) de Monta ApS  
+- La politique de confidentialité ([https://app.monta.app/fr/privacy-policy](https://app.monta.app/fr/privacy-policy)) et la politique de cookies ([https://monta.com/en/legal-risk-compliance/cookie-policy/](https://monta.com/en/legal-risk-compliance/cookie-policy/)) de Monta ApS  
 - Les conditions générales et politiques des plateformes Google Play et Apple App Store lors du téléchargement  
 - Toutes les transactions qui font partie des Services, y compris, mais sans s'y limiter, le lancement de sessions de recharge ainsi que la commande et l'utilisation de cartes RFID, sont régies par cet accord.
 

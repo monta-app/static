@@ -278,7 +278,7 @@ You will take all necessary and reasonable efforts to prevent any use/actions as
 
 ### 4. Warranties and liability
 
-The legal warranty of conformity of the Services (to the extent provided to consumers in the context of a paid subscription) applies. This legal warranty extends, as applicable, for for the entire duration of supply of the Service, provided that you notify any warranty claim to us within 2 months as from discovery hereof. Your right to claim a remedy under the legal warranty will in any event lapse one (1) year after discovery of the non-conformity.
+The legal warranty of conformity of the Services (to the extent provided to consumers in the context of a paid subscription) applies. This legal warranty extends, as applicable, for the entire duration of supply of the Service, provided that you notify any warranty claim to us within 2 months as from discovery hereof. Your right to claim a remedy under the legal warranty will in any event lapse one (1) year after discovery of the non-conformity.
 
 No legal warranty applies (i) to users that are not consumers under the applicable law, or (ii) when Services are offered to consumers free of charge.
 
