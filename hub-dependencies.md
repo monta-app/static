@@ -84,7 +84,11 @@
 
 * [@luma.gl/webgl](https://github.com/visgl/luma.gl) (v 9.3.6) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [@mapbox/point-geometry](https://github.com/mapbox/point-geometry) (v 1.1.0) - [ISC](https://spdx.org/licenses/ISC.html)
+
 * [@mapbox/tiny-sdf](https://github.com/mapbox/tiny-sdf) (v 2.2.0) - [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html)
+
+* [@mapbox/vector-tile](https://github.com/mapbox/vector-tile-js) (v 3.0.0) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
 
 * [@math.gl/core](https://github.com/visgl/math.gl) (v 4.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -422,6 +426,8 @@
 
 * [embla-carousel-reactive-utils](https://github.com/davidjerleke/embla-carousel) (v 8.6.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
+* [emojibase-data](https://github.com/milesj/emojibase/tree/HEAD/packages/data) (v 18.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
 * [es-toolkit](https://github.com/toss/es-toolkit) (v 1.54.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [escape-string-regexp](https://github.com/sindresorhus/escape-string-regexp) (v 5.0.0) - [MIT](https://spdx.org/licenses/MIT.html)
@@ -443,6 +449,8 @@
 * [fflate](https://github.com/101arrowz/fflate) (v 0.8.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [framer-motion](https://github.com/motiondivision/motion/) (v 12.38.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [frimousse](https://github.com/liveblocks/frimousse) (v 0.4.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [get-nonce](https://github.com/theKashey/get-nonce) (v 1.0.1) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -602,6 +610,8 @@
 
 * [pako](https://github.com/nodeca/pako) (v 2.1.0) - (MIT AND Zlib)
 
+* [pbf](https://github.com/mapbox/pbf) (v 5.2.1) - [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html)
+
 * [performance-now](https://github.com/braveg1rl/performance-now) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [prop-types](https://github.com/facebook/prop-types) (v 15.8.1) - [MIT](https://spdx.org/licenses/MIT.html)
@@ -689,6 +699,8 @@
 * [svg-pathdata](https://github.com/nfroidure/svg-pathdata) (v 6.0.3) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [tailwind-merge](https://github.com/dcastil/tailwind-merge) (v 3.5.0) - [MIT](https://spdx.org/licenses/MIT.html)
+
+* [three](https://github.com/mrdoob/three.js) (v 0.187.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
 * [throttleit](https://github.com/sindresorhus/throttleit) (v 2.1.0) - [MIT](https://spdx.org/licenses/MIT.html)
 
@@ -3274,6 +3286,30 @@ THE SOFTWARE.
 
 ---
 
+### @mapbox/point-geometry (v 1.1.0)
+
+License: ISC
+
+LICENSE:
+
+```text
+Copyright (c) 2024, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
+
+---
+
 ### @mapbox/tiny-sdf (v 2.2.0)
 
 License: BSD-2-Clause
@@ -3290,6 +3326,44 @@ Redistribution and use in source and binary forms, with or without modification,
 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
+### @mapbox/vector-tile (v 3.0.0)
+
+License: BSD-3-Clause
+
+LICENSE.txt:
+
+```text
+Copyright (c) 2024, Mapbox
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+    * Neither the name of Mapbox nor the names of its contributors
+      may be used to endorse or promote products derived from this software
+      without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 ---
@@ -11900,6 +11974,38 @@ SOFTWARE.
 
 ---
 
+### emojibase-data (v 18.0.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2017-2019 Miles Johnson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
 ### es-toolkit (v 1.54.0)
 
 License: MIT
@@ -12264,6 +12370,38 @@ LICENSE.md:
 The MIT License (MIT)
 
 Copyright (c) 2018 Framer B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+### frimousse (v 0.4.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+MIT License
+
+Copyright (c) 2025 Liveblocks
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -15902,6 +16040,44 @@ THE SOFTWARE.
 
 ---
 
+### pbf (v 5.2.1)
+
+License: BSD-3-Clause
+
+LICENSE:
+
+```text
+Copyright (c) 2026, Mapbox
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of pbf nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+---
+
 ### performance-now (v 2.1.0)
 
 License: MIT
@@ -17240,6 +17416,38 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
+
+---
+
+### three (v 0.187.0)
+
+License: MIT
+
+LICENSE:
+
+```text
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 ```
 
 ---
