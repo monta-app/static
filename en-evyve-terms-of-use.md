@@ -7,8 +7,9 @@
 **Please also see our** [**Privacy Notice**](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/privacy-notice/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6M2RiNTo3YThkNWRjYzc1MzViMmIxMTU1ODE1YzlmMzk2Y2RiNTJiOWIyZTJjNjdiYjRlZGI1OTJlNzU1M2MzN2NhNDU5OnA6VDpO) **available on our website.**
 
 1.  **DEFINITIONS AND INTERPRETATION**
-    1.  **DEFINITIONS**<br>
-    In this Agreement, save where context requires otherwise, the following capitalised terms have the following meaning:
+    1.  **DEFINITIONS**
+
+        In this Agreement, save where context requires otherwise, the following capitalised terms have the following meaning:
 
         |||
         | --- | --- |
@@ -149,40 +150,45 @@
 9.  **PAYMENT OPTIONS**
     1.  Depending on the Charge Point and location, you may pay Charges in one or more of the following ways (and availability of a payment method is not guaranteed):
         1.  “Pay as you go” – contactless Payment Card at the Charge Point
-            <ol type="a">
-            <li>You may use your Payment Card via the Charge Point point-of-sale terminal to pay Charges on a pay-as-you-go basis (including using Apple Pay/Google Pay where supported).
-            <li>Prior to the Charging Session commencing, we may request a pre-authorisation hold of up to £80 (or such other amount as we notify on the Charge Point/App/Website). If authorised, the Charging Session may commence.
-            <li>The final Charges are calculated when the Charging Session ends and we will charge the actual amount due.
-            </ol>
+
+            (a) You may use your Payment Card via the Charge Point point-of-sale terminal to pay Charges on a pay-as-you-go basis (including using Apple Pay/Google Pay where supported).
+
+            (b) Prior to the Charging Session commencing, we may request a pre-authorisation hold of up to £80 (or such other amount as we notify on the Charge Point/App/Website). If authorised, the Charging Session may commence.
+
+            (c) The final Charges are calculated when the Charging Session ends and we will charge the actual amount due.
         2.  “Pay as you go” – payment via the App (Payment Card)
-            <ol type="a">
-            <li>You may register a Payment Card via the App and use the App/QR workflow to start/stop a Charging Session.
-            <li>Prior to the Charging Session commencing, we may request a pre-authorisation hold of up to £80 (or such other amount as we notify in the App/Website). If authorised, the Charging Session may commence.
-            <li>The final Charges are calculated when the Charging Session ends and we will charge the actual amount due.
-            </ol>
+
+            (a) You may register a Payment Card via the App and use the App/QR workflow to start/stop a Charging Session.
+
+            (b) Prior to the Charging Session commencing, we may request a pre-authorisation hold of up to £80 (or such other amount as we notify in the App/Website). If authorised, the Charging Session may commence.
+
+            (c) The final Charges are calculated when the Charging Session ends and we will charge the actual amount due.
         3.  “Pay as you go” – payment via the App (App Wallet)
-            <ol type="a">
-            <li>Where we make an App Wallet available, you may choose to pay Charges using your App Wallet balance. The App Wallet is operated by a third‑party provider and may be topped up (to the maximum balance permitted by that provider) in advance using accepted payment methods in the App.
-            <li>Where the App Wallet is used, a pre-authorisation hold may not apply. Charges for a Charging Session will be deducted from your App Wallet balance when incurred.
-            <li>You are responsible for ensuring that your App Wallet contains sufficient funds to cover the expected Charges. If it does not, you may be required to top up your balance before the Charging Session can begin or select an alternative payment method. If your App Wallet balance becomes negative, you must immediately top up your App Wallet to clear the outstanding amount. The App Wallet provider may suspend or block your App Wallet if a negative balance is not rectified following written notice.
-            <li>Authentication (for example, by entering a security code or completing verification steps) may be required before a Charging Session is authorised. Once authorised, the Charges for that Charging Session will be deducted from your App Wallet balance immediately after the Charging Session ends. You agree to comply with the terms of the App Wallet.
-            </ol>
+
+            (a) Where we make an App Wallet available, you may choose to pay Charges using your App Wallet balance. The App Wallet is operated by a third‑party provider and may be topped up (to the maximum balance permitted by that provider) in advance using accepted payment methods in the App.
+
+            (b) Where the App Wallet is used, a pre-authorisation hold may not apply. Charges for a Charging Session will be deducted from your App Wallet balance when incurred.
+
+            (c) You are responsible for ensuring that your App Wallet contains sufficient funds to cover the expected Charges. If it does not, you may be required to top up your balance before the Charging Session can begin or select an alternative payment method. If your App Wallet balance becomes negative, you must immediately top up your App Wallet to clear the outstanding amount. The App Wallet provider may suspend or block your App Wallet if a negative balance is not rectified following written notice.
+
+            (d) Authentication (for example, by entering a security code or completing verification steps) may be required before a Charging Session is authorised. Once authorised, the Charges for that Charging Session will be deducted from your App Wallet balance immediately after the Charging Session ends. You agree to comply with the terms of the App Wallet.
         4.  “RFID Card” – Evyve RFID Card (monthly billing / account billing where applicable)
-            <ol type="a">
-            <li>Where we make this option available, you may use a Evyve-issued RFID Card to start a Charging Session.
-            <li>Charges for Charging Sessions started using a Evyve RFID Card may be billed in arrears and charged to the Payment Card registered to your Account at the end of the relevant billing period (typically monthly), or otherwise as set out in the App/Website/Charges Guide for your Account.
-            <li>We may set a Limit and/or require a deposit or part-payment in accordance with clause 13 (Limit, Deposit and Part Payments).
-            </ol>
+
+            (a) Where we make this option available, you may use a Evyve-issued RFID Card to start a Charging Session.
+
+            (b) Charges for Charging Sessions started using a Evyve RFID Card may be billed in arrears and charged to the Payment Card registered to your Account at the end of the relevant billing period (typically monthly), or otherwise as set out in the App/Website/Charges Guide for your Account.
+
+            (c) We may set a Limit and/or require a deposit or part-payment in accordance with clause 13 (Limit, Deposit and Part Payments).
         5.  “Roaming RFID Cards” (third-party cards)
-            <ol type="a">
-            <li>Where we permit third-party Roaming RFID Cards, you may start a Charging Session using a Roaming RFID Card issued by a third party.
-            <li>In that case, you will be billed by your Roaming Provider under your agreement with them. We are not responsible for the Roaming Provider’s pricing, fees, billing, or dispute handling.
-            </ol>
+
+            (a) Where we permit third-party Roaming RFID Cards, you may start a Charging Session using a Roaming RFID Card issued by a third party.
+
+            (b) In that case, you will be billed by your Roaming Provider under your agreement with them. We are not responsible for the Roaming Provider’s pricing, fees, billing, or dispute handling.
         6.  “Subscription Plan” (monthly)
-            <ol type="a">
-            <li>Where we offer Subscription Plans, the subscription fee is payable in accordance with the plan terms notified at sign-up (typically monthly in advance).
-            <li>Charging Sessions taken under a Subscription Plan may be billed in arrears and charged to your registered Payment Card at the end of the relevant billing period, as described in the App/Website/Charges Guide for the plan.
-            </ol>
+
+            (a) Where we offer Subscription Plans, the subscription fee is payable in accordance with the plan terms notified at sign-up (typically monthly in advance).
+
+            (b) Charging Sessions taken under a Subscription Plan may be billed in arrears and charged to your registered Payment Card at the end of the relevant billing period, as described in the App/Website/Charges Guide for the plan.
     2.  **Pre-authorisation holds**
         1.  A pre-authorisation is a temporary hold of a specified amount on your Payment Card and is not a charge.
         2.  Pre-authorisation holds may reduce your available balance/credit and may cause bank charges (e.g., overdraft fees). We are not responsible for any bank fees, exchange rates or other card issuer charges.
@@ -235,6 +241,7 @@
         1.  Charges/Tariffs vary by location or Charge Point;
         2.  changes are required due to site owner/host requirements, network conditions, grid constraints, payment processor requirements, or other operational reasons; and/or
         3.  changes relate to third-party services or materials you do not regularly use.
+
         For the avoidance of doubt, Charge Point availability, access conditions and parking/overstay arrangements may vary by location and may change without notice.
     1.  Where you have a Subscription Plan, we will provide reasonable notice of any material changes to the subscription fee or plan benefits. You may cancel the Subscription Plan before a material change takes effect (in accordance with the plan terms and clause 17 (Ending this Agreement)).
     2.  We may change, suspend, withdraw or discontinue the App, RFID Cards, Website and/or Services (in whole or part) at any time. We may also change or introduce new terms to this Agreement from time to time. Please note:
@@ -319,13 +326,16 @@
     4.  **Ending by us**
         1.  We may end this Agreement by giving you reasonable notice.
         2.  We may end this Agreement immediately (without notice) if:
-            <ol type="a">
-            <li>you breach this Agreement (including non-payment) and/or we reasonably suspect fraud, misuse, theft of electricity or unauthorised access;</li>
-            <li>you do anything which we reasonably consider may damage, interfere with, or create a safety risk for the Network, a Charge Point, a Charging Bay, our staff/contractors or other users;</li>
-            <li>you have repeated failed payments, chargebacks or payment reversals;</li>
-            <li>we are required to do so by law, regulation or a competent authority; or</li>
-            <li>we are permanently unable to provide the Services (in whole or in material part) for reasons beyond our reasonable control.</li>
-            </ol>
+
+            (a) you breach this Agreement (including non-payment) and/or we reasonably suspect fraud, misuse, theft of electricity or unauthorised access;
+
+            (b) you do anything which we reasonably consider may damage, interfere with, or create a safety risk for the Network, a Charge Point, a Charging Bay, our staff/contractors or other users;
+
+            (c) you have repeated failed payments, chargebacks or payment reversals;
+
+            (d) we are required to do so by law, regulation or a competent authority; or
+
+            (e) we are permanently unable to provide the Services (in whole or in material part) for reasons beyond our reasonable control.
     5.  **What happens when this Agreement ends**
         1.  You must pay immediately all Charges and other amounts you owe us (including Charges billed in arrear, administration costs, reasonable debt recovery costs, and any Charges incurred prior to termination but processed afterwards, such as Overstay Charges).
         2.  Ending this Agreement does not affect: (i) any Charging Session already started, ended or attempted; or (ii) any rights or remedies accrued prior to termination.
@@ -358,10 +368,10 @@
         8.  any termination of this Agreement (whether by you or by us) or any suspension/restriction of Services under this Agreement. You are not entitled to compensation as a result of termination or suspension, save where required by law or expressly stated in this Agreement (for example, any refund/credit due under clause 15 (Credit/Refunds/Queries) or any deposit handling under clause 13 (Limit, Deposit and Part Payments)).
     5.  Liability cap
         1.  Subject to clause 18.1 and your statutory rights, our total aggregate liability to you arising out of or in connection with this Agreement (whether in contract, tort (including negligence), misrepresentation, restitution or otherwise) will be limited to the greater of:
-            <ol type="a">
-                <li>£100; and</li>
-                <li>the total Charges actually paid by you to us for the Services in the 12 months immediately preceding the event giving rise to the claim.</li>
-            </ol>
+
+            (a) £100; and
+
+            (b) the total Charges actually paid by you to us for the Services in the 12 months immediately preceding the event giving rise to the claim.
         2.  For the avoidance of doubt, we will not be liable for any damage to your vehicle or property unless caused directly by our breach of this Agreement or our negligence, and then only to the extent such loss is reasonably foreseeable and subject to clause 18.5.1.
     6.  Customer responsibility / indemnity
 
@@ -430,5 +440,5 @@
 
 28. **CONTACT US BY**
     1.  Web: [contact us](https://protect.checkpoint.com/v2/r02/___https://evyve.co.uk/contact/___.YXAxZTpzaGFycGVwcml0Y2hhcmQ6YzpvOmM5ODFmYThiMmZjMzVhOGY5ZDM0N2I3ZWM3MjFhNmMyOjc6ZjkzYjoxYzU1NTVkMmYzNDQ4ZTZkOWVkYjg3Mjk4OTc3ZDY2YWRmODU3MTE0NjE5MDQ0ODY4MjI4ZWRkMGNmYmQ2ZWI4OnA6VDpO)
-    2.  Email: [customerservices@evyve.com](file:///C:\Users\hroper\Downloads\customerservices@evyve.com)
+    2.  Email: [customerservices@evyve.com](mailto:customerservices@evyve.com)
     3.  Post: Evyve Services Limited, Michael House 35 Chiswell Street, 2nd Floor, London, England, EC1Y 4SE.
