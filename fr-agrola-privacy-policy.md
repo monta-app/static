@@ -367,7 +367,7 @@ société Solextron AG - Alte Spinnerei 9, 5210 Windisch. Solextron peut avoir a
 considérée comme un sous-traitant. Nous avons demandé à Solextron de s’engager à traiter les données conformément à la loi 
 par le biais d’un accord sur le traitement des données de commande.  
 AGROLA vous aide volontiers à mettre en place des installations solaires. Après entente avec vous, AGROLA se charge 
-également des clarifications auprès des autorités, des partenaires ou des installateurs.. Si nécessaire, des données vous 
+également des clarifications auprès des autorités, des partenaires ou des installateurs. Si nécessaire, des données vous 
 concernant peuvent également être transmises aux instances compétentes.  
 
 e. Inscription / demande de carte powercard (mobilité électrique) 

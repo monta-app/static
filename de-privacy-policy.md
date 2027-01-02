@@ -4,7 +4,7 @@ Monbijouplatz 4
 Deutschland
 
 Amtsgericht Berlin HRB 167576
-USt-IDdNr: DE347223826
+USt-IdNr: DE347223826
 
 Kontakt: kontakt@monta.com
 

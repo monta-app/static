@@ -10,8 +10,8 @@ Puede ponerse en contacto con nuestro Delegado de Protección de Datos en [dpo@e
 En Emovili Fast, entendemos la importancia de tratar los datos personales de nuestros clientes, proveedores, socios comerciales, visitantes de nuestro sitio web y otras personas con las que interactuamos de manera confidencial y privada. La transparencia es un valor fundamental en Emovili Fast, y nos comprometemos a seguir los requisitos y obligaciones en relación con la privacidad de datos de acuerdo con la ley aplicable, incluido el Reglamento General de Protección de Datos de la UE ("GDPR"). Por lo tanto, tenemos procedimientos seguros y adecuados para el procesamiento de datos.
 Emovili Fast es el responsable del tratamiento de sus datos personales. Esta política de privacidad explicará cómo Emovili Fast utiliza los datos personales que recopilamos de usted cuando utiliza nuestro sitio web, portales de usuario y aplicaciones móviles.
 Emovili Fast cuenta con un encargado del tratamiento Monta ApS que se encarga de la gestión técnica de la plataforma. Emovili Fast cuenta con el correspondiente contrato de encargado del tratamiento entre ambas partes, que asegura que el tratamiento de datos realizado por Monta ApS se adecua a la legislación de protección de datos
-Cuando hablamos de nuestro "Sitio web", nos referimos a [www.emovili.com](http://www.monta.com/) y otros sitios y aplicaciones de nuestra propiedad y operación. Cuando nos referimos a "portales de usuario" y "aplicaciones móviles", nos referimos a nuestro producto "Emovili Fast".
-Si tiene alguna pregunta sobre esta Política de Privacidad o desea ejercer sus derechos como sujeto de datos de acuerdo con el Capítulo III del GDPR y según la sección 7 de esta Política de Privacidad, comuníquese con Emovili Fast en [operadorfast@emovili.com](mailto:info@monta.com).
+Cuando hablamos de nuestro "Sitio web", nos referimos a [www.emovili.com](https://www.emovili.com/) y otros sitios y aplicaciones de nuestra propiedad y operación. Cuando nos referimos a "portales de usuario" y "aplicaciones móviles", nos referimos a nuestro producto "Emovili Fast".
+Si tiene alguna pregunta sobre esta Política de Privacidad o desea ejercer sus derechos como sujeto de datos de acuerdo con el Capítulo III del GDPR y según la sección 7 de esta Política de Privacidad, comuníquese con Emovili Fast en [operadorfast@emovili.com](mailto:operadorfast@emovili.com).
 
 ## 2. Categorías de datos personales, propósito y base legal 
 
@@ -96,7 +96,7 @@ Si el procesamiento de tus datos personales se basa en tu consentimiento, cf. Ar
 Si deseas ejercer alguno de los derechos mencionados anteriormente o si deseas retirar un consentimiento anterior, no dudes en ponerte en contacto con nosotros en [operadorfast@emovili.com](mailto:operadorfast@emovili.com).
 
 Preguntas o quejas
-Si tienes alguna pregunta relacionada con esta Política de privacidad, deseas ejercer tus derechos como se mencionó anteriormente o no estás de acuerdo con la forma en que Emovili Fast procesa tus datos personales, puedes ponerte en contacto con Emovili Fast en [operadorfast@emovili.com](mailto:info@monta.com).
+Si tienes alguna pregunta relacionada con esta Política de privacidad, deseas ejercer tus derechos como se mencionó anteriormente o no estás de acuerdo con la forma en que Emovili Fast procesa tus datos personales, puedes ponerte en contacto con Emovili Fast en [operadorfast@emovili.com](mailto:operadorfast@emovili.com).
 
 También puedes presentar una queja ante la autoridad supervisora de protección de datos pertinente, que es una autoridad pública independiente responsable, entre otras cosas, de supervisar y hacer cumplir la aplicación del RGPD
 

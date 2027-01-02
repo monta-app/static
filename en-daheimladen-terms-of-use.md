@@ -17,7 +17,7 @@ This Agreement together with the New Inergy GmbH Privacy Policy governs your use
 2. Acceptance
  
 
-By registering for the Services and accepting this Agreement, you enter into an agreement with New Inergythat allows you to use the Services. All transactions related to the Services, including but not limited to initiating charging sessions are governed by this agreement. Registration without explicit acceptance of this Agreement is not possible.
+By registering for the Services and accepting this Agreement, you enter into an agreement with New Inergy that allows you to use the Services. All transactions related to the Services, including but not limited to initiating charging sessions are governed by this agreement. Registration without explicit acceptance of this Agreement is not possible.
  
 When you make an order for the charging of an electric vehicle through the Services, whether at a public charge point (public charging) or a private charger (private charging) New Inergy acts as a facilitator to manage your charging experience on behalf of the Operator or the private wallbox owner, including overseeing the process and any related transactions.
  
@@ -107,7 +107,7 @@ New Inergy’s decision not to enforce any provision of this Agreement does not 
 11. Assignment
 
 
-The User may not transfer any rights or obligations under this Agreement to a third party without New Inergy’sprior written consent.
+The User may not transfer any rights or obligations under this Agreement to a third party without New Inergy’s prior written consent.
 
 
 12. Severability

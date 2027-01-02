@@ -51,7 +51,7 @@ Disponible sur Google Play et Apple App Store, en téléchargeant et en s’insc
 
 - Les CGUS et la Politique de confidentialité ;
 - Les CGU de Monta ApS ([lien](https://app.monta.app/terms-and-conditions)) ;
-- La politique de confidentialité ([lien](https://app.monta.app/fr/privacy-policy)) et la politique de cookies ([lien](https://monta.com/en/cookie-policy/)) de Monta ApS ;
+- La politique de confidentialité ([lien](https://app.monta.app/fr/privacy-policy)) et la politique de cookies ([lien](https://monta.com/en/legal-risk-compliance/cookie-policy/)) de Monta ApS ;
 - Les conditions générales des plateformes Google Play et Apple App Store ;
 - Que toutes les transactions liées aux Services sont régies par cet accord.
 

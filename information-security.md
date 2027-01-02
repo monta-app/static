@@ -15,7 +15,7 @@ Monta processes large amounts of information, including both internal, confident
 
 This Policy is made within the framework of Monta's overall strategy, and taking into account our business values; trust and transparency. This Policy must therefore contribute to complying with applicable laws, policies and similar obligations while at the same time ensuring that information is used to achieve the company’s business goals.
 
-Monta's Information Security Policy has been drafted based on the principles of ISO-27001 and **the SOC 2 Trust Services Criteria, two internationally-recognized frameworks for safeguarding information. 
+Monta's Information Security Policy has been drafted based on the principles of ISO-27001 and the SOC 2 Trust Services Criteria, two internationally-recognized frameworks for safeguarding information. 
 
 Aligning with both standards supports our goals of: improved value proposition to enterprise customers, protecting stakeholders, maturing our tech stack and obtaining additional brand value.
 

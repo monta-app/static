@@ -407,7 +407,7 @@ The App uses cookies. Cookies are text files placed on your device to collect st
 
 1.1 When you use our Services, we will process your personal information. Our Privacy Policy sets out the ways in which we will collect, store and process data relating to your use of our Services (including the App) and includes details of your rights to access, correct and erase of any of your personal information that we hold. Please find a link to our Privacy Policy here [Privacy Policy | Egg - Cracking Energy](https://crackingenergy.com/privacy-policy).
 
-1.2 If you have any queries in relation to how your personal information is processed please send an email containing your query to [privacy@crackingenergy.com](about:blank).
+1.2 If you have any queries in relation to how your personal information is processed please send an email containing your query to [privacy@crackingenergy.com](mailto:privacy@crackingenergy.com).
 
 **2 Intellectual Property Rights**
 
