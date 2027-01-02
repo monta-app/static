@@ -16,9 +16,9 @@ Our driver apps (Monta Charge and white-label apps) and our management web appli
 
 You can find the ITI Voluntary Product Accessibility Template (VPAT®) report for the following products:
 
-* Monta Charge ([link](#))
+* Monta Charge ([link](https://monta.com/documents/Monta-Charge-Mobile-App-VPAT-2.5-Intl.pdf))
 
-* Monta Hub for Consumers ([link](#))
+* Monta Hub for Consumers ([link](https://monta.com/documents/Monta-Hub-VPAT-2.5-Intl.pdf))
 
 These documents explain how our apps and platforms conform to WCAG 2.2 Level AA standards and how they are designed to be used by everyone. We update them yearly.
 
